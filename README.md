@@ -85,22 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T22:38:18+00:00 UTC)
+## Current status (2026-11-28T22:57:53+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 992, degraded 27, down 7, idle 408.
+up 977, degraded 33, down 6, idle 418.
 
-Currently down (7):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 75% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 47% | 40% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 40% | 100% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 17% | n/a |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 20% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | 53% | 100% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 43% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
