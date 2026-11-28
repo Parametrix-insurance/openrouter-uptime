@@ -85,20 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T19:57:40+00:00 UTC)
+## Current status (2026-11-28T20:21:53+00:00 UTC)
 
-476 models polled, 1433 inference endpoints:
-up 1007, degraded 36, down 5, idle 385.
+476 models polled, 1431 inference endpoints:
+up 997, degraded 31, down 11, idle 392.
 
-Currently down (5):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 88% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 56% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 70% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 50% | n/a |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 53% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3` | `deepinfra/fp8` | DeepInfra | 53% | 100% |
+| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 71% | n/a |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 52% | 0% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 52% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 43% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
