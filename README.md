@@ -85,20 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T18:37:50+00:00 UTC)
+## Current status (2026-11-28T18:57:55+00:00 UTC)
 
 476 models polled, 1433 inference endpoints:
-up 1029, degraded 21, down 6, idle 377.
+up 1014, degraded 27, down 5, idle 387.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/priority` | DeepInfra | 17% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 3% | 0% |
-| `stepfun/step-5-preview` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | 100% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 7% | 0% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 0% | 0% |
 | `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
