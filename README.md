@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-28T20:21:53+00:00 UTC)
+## Current status (2026-11-28T20:38:30+00:00 UTC)
 
 476 models polled, 1431 inference endpoints:
-up 997, degraded 31, down 11, idle 392.
+up 1001, degraded 24, down 10, idle 396.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 50% | n/a |
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 50% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 53% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8` | DeepInfra | 53% | 100% |
-| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 71% | n/a |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 52% | 0% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 52% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 43% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 50% | 33% |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 29% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `novita/fp8` | Novita | 100% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 27% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 19% | 60% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 27% | 40% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
