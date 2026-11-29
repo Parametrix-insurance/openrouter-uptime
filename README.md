@@ -85,23 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T02:58:53+00:00 UTC)
+## Current status (2026-11-29T03:26:02+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 988, degraded 22, down 8, idle 416.
+up 986, degraded 35, down 16, idle 397.
 
-Currently down (8):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 60% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `coreweave/fp8` | CoreWeave | 77% | 100% |
 | `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 64% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | 0% | 0% |
+| `openai/gpt-oss-120b` | `near-ai/fp4` | Near AI | 40% | 80% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 71% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 44% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.8-27b` | `near-ai/fp8` | Near AI | 33% | 20% |
+| `z-ai/glm-5.3` | `coreweave/nvfp4` | CoreWeave | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `near-ai/fp8` | Near AI | 33% | 80% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 73% | 20% |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
