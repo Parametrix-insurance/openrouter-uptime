@@ -85,22 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T18:38:44+00:00 UTC)
+## Current status (2026-11-29T18:57:21+00:00 UTC)
 
-475 models polled, 1434 inference endpoints:
-up 992, degraded 28, down 7, idle 407.
+475 models polled, 1433 inference endpoints:
+up 995, degraded 24, down 10, idle 404.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 11% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 73% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 67% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | n/a | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 67% | 40% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 96% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
