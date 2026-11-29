@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T06:29:52+00:00 UTC)
+## Current status (2026-11-29T06:46:15+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1001, degraded 25, down 6, idle 402.
+up 992, degraded 31, down 6, idle 405.
 
 Currently down (6):
 
@@ -96,10 +96,10 @@ Currently down (6):
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `primalabs` | PrimaLabs | 0% | n/a |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/priority` | DeepInfra | 65% | 0% |
-| `qwen/qwen3-30b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 62% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 52% | 50% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 80% | 100% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 32% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
