@@ -85,31 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T01:23:51+00:00 UTC)
+## Current status (2026-11-29T01:38:13+00:00 UTC)
 
 476 models polled, 1434 inference endpoints:
-up 972, degraded 39, down 20, idle 403.
+up 988, degraded 34, down 12, idle 400.
 
-Currently down (20):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 21% | 0% |
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 55% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 15% | 33% |
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 41% | 100% |
 | `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 30% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
-| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 14% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 29% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 17% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 79% | 0% |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 52% | 0% |
-| plus 5 more | | | | |
+| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 23% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 77% | n/a |
+| `z-ai/glm-4.7` | `novita/fp8` | Novita | 0% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 38% | 100% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 30% | 100% |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
