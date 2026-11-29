@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T10:58:10+00:00 UTC)
+## Current status (2026-11-29T11:20:12+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1009, degraded 28, down 8, idle 389.
+up 1009, degraded 34, down 9, idle 382.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 60% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 40% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | 60% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 60% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 52% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 13% | 40% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 48% | 25% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
