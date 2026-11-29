@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T17:38:35+00:00 UTC)
+## Current status (2026-11-29T17:58:25+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 994, degraded 27, down 4, idle 409.
+up 1013, degraded 26, down 5, idle 390.
 
-Currently down (4):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 59% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 93% | 60% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 86% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
