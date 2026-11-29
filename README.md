@@ -85,20 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T17:58:25+00:00 UTC)
+## Current status (2026-11-29T18:24:15+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 1013, degraded 26, down 5, idle 390.
+up 1009, degraded 30, down 11, idle 384.
 
-Currently down (5):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 93% | 60% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 86% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 9% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 40% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 47% | 100% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 81% | 100% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 38% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 20% | 0% |
+| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 63% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
