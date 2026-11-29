@@ -85,19 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T11:57:54+00:00 UTC)
+## Current status (2026-11-29T12:26:20+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 997, degraded 31, down 4, idle 402.
+up 994, degraded 39, down 13, idle 388.
 
-Currently down (4):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 3% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 4% | 0% |
-| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 32% | 75% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 69% | 0% |
+| `mistralai/voxtral-small-24b-2507` | `mistral/eu` | Mistral | 0% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 70% | 100% |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 0% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 29% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
+| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 87% | 40% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 15% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
