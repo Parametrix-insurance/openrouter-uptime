@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T10:38:09+00:00 UTC)
+## Current status (2026-11-29T10:58:10+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 997, degraded 35, down 7, idle 395.
+up 1009, degraded 28, down 8, idle 389.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 60% | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 50% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 57% | 20% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 40% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | 60% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 60% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 52% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
