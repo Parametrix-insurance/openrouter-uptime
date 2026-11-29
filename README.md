@@ -85,23 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T09:38:02+00:00 UTC)
+## Current status (2026-11-29T09:57:47+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 989, degraded 49, down 8, idle 388.
+up 983, degraded 41, down 10, idle 400.
 
-Currently down (8):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 43% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 76% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 40% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 79% | 100% |
 | `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 13% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 0% | 0% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 23% | 40% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 47% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 67% | 80% |
+| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 100% | 100% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 6% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 28% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
