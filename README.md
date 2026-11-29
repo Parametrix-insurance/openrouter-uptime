@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T00:45:42+00:00 UTC)
+## Current status (2026-11-29T01:04:10+00:00 UTC)
 
-476 models polled, 1433 inference endpoints:
-up 973, degraded 26, down 14, idle 420.
+476 models polled, 1434 inference endpoints:
+up 972, degraded 40, down 12, idle 410.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 50% | 100% |
-| `deepseek/deepseek-v4-pro` | `novita/fp8` | Novita | 40% | 80% |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `novita/fp8` | Novita | 37% | 80% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k2` | `novita/fp8` | Novita | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 20% | n/a |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 33% | 100% |
-| `qwen/qwen3.8-2.4t-a95b` | `venice` | Venice | 38% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 44% | 100% |
-| `z-ai/glm-4.7` | `novita/fp8` | Novita | 41% | 50% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 45% | 80% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 13% | 20% |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/flex` | PrimeIntellect | 0% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 58% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 50% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `ricursiveai/ripple-65b-preview` | `primeintellect/bf16` | PrimeIntellect | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 17% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 93% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
