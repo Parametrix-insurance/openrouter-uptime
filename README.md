@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T06:46:15+00:00 UTC)
+## Current status (2026-11-29T06:58:37+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 992, degraded 31, down 6, idle 405.
+up 988, degraded 32, down 7, idle 407.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 80% | 100% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 32% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | 75% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 40% | 40% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 88% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
