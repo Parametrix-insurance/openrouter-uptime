@@ -85,21 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T07:38:04+00:00 UTC)
+## Current status (2026-11-29T07:57:40+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 985, degraded 31, down 6, idle 412.
+up 977, degraded 34, down 4, idle 419.
 
-Currently down (6):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 20% | 60% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 40% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 43% | 40% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 47% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
