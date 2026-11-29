@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T08:24:55+00:00 UTC)
+## Current status (2026-11-29T08:39:08+00:00 UTC)
 
 475 models polled, 1434 inference endpoints:
-up 989, degraded 31, down 8, idle 406.
+up 978, degraded 37, down 6, idle 413.
 
-Currently down (8):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 55% | n/a |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 33% | 40% |
-| `stepfun/step-5-preview` | `featherless/fp8` | Featherless | 0% | n/a |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 50% | 0% |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 33% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 36% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 59% | 100% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 23% | 0% |
+| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 67% | 100% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 43% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
