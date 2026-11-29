@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T19:18:53+00:00 UTC)
+## Current status (2026-11-29T19:38:31+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 993, degraded 25, down 8, idle 407.
+up 992, degraded 30, down 9, idle 402.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 60% | 20% |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 30% | 0% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 59% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 96% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 38% | 33% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 42% | 40% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 80% | 100% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 50% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 60% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
