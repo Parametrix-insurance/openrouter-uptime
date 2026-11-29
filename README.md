@@ -85,21 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T13:39:06+00:00 UTC)
+## Current status (2026-11-29T13:57:49+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 997, degraded 29, down 6, idle 403.
+up 990, degraded 34, down 10, idle 401.
 
-Currently down (6):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 53% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
-| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 13% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 75% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 12% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 53% | 0% |
+| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 40% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta-llama/llama-3.3-70b-instruct` | `deepinfra/turbo` | DeepInfra | 50% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 73% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 73% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 78% | 100% |
+| `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 3% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 55% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 43% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
