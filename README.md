@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T22:58:10+00:00 UTC)
+## Current status (2026-11-29T23:20:01+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 990, degraded 25, down 6, idle 412.
+up 1013, degraded 24, down 5, idle 391.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 67% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 77% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 7% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 12% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 56% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 7% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 77% | 100% |
+| `nvidia/nemotron-3.5-content-safety` | `deepinfra/bf16` | DeepInfra | 67% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 4% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
