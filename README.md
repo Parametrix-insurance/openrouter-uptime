@@ -85,25 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-29T14:40:11+00:00 UTC)
+## Current status (2026-11-29T14:57:59+00:00 UTC)
 
 475 models polled, 1435 inference endpoints:
-up 996, degraded 32, down 10, idle 397.
+up 1001, degraded 30, down 6, idle 398.
 
-Currently down (10):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 50% | 40% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/priority` | DeepInfra | 57% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 70% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 87% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | n/a |
 | `openai/gpt-oss-safeguard-20b` | `groq` | Groq | 7% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 27% | 100% |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 35% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | n/a |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 25% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
