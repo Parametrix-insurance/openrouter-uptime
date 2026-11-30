@@ -85,29 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T17:58:57+00:00 UTC)
+## Current status (2026-11-30T18:29:11+00:00 UTC)
 
-468 models polled, 1417 inference endpoints:
-up 986, degraded 74, down 14, idle 343.
+469 models polled, 1419 inference endpoints:
+up 986, degraded 75, down 9, idle 349.
 
-Currently down (14):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 35% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemma-3-12b-it` | `deepinfra/bf16` | DeepInfra | 53% | 100% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 36% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 0% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `venice/int4` | Venice | 90% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `deepinfra/fp8` | DeepInfra | 40% | 100% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 17% | 20% |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 50% | 60% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 44% | 0% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 37% | 80% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 25% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
