@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T01:40:04+00:00 UTC)
+## Current status (2026-11-30T02:00:00+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 1010, degraded 24, down 9, idle 390.
+up 1002, degraded 25, down 8, idle 398.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro` | `venice` | Venice | 33% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 70% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 75% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 76% | 20% |
 | `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 58% | 100% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 57% | 60% |
+| `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 77% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
