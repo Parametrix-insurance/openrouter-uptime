@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T01:24:45+00:00 UTC)
+## Current status (2026-11-30T01:40:04+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 990, degraded 31, down 11, idle 401.
+up 1010, degraded 24, down 9, idle 390.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 53% | 60% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 33% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 86% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 74% | 100% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 65% | 0% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 42% | 0% |
-| `ricursiveai/ripple-65b-preview` | `primeintellect/bf16` | PrimeIntellect | 0% | n/a |
-| `thedrummer/skyfall-36b-v2` | `parasail/fp8` | Parasail | 67% | 100% |
-| `thinkingmachines/inkling-2-small` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 50% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 70% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 63% | 100% |
+| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 0% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 58% | 100% |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 57% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
