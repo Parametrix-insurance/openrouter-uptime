@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T04:27:16+00:00 UTC)
+## Current status (2026-11-30T04:42:05+00:00 UTC)
 
 474 models polled, 1431 inference endpoints:
-up 1021, degraded 30, down 9, idle 371.
+up 1027, degraded 24, down 9, idle 371.
 
 Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 93% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 17% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 43% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 12% | n/a |
 | `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | n/a |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 10% | 20% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 47% | 20% |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 14% | 33% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 14% | 20% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 57% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
