@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T13:26:38+00:00 UTC)
+## Current status (2026-11-30T13:38:43+00:00 UTC)
 
 472 models polled, 1423 inference endpoints:
-up 1020, degraded 38, down 13, idle 352.
+up 1038, degraded 37, down 13, idle 335.
 
 Currently down (13):
 
@@ -97,15 +97,15 @@ Currently down (13):
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 60% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 80% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 60% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 62% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 43% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `nex-agi/nex-n2.5-mini` | `nex-agi/bf16` | Nex AGI | 0% | 0% |
 | `nex-agi/nex-n2.5-pro` | `nex-agi/fp8` | Nex AGI | 0% | 0% |
 | `nex-agi/nex-n2.6` | `nex-agi/fp8` | Nex AGI | 0% | 0% |
 | `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 55% | 67% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 47% | 50% |
 | `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
