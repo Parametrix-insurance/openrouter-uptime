@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T01:05:51+00:00 UTC)
+## Current status (2026-11-30T01:24:45+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 996, degraded 33, down 12, idle 392.
+up 990, degraded 31, down 11, idle 401.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 77% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 53% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `fireworks/ember-1` | `fireworks` | Fireworks | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 60% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 60% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `inclusionai/ling-3.2-flash` | `antdigital/fp8` | Ant Digital | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 75% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 43% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 86% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 74% | 100% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 65% | 0% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 42% | 0% |
+| `ricursiveai/ripple-65b-preview` | `primeintellect/bf16` | PrimeIntellect | 0% | n/a |
+| `thedrummer/skyfall-36b-v2` | `parasail/fp8` | Parasail | 67% | 100% |
+| `thinkingmachines/inkling-2-small` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 50% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
