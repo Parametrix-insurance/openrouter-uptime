@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T00:48:22+00:00 UTC)
+## Current status (2026-11-30T01:05:51+00:00 UTC)
 
 475 models polled, 1433 inference endpoints:
-up 1002, degraded 27, down 13, idle 391.
+up 996, degraded 33, down 12, idle 392.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `fireworks` | Fireworks | 77% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
 | `fireworks/ember-1` | `fireworks` | Fireworks | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 21% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 34% | 60% |
+| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 60% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 60% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 58% | 100% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 84% | 100% |
-| `z-ai/glm-5.3` | `novita/fp8` | Novita | 43% | 40% |
+| `inclusionai/ling-3.2-flash` | `antdigital/fp8` | Ant Digital | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 75% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `z-ai/glm-5.3` | `novita/fp8` | Novita | 43% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
