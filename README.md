@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-11-30T05:42:24+00:00 UTC)
+## Current status (2026-11-30T05:58:26+00:00 UTC)
 
 474 models polled, 1433 inference endpoints:
-up 1006, degraded 31, down 6, idle 390.
+up 1019, degraded 31, down 6, idle 377.
 
 Currently down (6):
 
@@ -96,10 +96,10 @@ Currently down (6):
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 56% | 75% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 56% | 100% |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 16% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | 100% |
+| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 36% | 0% |
+| `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 25% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
