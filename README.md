@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T00:59:18+00:00 UTC)
+## Current status (2026-12-01T01:36:28+00:00 UTC)
 
 472 models polled, 1419 inference endpoints:
-up 1004, degraded 29, down 13, idle 373.
+up 1026, degraded 35, down 14, idle 344.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 53% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 0% |
-| `minimax/minimax-m3.1-flash` | `inferact-vllm/nvfp4` | Inferact vLLM | 60% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k3` | `fireworks/fast` | Fireworks | 25% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 79% | 100% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 43% | 0% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 50% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 63% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 94% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 38% | 100% |
+| `minimax/minimax-m3.1-flash` | `inferact-vllm/nvfp4` | Inferact vLLM | 70% | 100% |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 55% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 71% | 100% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 36% | 40% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 21% | 50% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 29% | 20% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `novita/fp8` | Novita | 93% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
