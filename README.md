@@ -85,29 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T02:36:56+00:00 UTC)
+## Current status (2026-12-01T03:02:33+00:00 UTC)
 
-472 models polled, 1413 inference endpoints:
-up 1009, degraded 34, down 14, idle 356.
+472 models polled, 1414 inference endpoints:
+up 1008, degraded 28, down 10, idle 368.
 
-Currently down (14):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 66% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `alibaba` | Alibaba | 40% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3-235b-a22b-2507` | `venice/fp8` | Venice | 80% | 60% |
-| `qwen/qwen3-coder` | `deepinfra/turbo` | DeepInfra | 0% | 0% |
-| `qwen/qwen3-coder` | `venice/fp8` | Venice | 33% | 25% |
-| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 25% | 33% |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 53% | 60% |
+| `deepseek/deepseek-v4-flash-0731` | `novita/fp8` | Novita | 70% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 45% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 16% | 0% |
+| `qwen/qwen3-vl-235b-a22b-instruct` | `venice/fp8` | Venice | 33% | 0% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 39% | 25% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
