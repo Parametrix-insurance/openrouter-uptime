@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T22:31:18+00:00 UTC)
+## Current status (2026-12-01T23:00:52+00:00 UTC)
 
-469 models polled, 1391 inference endpoints:
-up 988, degraded 39, down 10, idle 354.
+469 models polled, 1392 inference endpoints:
+up 991, degraded 38, down 12, idle 351.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | 100% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 17% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
-| `moonshotai/kimi-k2.6` | `parasail/int4` | Parasail | 0% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 18% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 37% | 0% |
-| `z-ai/glm-5.3-flash` | `streamlake/fp8` | StreamLake | 52% | 25% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 63% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 10% | 20% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 67% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 55% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 12% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 40% | n/a |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
