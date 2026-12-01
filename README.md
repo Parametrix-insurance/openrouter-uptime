@@ -85,27 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T20:59:42+00:00 UTC)
+## Current status (2026-12-01T21:29:20+00:00 UTC)
 
 469 models polled, 1390 inference endpoints:
-up 993, degraded 38, down 12, idle 347.
+up 985, degraded 31, down 9, idle 365.
 
-Currently down (12):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-3-27b-it` | `deepinfra/fp8/priority` | DeepInfra | 74% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 81% | 20% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 7% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 27% | 80% |
-| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 37% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 55% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 44% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 13% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 50% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 53% | 40% |
+| `openai/gpt-oss-120b` | `nebius/fp4` | Nebius | 79% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
