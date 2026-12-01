@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-01T19:47:06+00:00 UTC)
+## Current status (2026-12-01T20:06:47+00:00 UTC)
 
 470 models polled, 1391 inference endpoints:
-up 1009, degraded 34, down 10, idle 338.
+up 1006, degraded 32, down 11, idle 342.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 50% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 10% | 20% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 41% | 75% |
-| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 0% | 0% |
-| `z-ai/glm-5.3` | `akashml/fp4` | AkashML | 75% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 17% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 50% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 30% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 43% | 100% |
+| `x-ai/grok-4.20-multi-agent` | `xai/zdr` | xAI | 60% | 100% |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
