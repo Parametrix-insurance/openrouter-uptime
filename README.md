@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T11:43:12+00:00 UTC)
+## Current status (2026-12-02T11:59:51+00:00 UTC)
 
-465 models polled, 1398 inference endpoints:
-up 981, degraded 43, down 13, idle 361.
+465 models polled, 1397 inference endpoints:
+up 984, degraded 39, down 11, idle 363.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `featherless/mxfp4` | Featherless | 50% | 100% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | 0% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 37% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 50% | 100% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 40% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 76% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | 25% |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 25% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 27% | 0% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 30% | 40% |
+| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 50% |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 0% | 0% |
+| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 31% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 37% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
