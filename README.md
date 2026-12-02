@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T18:35:44+00:00 UTC)
+## Current status (2026-12-02T18:58:30+00:00 UTC)
 
 465 models polled, 1393 inference endpoints:
-up 999, degraded 46, down 10, idle 338.
+up 1005, degraded 33, down 10, idle 345.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 12% | 0% |
-| `deepseek/deepseek-v3.2` | `featherless/fp8` | Featherless | 70% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 40% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 43% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 33% | n/a |
+| `deepseek/deepseek-v4-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 91% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `coreweave/fp8` | CoreWeave | 83% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `mancer/fp8` | Mancer 2 | 92% | 100% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 47% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 50% | 60% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 43% | 100% |
+| `thinkingmachines/inkling-2-small` | `modal/nvfp4` | Modal | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
