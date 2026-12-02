@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T09:31:02+00:00 UTC)
+## Current status (2026-12-02T09:50:52+00:00 UTC)
 
-465 models polled, 1398 inference endpoints:
-up 978, degraded 38, down 25, idle 357.
+465 models polled, 1397 inference endpoints:
+up 989, degraded 44, down 16, idle 348.
 
-Currently down (25):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 22% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | 0% |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 56% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 21% | 33% |
-| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 0% | n/a |
-| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | 0% | n/a |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 46% | 100% |
-| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 67% | 100% |
-| `z-ai/glm-5` | `z-ai/fp8` | Z.AI | 40% | 100% |
-| `z-ai/glm-5-turbo` | `z-ai` | Z.AI | 11% | n/a |
-| plus 10 more | | | | |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 40% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 30% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 46% | 50% |
+| `openai/gpt-5.4-mini` | `openai` | OpenAI | 67% | 0% |
+| `z-ai/glm-5.2` | `z-ai/fp8` | Z.AI | 14% | 100% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 47% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 7% | 40% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
