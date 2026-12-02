@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T10:04:14+00:00 UTC)
+## Current status (2026-12-02T10:28:46+00:00 UTC)
 
 465 models polled, 1398 inference endpoints:
-up 998, degraded 41, down 17, idle 342.
+up 1009, degraded 38, down 14, idle 337.
 
-Currently down (17):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | 25% |
-| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 29% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 10% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 33% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 60% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 25% | 25% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 13% | 80% |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 22% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 23% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 33% | 100% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 48% | 60% |
-| `openai/gpt-6.2-astra` | `amazon-bedrock/global` | Amazon Bedrock | 56% | 20% |
-| `qwen/qwen3.5-35b-a3b` | `parasail/fp8` | Parasail | 71% | 0% |
-| `z-ai/glm-5.1` | `chutes/fp8` | Chutes | 62% | 50% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 43% | 80% |
-| plus 2 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 7% | 50% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 64% | n/a |
+| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 0% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 47% | 60% |
+| `qwen/qwen3.5-35b-a3b` | `parasail/fp8` | Parasail | 50% | n/a |
+| `z-ai/glm-5.1` | `chutes/fp8` | Chutes | 21% | 100% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 40% | 100% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 53% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
