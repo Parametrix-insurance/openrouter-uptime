@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T09:07:02+00:00 UTC)
+## Current status (2026-12-02T09:31:02+00:00 UTC)
 
-465 models polled, 1397 inference endpoints:
-up 983, degraded 29, down 29, idle 356.
+465 models polled, 1398 inference endpoints:
+up 978, degraded 38, down 25, idle 357.
 
-Currently down (29):
+Currently down (25):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 22% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | 100% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 19% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 56% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 0% | 0% |
-| `meta/muse-wonder` | `google-vertex/global` | Google | 73% | 100% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 29% | 33% |
-| `openai/gpt-6.2-sol` | `azure` | Azure | 10% | 60% |
-| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 10% | 60% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 97% | 100% |
-| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 0% | 0% |
-| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | 0% | 0% |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 0% | 0% |
-| plus 14 more | | | | |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 21% | 33% |
+| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 0% | n/a |
+| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | 0% | n/a |
+| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 46% | 100% |
+| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 67% | 100% |
+| `z-ai/glm-5` | `z-ai/fp8` | Z.AI | 40% | 100% |
+| `z-ai/glm-5-turbo` | `z-ai` | Z.AI | 11% | n/a |
+| plus 10 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
