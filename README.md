@@ -85,24 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T04:04:25+00:00 UTC)
+## Current status (2026-12-02T04:31:42+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 968, degraded 32, down 9, idle 383.
+up 973, degraded 49, down 16, idle 354.
 
-Currently down (9):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 93% | 100% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat` | `streamlake` | StreamLake | 53% | 80% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | n/a |
+| `deepseek/deepseek-r1-0528` | `streamlake` | StreamLake | 55% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | 50% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 43% | 40% |
-| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 55% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 85% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 33% | 0% |
+| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 60% | 40% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5` | `streamlake/fp8` | StreamLake | 71% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
