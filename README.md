@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T22:28:16+00:00 UTC)
+## Current status (2026-12-02T22:42:25+00:00 UTC)
 
 466 models polled, 1390 inference endpoints:
-up 1007, degraded 27, down 7, idle 349.
+up 998, degraded 28, down 7, idle 357.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 56% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `mistralai/mistral-large-2407` | `mistral/zdr` | Mistral | 0% | n/a |
 | `mistralai/mistral-large-2407` | `mistral` | Mistral | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
