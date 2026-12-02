@@ -85,25 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T18:58:30+00:00 UTC)
+## Current status (2026-12-02T19:27:07+00:00 UTC)
 
-465 models polled, 1393 inference endpoints:
-up 1005, degraded 33, down 10, idle 345.
+464 models polled, 1389 inference endpoints:
+up 993, degraded 46, down 13, idle 337.
 
-Currently down (10):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 43% | 0% |
-| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 33% | n/a |
-| `deepseek/deepseek-v4-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 91% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `coreweave/fp8` | CoreWeave | 83% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 12% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 69% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 43% | 100% |
-| `thinkingmachines/inkling-2-small` | `modal/nvfp4` | Modal | 40% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 64% | 0% |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 47% | 0% |
+| `openai/gpt-oss-120b` | `venice/int4` | Venice | 74% | 100% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
