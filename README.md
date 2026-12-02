@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T17:26:40+00:00 UTC)
+## Current status (2026-12-02T17:41:59+00:00 UTC)
 
 465 models polled, 1397 inference endpoints:
-up 1007, degraded 41, down 11, idle 338.
+up 1002, degraded 41, down 10, idle 344.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 20% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 72% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 77% | 100% |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | 75% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 50% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
-| `undi95/remm-slerp-l2-13b` | `mancer/fp8` | Mancer 2 | 62% | 100% |
-| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 43% | 80% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | 20% |
+| `undi95/remm-slerp-l2-13b` | `mancer/fp8` | Mancer 2 | 75% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
