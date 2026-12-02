@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T21:48:56+00:00 UTC)
+## Current status (2026-12-02T22:04:31+00:00 UTC)
 
 466 models polled, 1391 inference endpoints:
-up 1009, degraded 27, down 14, idle 341.
+up 1020, degraded 24, down 12, idle 335.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 28% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 50% | 25% |
 | `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 53% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `moonshotai/kimi-k3` | `kt` | KT | 91% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 67% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 25% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 63% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 80% |
-| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 60% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 50% | 60% |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | 25% | n/a |
+| `z-ai/glm-5.3-flash` | `sail-research/fp4` | Sail Research | 20% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
