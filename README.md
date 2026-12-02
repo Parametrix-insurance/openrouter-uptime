@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-02T07:35:16+00:00 UTC)
+## Current status (2026-12-02T08:04:47+00:00 UTC)
 
-469 models polled, 1400 inference endpoints:
-up 976, degraded 38, down 24, idle 362.
+465 models polled, 1396 inference endpoints:
+up 1004, degraded 32, down 25, idle 335.
 
-Currently down (24):
+Currently down (25):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 23% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 17% | 60% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 42% | 75% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/lyria-3-clip-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 7% | 20% |
-| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 33% | n/a |
-| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 17% | 100% |
-| `z-ai/glm-4.5-air` | `z-ai/fp8` | Z.AI | 0% | n/a |
-| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 23% | 100% |
-| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 30% | 100% |
-| `z-ai/glm-5` | `z-ai/fp8` | Z.AI | 27% | 100% |
-| plus 9 more | | | | |
+| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 3% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `io-net/nvfp4` | Io Net | 0% | 0% |
+| `openai/gpt-6.2-sol` | `azure` | Azure | 17% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 17% | 0% |
+| `z-ai/glm-4.5` | `z-ai/fp8` | Z.AI | 33% | n/a |
+| `z-ai/glm-4.6v` | `z-ai/fp8` | Z.AI | 38% | 0% |
+| `z-ai/glm-4.7` | `z-ai/fp4` | Z.AI | 45% | 0% |
+| plus 10 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -118,7 +118,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-15 13:19** — **3 models removed from the catalog in one poll**: `qwen/qwen3-vl-30b-a3b-thinking`, `stepfun/step-3.5-flash`, `tencent/hunyuan-a13b-instruct`.
 - **2026-11-17 18:26** — **3 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro`, `openai/gpt-6.2-sol`, `openai/gpt-6.2-sol-pro`.
 - **2026-11-17 21:22** — provider `pearl-research` changed its status page.
 - **2026-11-17 23:00** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
@@ -130,6 +129,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-11-25 20:38** — **3 models added to the catalog in one poll**: `mistralai/codestral-2508:batch`, `mistralai/ministral-8b-2512:batch`, `mistralai/mistral-small-2603:batch`.
 - **2026-11-30 15:25** — **3 models removed from the catalog in one poll**: `nex-agi/nex-n2.5-mini`, `nex-agi/nex-n2.5-pro`, `nex-agi/nex-n2.6`.
 - **2026-12-01 13:07** — **4 models removed from the catalog in one poll**: `google/gemini-2.5-flash`, `google/gemini-2.5-pro`, `openai/gpt-5-image-mini`, `sao10k/l3.1-euryale-70b`.
+- **2026-12-02 08:04** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
