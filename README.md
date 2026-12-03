@@ -85,25 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T06:42:32+00:00 UTC)
+## Current status (2026-12-03T07:13:31+00:00 UTC)
 
 468 models polled, 1391 inference endpoints:
-up 977, degraded 39, down 10, idle 365.
+up 971, degraded 37, down 15, idle 368.
 
-Currently down (10):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 31% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 83% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 8% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 39% | 60% |
 | `google/gemini-4-carbon` | `google-vertex/global` | Google | 0% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | 0% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 60% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 30% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 56% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 37% | 80% |
+| `z-ai/glm-4.7-flash` | `cloudflare` | Cloudflare | 47% | 20% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
