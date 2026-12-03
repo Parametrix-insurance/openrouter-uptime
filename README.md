@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T11:01:43+00:00 UTC)
+## Current status (2026-12-03T11:27:59+00:00 UTC)
 
 468 models polled, 1392 inference endpoints:
-up 999, degraded 34, down 16, idle 343.
+up 1008, degraded 31, down 17, idle 336.
 
-Currently down (16):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 30% | 25% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 60% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 45% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 22% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 17% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | n/a |
 | `ibm-granite/granite-4.2-8b` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 20% | 60% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 60% | 100% |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 89% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 23% | 0% |
-| `tencent/hy4-flash` | `pearl-research/fp8` | Pearl Research | 63% | 100% |
-| plus 1 more | | | | |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 50% | 50% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 53% | 80% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 93% | 80% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
