@@ -85,21 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T22:27:42+00:00 UTC)
+## Current status (2026-12-03T22:44:02+00:00 UTC)
 
-468 models polled, 1388 inference endpoints:
-up 984, degraded 31, down 6, idle 367.
+468 models polled, 1390 inference endpoints:
+up 979, degraded 28, down 15, idle 368.
 
-Currently down (6):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 77% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 0% |
-| `z-ai/glm-5.3-flash` | `river` | River | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-coder` | `venice/fp8` | Venice | 50% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 33% | 33% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | n/a |
+| `z-ai/glm-5.3-flash` | `river` | River | 23% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
