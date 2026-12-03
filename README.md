@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T23:02:05+00:00 UTC)
+## Current status (2026-12-03T23:26:24+00:00 UTC)
 
-468 models polled, 1391 inference endpoints:
-up 975, degraded 29, down 10, idle 377.
+468 models polled, 1390 inference endpoints:
+up 986, degraded 29, down 12, idle 363.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 30% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 73% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 37% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 50% | n/a |
-| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 60% | 100% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 29% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.2-astra` | `azure` | Azure | 57% | 60% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 71% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 80% |
+| `z-ai/glm-5.3` | `mistral/zdr` | Mistral | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
