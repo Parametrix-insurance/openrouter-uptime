@@ -85,31 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T18:04:01+00:00 UTC)
+## Current status (2026-12-03T18:31:57+00:00 UTC)
 
 468 models polled, 1389 inference endpoints:
-up 1004, degraded 29, down 19, idle 337.
+up 993, degraded 33, down 10, idle 353.
 
-Currently down (19):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 15% | 67% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 52% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 37% | 20% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 50% | n/a |
-| `google/gemini-4-neon` | `google-ai-studio/flex` | Google AI Studio | 47% | 100% |
-| `google/gemini-4-neon` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 6% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 81% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 44% | n/a |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 57% | 100% |
-| `moonshotai/kimi-k2.6` | `venice/int4` | Venice | 17% | n/a |
-| plus 4 more | | | | |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 43% | n/a |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 33% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 20% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 69% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
