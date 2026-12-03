@@ -85,18 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T03:52:52+00:00 UTC)
+## Current status (2026-12-03T04:30:00+00:00 UTC)
 
-469 models polled, 1393 inference endpoints:
-up 982, degraded 36, down 3, idle 372.
+469 models polled, 1394 inference endpoints:
+up 985, degraded 32, down 12, idle 365.
 
-Currently down (3):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 50% | 50% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 23% | 100% |
+| `deepseek/deepseek-r1-0528` | `featherless/fp4` | Featherless | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 67% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 0% | n/a |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `openai/gpt-oss-20b` | `primeintellect/fp4` | PrimeIntellect | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.2` | `alibaba/fp8` | Alibaba | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 61% | 67% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
