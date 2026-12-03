@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T16:33:07+00:00 UTC)
+## Current status (2026-12-03T16:49:34+00:00 UTC)
 
 468 models polled, 1388 inference endpoints:
-up 988, degraded 38, down 22, idle 340.
+up 997, degraded 34, down 22, idle 335.
 
 Currently down (22):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 62% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 60% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 60% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 3% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 33% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 72% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 36% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 0% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global/priority` | Google | 50% | n/a |
 | `google/gemini-4-neon` | `google-ai-studio/flex` | Google AI Studio | 0% | 0% |
 | `google/gemini-4-neon` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemini-4-neon` | `google-ai-studio/priority` | Google AI Studio | n/a | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 12% | n/a |
-| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 44% | 0% |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 50% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 28% | 0% |
+| `moonshotai/kimi-k2.6` | `chutes/int4` | Chutes | 31% | 0% |
+| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 54% | 100% |
 | plus 7 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
