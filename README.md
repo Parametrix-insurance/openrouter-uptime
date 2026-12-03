@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-03T03:06:09+00:00 UTC)
+## Current status (2026-12-03T03:31:47+00:00 UTC)
 
 469 models polled, 1393 inference endpoints:
-up 982, degraded 34, down 14, idle 363.
+up 1006, degraded 41, down 11, idle 335.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
-| `baidu/ernie-5.5-flash-preview:free` | `baidu` | Baidu | 50% | 100% |
-| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 20% | 0% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 33% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `featherless/fp4` | Featherless | 8% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | n/a | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | n/a |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 33% | 100% |
-| `qwen/qwen3.5-35b-a3b` | `venice` | Venice | 0% | 0% |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 4% | 0% |
-| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 14% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
+| `qwen/qwen3.5-35b-a3b` | `venice` | Venice | 0% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 19% | 20% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 7% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
