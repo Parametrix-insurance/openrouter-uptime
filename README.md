@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T18:29:41+00:00 UTC)
+## Current status (2026-12-04T18:42:12+00:00 UTC)
 
 470 models polled, 1393 inference endpoints:
-up 999, degraded 32, down 17, idle 345.
+up 1007, degraded 29, down 14, idle 343.
 
-Currently down (17):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 18% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
+| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 5% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 43% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
-| `google/gemini-4-argon` | `google-vertex/global` | Google | 33% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
+| `google/gemini-4-argon` | `google-vertex/global` | Google | 23% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 86% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 72% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `moonshotai/kimi-k2.5` | `siliconflow/int4` | SiliconFlow | 10% | 60% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 43% | 100% |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| plus 2 more | | | | |
+| `moonshotai/kimi-k2.5` | `siliconflow/int4` | SiliconFlow | 43% | 100% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 7% | 40% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 20% | n/a |
+| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 5% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
