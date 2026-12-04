@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T08:40:55+00:00 UTC)
+## Current status (2026-12-04T08:58:23+00:00 UTC)
 
 468 models polled, 1382 inference endpoints:
-up 958, degraded 52, down 10, idle 362.
+up 966, degraded 47, down 12, idle 357.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 36% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 37% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 53% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 80% | 100% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 83% | 100% |
-| `z-ai/glm-5.3-flash` | `baseten/fp8` | BaseTen | 80% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 64% | 75% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 21% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 30% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 48% | 25% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
