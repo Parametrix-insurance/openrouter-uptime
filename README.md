@@ -85,30 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T19:41:17+00:00 UTC)
+## Current status (2026-12-04T20:00:15+00:00 UTC)
 
-471 models polled, 1394 inference endpoints:
-up 1002, degraded 34, down 15, idle 343.
+474 models polled, 1394 inference endpoints:
+up 993, degraded 26, down 10, idle 365.
 
-Currently down (15):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 44% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 53% | 100% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 40% | 60% |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 39% | 100% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 27% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 47% | 60% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `venice` | Venice | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 45% | 0% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -117,8 +112,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-11-17 23:00** — **4 models added to the catalog in one poll**: `openai/gpt-6.2-astra-pro:batch`, `openai/gpt-6.2-astra:batch`, `openai/gpt-6.2-sol-pro:batch`, `openai/gpt-6.2-sol:batch`.
-- **2026-11-23 20:38** — provider `relace` changed its terms of service url.
 - **2026-11-23 20:38** — provider `relace` changed its privacy policy url.
 - **2026-11-23 20:38** — provider `relace` changed its status page.
 - **2026-11-24 16:26** — **3 models removed from the catalog in one poll**: `dots-studio/dots-3-note-preview:free`, `mistralai/mistral-medium-3`, `mistralai/mistral-medium-3.1`.
@@ -129,6 +122,8 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-02 08:04** — **4 models removed from the catalog in one poll**: `openai/gpt-4-turbo:batch`, `openai/gpt-4.1-nano:batch`, `openai/o3-mini:batch`, `openai/o4-mini:batch`.
 - **2026-12-03 00:56** — **3 models added to the catalog in one poll**: `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
 - **2026-12-03 23:02** — provider `celeris` changed its status page.
+- **2026-12-04 20:00** — **3 models added to the catalog in one poll**: `anthropic/claude-mythos-5`, `anthropic/claude-mythos-5.1`, `anthropic/claude-mythos-5.2`.
+- **2026-12-04 20:00** — provider `cohere` changed its terms of service url.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
