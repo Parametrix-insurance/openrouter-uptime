@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T10:23:41+00:00 UTC)
+## Current status (2026-12-04T10:39:57+00:00 UTC)
 
 468 models polled, 1382 inference endpoints:
-up 983, degraded 41, down 10, idle 348.
+up 1002, degraded 36, down 12, idle 332.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 17% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 27% | 25% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
-| `meta-llama/llama-3.3-70b-instruct` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 40% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 46% | 67% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 73% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 80% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 13% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 52% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 56% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
