@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T16:00:03+00:00 UTC)
+## Current status (2026-12-04T16:26:33+00:00 UTC)
 
 470 models polled, 1391 inference endpoints:
-up 1009, degraded 26, down 12, idle 344.
+up 1003, degraded 32, down 17, idle 339.
 
-Currently down (12):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 13% | 80% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 20% | n/a |
-| `moonshotai/kimi-k2.6` | `digitalocean` | DigitalOcean | 50% | n/a |
-| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 83% | 20% |
+| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 86% | 20% |
+| `nvidia/nemotron-3.5-lightning` | `venice/fp4` | Venice | 67% | 50% |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 0% | n/a |
+| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 53% | 60% |
+| `qwen/qwen3.8-27b` | `coreweave/fp8` | CoreWeave | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `alibaba` | Alibaba | 47% | 100% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
