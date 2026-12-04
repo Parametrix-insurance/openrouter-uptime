@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T08:58:23+00:00 UTC)
+## Current status (2026-12-04T09:25:15+00:00 UTC)
 
 468 models polled, 1382 inference endpoints:
-up 966, degraded 47, down 12, idle 357.
+up 975, degraded 34, down 16, idle 357.
 
-Currently down (12):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 20% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 33% | 33% |
+| `deepseek/deepseek-v4-pro` | `venice` | Venice | 57% | 0% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 70% | 80% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 36% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 64% | 75% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 21% | n/a |
-| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 30% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 48% | 25% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 25% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 63% | 40% |
+| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 29% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 13% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `featherless/fp8` | Featherless | 54% | 33% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
