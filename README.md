@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T22:21:43+00:00 UTC)
+## Current status (2026-12-04T22:39:07+00:00 UTC)
 
 474 models polled, 1391 inference endpoints:
-up 956, degraded 40, down 22, idle 373.
+up 964, degraded 32, down 19, idle 376.
 
-Currently down (22):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 14% | 20% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 21% | 33% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 4% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 15% | 0% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 33% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 53% | 80% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 4% | 20% |
-| `openai/gpt-oss-120b` | `together` | Together | 28% | 0% |
-| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 11% | 20% |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 0% | n/a |
-| plus 7 more | | | | |
+| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 77% | 100% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 37% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | 57% | 100% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 24% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 38% | n/a |
+| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | n/a | n/a |
+| `x-ai/grok-4.5` | `xai/zdr` | xAI | 13% | 80% |
+| `x-ai/grok-4.5` | `xai` | xAI | 3% | 20% |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
