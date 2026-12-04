@@ -85,21 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T02:42:06+00:00 UTC)
+## Current status (2026-12-04T02:58:22+00:00 UTC)
 
-468 models polled, 1383 inference endpoints:
-up 982, degraded 27, down 6, idle 368.
+468 models polled, 1382 inference endpoints:
+up 964, degraded 31, down 11, idle 376.
 
-Currently down (6):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 86% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `primeintellect/fp8` | PrimeIntellect | 62% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
+| `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 40% | 0% |
+| `stepfun/step-5` | `stepfun/fp8` | StepFun | 0% | n/a |
+| `z-ai/glm-4.5-air` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
