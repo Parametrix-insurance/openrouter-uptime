@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T12:00:30+00:00 UTC)
+## Current status (2026-12-04T12:28:49+00:00 UTC)
 
-468 models polled, 1382 inference endpoints:
-up 1000, degraded 33, down 11, idle 338.
+469 models polled, 1383 inference endpoints:
+up 1013, degraded 21, down 14, idle 335.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 22% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 22% | 100% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 39% | 60% |
-| `moonshotai/kimi-k3.1-pro` | `digitalocean` | DigitalOcean | 40% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 60% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 34% | 75% |
-| `z-ai/glm-5.2` | `alibaba/fp8/us-east-1` | Alibaba | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 67% | 33% |
+| `moonshotai/kimi-k3.1-pro` | `digitalocean` | DigitalOcean | 7% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 43% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 60% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 60% |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 25% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
