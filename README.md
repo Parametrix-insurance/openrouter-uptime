@@ -85,23 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T21:40:09+00:00 UTC)
+## Current status (2026-12-04T21:59:56+00:00 UTC)
 
 474 models polled, 1391 inference endpoints:
-up 995, degraded 33, down 8, idle 355.
+up 982, degraded 30, down 19, idle 360.
 
-Currently down (8):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 30% | 40% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 43% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `together/us` | Together | 27% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 73% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 40% | 0% |
+| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 40% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 70% | 80% |
+| `openai/gpt-oss-120b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 84% | 0% |
+| `qwen/qwen3.8-27b` | `mancer/fp8` | Mancer 2 | 29% | 0% |
+| `x-ai/grok-4.5` | `xai/zdr` | xAI | 53% | 0% |
+| `x-ai/grok-4.5` | `xai` | xAI | 53% | 0% |
+| `x-ai/grok-4.6` | `xai/zdr` | xAI | 53% | 0% |
+| `x-ai/grok-4.6` | `xai` | xAI | 50% | 0% |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
