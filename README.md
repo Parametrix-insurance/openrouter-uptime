@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-04T05:59:16+00:00 UTC)
+## Current status (2026-12-04T06:32:16+00:00 UTC)
 
-468 models polled, 1382 inference endpoints:
-up 979, degraded 25, down 14, idle 364.
+468 models polled, 1381 inference endpoints:
+up 984, degraded 39, down 16, idle 342.
 
-Currently down (14):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 37% | 20% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | n/a | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 80% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 60% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 46% | 75% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `inclusionai/ling-3.0-flash` | `antdigital/fp8` | Ant Digital | 73% | 100% |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 69% | 100% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 44% | 100% |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 100% | 100% |
 | `qwen/qwen3.5-plus-20260420` | `alibaba` | Alibaba | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 60% | 80% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 67% | 100% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
