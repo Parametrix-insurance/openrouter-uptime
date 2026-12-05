@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T23:21:04+00:00 UTC)
+## Current status (2026-12-05T23:38:18+00:00 UTC)
 
 464 models polled, 1380 inference endpoints:
-up 940, degraded 43, down 16, idle 381.
+up 941, degraded 46, down 18, idle 375.
 
-Currently down (16):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `anthropic/claude-opus-4.6` | `google-vertex/global` | Google | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 58% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 29% | n/a |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-4-neon` | `google-vertex/global` | Google | 37% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 17% | 0% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 90% | 33% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 62% | 25% |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 61% | 0% |
-| `qwen/qwen4-35b-a3b` | `makora/fp4` | Makora | 83% | 100% |
-| `tngtech/deepseek-r1t2-chimera` | `featherless/fp4` | Featherless | 0% | 0% |
-| plus 1 more | | | | |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 11% | 40% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 87% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | n/a | n/a |
+| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 43% | 0% |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 65% | 100% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
