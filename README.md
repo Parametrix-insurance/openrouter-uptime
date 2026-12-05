@@ -85,25 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T00:43:03+00:00 UTC)
+## Current status (2026-12-05T01:02:56+00:00 UTC)
 
 471 models polled, 1383 inference endpoints:
-up 969, degraded 27, down 10, idle 377.
+up 965, degraded 32, down 5, idle 381.
 
-Currently down (10):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 63% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 59% | 75% |
-| `google/gemma-4-31b-it` | `kt` | KT | 80% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 71% | 100% |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `openai/gpt-6.2-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 14% | 0% |
-| `qwen/qwen3-30b-a3b-instruct-2507` | `nebius/fp8` | Nebius | 52% | 0% |
+| `openai/gpt-6.2-sol-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 29% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
