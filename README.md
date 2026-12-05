@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T21:21:00+00:00 UTC)
+## Current status (2026-12-05T21:39:19+00:00 UTC)
 
 464 models polled, 1379 inference endpoints:
-up 966, degraded 31, down 11, idle 371.
+up 952, degraded 37, down 18, idle 372.
 
-Currently down (11):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -98,13 +98,18 @@ Currently down (11):
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-4-neon` | `google-vertex/global` | Google | 7% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 18% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `relace/fp4` | Relace | 60% | 60% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 71% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 14% | n/a |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 77% | 60% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 10% | n/a |
+| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 70% | 100% |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 67% | 100% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 58% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
