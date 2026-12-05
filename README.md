@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T15:20:29+00:00 UTC)
+## Current status (2026-12-05T15:38:14+00:00 UTC)
 
 472 models polled, 1386 inference endpoints:
-up 969, degraded 27, down 15, idle 375.
+up 958, degraded 37, down 15, idle 376.
 
 Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 100% |
-| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 50% | 100% |
-| `openai/gpt-4.1-mini` | `azure` | Azure | 87% | 100% |
-| `openai/gpt-oss-120b` | `akashml/fp4` | AkashML | 20% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 47% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 50% | n/a |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 63% | 80% |
+| `openai/gpt-oss-120b` | `akashml/fp4` | AkashML | 23% | 100% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 95% | 80% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 33% | 100% |
+| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 67% | 80% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 56% | 50% |
+| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 50% | 80% |
+| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 52% | 80% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 25% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
