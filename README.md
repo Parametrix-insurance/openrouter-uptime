@@ -85,27 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T17:38:22+00:00 UTC)
+## Current status (2026-12-05T17:58:22+00:00 UTC)
 
 472 models polled, 1388 inference endpoints:
-up 973, degraded 31, down 12, idle 372.
+up 978, degraded 24, down 11, idle 375.
 
-Currently down (12):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 57% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 57% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 10% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `moonshotai/kimi-k3` | `alibaba` | Alibaba | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 83% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `coreweave/bf16` | CoreWeave | 73% | n/a |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 73% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `darkbloom/fp4` | Darkbloom | 60% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 53% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
