@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-05T14:20:53+00:00 UTC)
+## Current status (2026-12-05T14:38:25+00:00 UTC)
 
-472 models polled, 1388 inference endpoints:
-up 977, degraded 23, down 11, idle 377.
+472 models polled, 1387 inference endpoints:
+up 970, degraded 26, down 13, idle 378.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 40% | 50% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | n/a | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl` | `primeintellect/nvfp4` | PrimeIntellect | 50% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 32% | 20% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 25% | 50% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 60% | 50% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
+| `openai/gpt-oss-120b` | `akashml/fp4` | AkashML | 97% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 32% | 100% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 31% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
