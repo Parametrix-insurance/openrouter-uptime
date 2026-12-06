@@ -85,28 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-06T16:38:25+00:00 UTC)
+## Current status (2026-12-06T17:00:26+00:00 UTC)
 
 464 models polled, 1383 inference endpoints:
-up 954, degraded 28, down 13, idle 388.
+up 956, degraded 28, down 14, idle 385.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/priority` | DeepInfra | 90% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 67% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 17% | 0% |
-| `openai/gpt-5.6-sol` | `openai` | OpenAI | 17% | 0% |
-| `openai/gpt-6-luna` | `google-vertex/global` | Google | 43% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 8% | 20% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 77% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 0% | n/a |
+| `openai/gpt-5.6-sol` | `openai` | OpenAI | 40% | 100% |
+| `openai/gpt-6-luna` | `google-vertex/global` | Google | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
