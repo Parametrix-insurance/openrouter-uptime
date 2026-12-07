@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T18:59:12+00:00 UTC)
+## Current status (2026-12-07T19:49:12+00:00 UTC)
 
-465 models polled, 1381 inference endpoints:
-up 989, degraded 35, down 7, idle 350.
+465 models polled, 1378 inference endpoints:
+up 994, degraded 28, down 10, idle 346.
 
-Currently down (7):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 40% | 100% |
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | n/a |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 67% | 100% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 48% | 33% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
