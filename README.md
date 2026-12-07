@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T13:39:24+00:00 UTC)
+## Current status (2026-12-07T13:58:44+00:00 UTC)
 
 464 models polled, 1387 inference endpoints:
-up 997, degraded 50, down 23, idle 317.
+up 981, degraded 52, down 18, idle 336.
 
-Currently down (23):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | n/a | n/a |
-| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 5% | n/a |
+| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 57% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-ai-studio/flex` | Google AI Studio | 47% | 20% |
-| `google/gemini-3.7-flash` | `google-ai-studio/flex` | Google AI Studio | 20% | 80% |
-| `google/gemini-3.7-flash` | `google-ai-studio` | Google AI Studio | 13% | 80% |
-| `google/gemini-3.8-flash` | `google-ai-studio/flex` | Google AI Studio | 17% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 0% |
-| `google/gemini-3.8-flash` | `google-ai-studio` | Google AI Studio | 20% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 100% |
 | `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 30% | 0% |
-| plus 8 more | | | | |
+| `google/gemma-3-12b-it` | `nextbit/int4` | NextBit | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 38% | n/a |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
