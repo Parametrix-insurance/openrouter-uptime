@@ -85,25 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-07T22:23:59+00:00 UTC)
+## Current status (2026-12-07T22:40:36+00:00 UTC)
 
 470 models polled, 1374 inference endpoints:
-up 978, degraded 30, down 10, idle 356.
+up 965, degraded 35, down 15, idle 359.
 
-Currently down (10):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/nova-premier-v1` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
 | `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 43% | 40% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
 | `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 23% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 47% | 60% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 50% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 50% | 0% |
+| `google/gemma-4-31b-it` | `chutes/fp4` | Chutes | 35% | 100% |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 63% | 50% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 82% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 54% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
+| `thinkingmachines/inkling` | `together` | Together | 83% | 60% |
+| `thinkingmachines/inkling` | `together/us` | Together | 88% | 67% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
