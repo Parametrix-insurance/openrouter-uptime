@@ -85,23 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T13:59:03+00:00 UTC)
+## Current status (2026-12-08T14:24:18+00:00 UTC)
 
 471 models polled, 1375 inference endpoints:
-up 996, degraded 31, down 8, idle 340.
+up 993, degraded 50, down 15, idle 317.
 
-Currently down (8):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 11% | 33% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 55% | 25% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 30% | 50% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 3% | 0% |
-| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 83% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 48% | 50% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 8% | 20% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 70% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 22% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 86% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
