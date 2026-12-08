@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T11:23:56+00:00 UTC)
+## Current status (2026-12-08T11:39:16+00:00 UTC)
 
-471 models polled, 1376 inference endpoints:
-up 969, degraded 44, down 15, idle 348.
+470 models polled, 1374 inference endpoints:
+up 983, degraded 30, down 20, idle 341.
 
-Currently down (15):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 67% | 67% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 33% | 80% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/us` | Wafer | 63% | 100% |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 47% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 18% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 53% | 75% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
+| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 75% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 37% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 63% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `wafer/us` | Wafer | 80% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 60% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 59% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 77% | 100% |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
