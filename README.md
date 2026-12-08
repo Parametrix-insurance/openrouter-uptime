@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T16:25:05+00:00 UTC)
+## Current status (2026-12-08T16:39:34+00:00 UTC)
 
-476 models polled, 1381 inference endpoints:
-up 1014, degraded 41, down 15, idle 311.
+475 models polled, 1380 inference endpoints:
+up 1015, degraded 34, down 12, idle 319.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 22% | 80% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 84% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 50% | 50% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 43% | 67% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 34% | 75% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 47% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 82% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 20% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
+| `inclusionai/ling-3.1-flash` | `antdigital/fp8` | Ant Digital | 41% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 63% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
