@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-08T14:24:18+00:00 UTC)
+## Current status (2026-12-08T14:38:41+00:00 UTC)
 
 471 models polled, 1375 inference endpoints:
-up 993, degraded 50, down 15, idle 317.
+up 972, degraded 55, down 17, idle 331.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 83% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 48% | 50% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 62% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 8% | 20% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 70% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 22% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thedrummer/unslopnemo-12b` | `parasail/bf16` | Parasail | 86% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 25% | 67% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 26% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 13% | 20% |
+| `google/gemini-3.7-flash` | `google-ai-studio` | Google AI Studio | 53% | 40% |
+| `google/gemini-3.8-flash` | `google-ai-studio/flex` | Google AI Studio | 57% | 40% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 20% |
+| `google/gemini-3.8-flash` | `google-ai-studio` | Google AI Studio | 53% | 40% |
+| `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | 0% |
+| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 57% | 60% |
+| `google/gemini-4-neon` | `google-ai-studio` | Google AI Studio | 53% | 40% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 10% | 40% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
