@@ -85,25 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T17:00:44+00:00 UTC)
+## Current status (2026-12-09T17:24:21+00:00 UTC)
 
 475 models polled, 1384 inference endpoints:
-up 992, degraded 38, down 10, idle 344.
+up 983, degraded 37, down 15, idle 349.
 
-Currently down (10):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 69% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 79% | 20% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 10% | 20% |
-| `google/gemma-3-12b-it` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | 100% |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | n/a | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 30% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 20% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 10% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 25% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 40% | 20% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 36% | 67% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 37% | 50% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 40% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 20% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 43% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
