@@ -85,21 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T07:42:31+00:00 UTC)
+## Current status (2026-12-09T07:58:47+00:00 UTC)
 
 476 models polled, 1380 inference endpoints:
-up 972, degraded 46, down 6, idle 356.
+up 977, degraded 40, down 12, idle 351.
 
-Currently down (6):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 83% | 40% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 53% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | 100% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 9% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 40% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 54% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
