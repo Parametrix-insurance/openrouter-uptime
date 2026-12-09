@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T04:00:35+00:00 UTC)
+## Current status (2026-12-09T04:28:06+00:00 UTC)
 
-476 models polled, 1380 inference endpoints:
-up 979, degraded 38, down 9, idle 354.
+476 models polled, 1381 inference endpoints:
+up 994, degraded 33, down 7, idle 347.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 47% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 5% | 0% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `openai/gpt-5-image` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 22% | 20% |
-| `openai/gpt-oss-120b` | `amazon-bedrock` | Amazon Bedrock | 83% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 75% | n/a |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 37% | 20% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 44% | n/a |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 43% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
