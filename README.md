@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T19:23:41+00:00 UTC)
+## Current status (2026-12-09T19:39:22+00:00 UTC)
 
-475 models polled, 1386 inference endpoints:
-up 962, degraded 46, down 43, idle 335.
+475 models polled, 1387 inference endpoints:
+up 955, degraded 47, down 41, idle 344.
 
-Currently down (43):
+Currently down (41):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `alibaba` | Alibaba | 69% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `alibaba` | Alibaba | 81% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 46% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 67% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 78% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 42% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen-plus` | `alibaba` | Alibaba | 36% | 100% |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 77% | 100% |
-| plus 28 more | | | | |
+| `deepseek/deepseek-v4-pro` | `alibaba/fp8` | Alibaba | 50% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `alibaba` | Alibaba | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 71% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 54% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 87% | 20% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 97% | 80% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
+| `moonshotai/kimi-k3` | `alibaba` | Alibaba | 40% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 57% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 0% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
+| plus 26 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
