@@ -85,28 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T11:42:58+00:00 UTC)
+## Current status (2026-12-09T11:58:23+00:00 UTC)
 
 475 models polled, 1381 inference endpoints:
-up 962, degraded 44, down 13, idle 362.
+up 968, degraded 36, down 15, idle 362.
 
-Currently down (13):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 4% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 3% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `makora/fp8` | Makora | 50% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 33% | 0% |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 48% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 72% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 76% | 25% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 57% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 7% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `makora/fp8` | Makora | 43% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 60% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 35% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 20% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 45% | 50% |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 38% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 43% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 40% | 20% |
+| `x-ai/grok-4.7` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 41% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 60% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 33% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
