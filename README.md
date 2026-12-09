@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T13:26:31+00:00 UTC)
+## Current status (2026-12-09T13:41:23+00:00 UTC)
 
-475 models polled, 1380 inference endpoints:
-up 986, degraded 34, down 10, idle 350.
+475 models polled, 1381 inference endpoints:
+up 994, degraded 34, down 11, idle 342.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 28% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 74% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 7% | 20% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 87% | 20% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | n/a |
+| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 47% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 80% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 8% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 11% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 76% | n/a |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 58% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 13% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 64% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
