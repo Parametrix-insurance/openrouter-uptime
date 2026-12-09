@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T18:02:38+00:00 UTC)
+## Current status (2026-12-09T18:29:01+00:00 UTC)
 
 475 models polled, 1386 inference endpoints:
-up 1002, degraded 26, down 12, idle 346.
+up 1000, degraded 34, down 8, idle 344.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 80% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 5% | 50% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 100% | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 40% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 8% | 50% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 0% | 0% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 46% | n/a |
-| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 60% | 100% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 54% | 40% |
+| `thinkingmachines/inkling` | `together` | Together | 80% | 40% |
+| `thinkingmachines/inkling` | `together/us` | Together | 44% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
