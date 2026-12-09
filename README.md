@@ -85,27 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T12:32:32+00:00 UTC)
+## Current status (2026-12-09T12:52:42+00:00 UTC)
 
-475 models polled, 1381 inference endpoints:
-up 975, degraded 34, down 12, idle 360.
+475 models polled, 1380 inference endpoints:
+up 967, degraded 35, down 8, idle 370.
 
-Currently down (12):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 43% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 83% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 33% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 7% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 17% | n/a |
-| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 29% | 80% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 40% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 7% | 0% |
+| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 10% | 0% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 87% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 30% | 40% |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 71% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
