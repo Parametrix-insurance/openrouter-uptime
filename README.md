@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T21:02:40+00:00 UTC)
+## Current status (2026-12-09T21:25:10+00:00 UTC)
 
-475 models polled, 1387 inference endpoints:
-up 967, degraded 28, down 31, idle 361.
+475 models polled, 1386 inference endpoints:
+up 959, degraded 41, down 30, idle 356.
 
-Currently down (31):
+Currently down (30):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-fable-5.2` | `azure` | Azure | 50% | 0% |
-| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 67% | 0% |
-| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 50% | 0% |
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 50% | 0% |
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 3% | 0% |
+| `anthropic/claude-fable-5.2` | `azure` | Azure | 57% | 40% |
+| `anthropic/claude-haiku-4.5` | `azure/global` | Azure | 0% | n/a |
+| `anthropic/claude-haiku-5.5` | `azure/global` | Azure | 57% | 40% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 54% | 33% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 16% | 33% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | 100% |
-| `openai/gpt-5.1` | `azure` | Azure | n/a | n/a |
-| `openai/gpt-5.1-codex-mini` | `azure` | Azure | 100% | n/a |
-| `openai/gpt-5.2` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-5.4` | `azure` | Azure | 46% | 0% |
-| `openai/gpt-5.4-mini` | `azure` | Azure | 50% | 0% |
-| `openai/gpt-5.4-nano` | `azure` | Azure | 48% | 0% |
-| `openai/gpt-5.5` | `azure` | Azure | 40% | 0% |
-| plus 16 more | | | | |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | n/a |
+| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 44% | 20% |
+| `openai/gpt-5.1-codex` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-5.2` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 54% | 50% |
+| `openai/gpt-5.4-mini` | `azure` | Azure | 57% | 40% |
+| plus 15 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
