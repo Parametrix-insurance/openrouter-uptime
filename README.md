@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T01:58:51+00:00 UTC)
+## Current status (2026-12-09T02:27:46+00:00 UTC)
 
-476 models polled, 1382 inference endpoints:
-up 992, degraded 33, down 12, idle 345.
+476 models polled, 1381 inference endpoints:
+up 989, degraded 40, down 14, idle 338.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/ergo-1.0` | `featherless/mxfp4` | Featherless | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 60% |
-| `deepseek/deepseek-v4-flash-0731` | `digitalocean` | DigitalOcean | 33% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 90% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 67% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | 100% |
-| `meta/muse-spark-open` | `together` | Together | 44% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 62% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | 40% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | 60% |
+| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 50% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
+| `thinkingmachines/inkling-2-small` | `primeintellect/fast` | PrimeIntellect | 25% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 63% | 100% |
+| `z-ai/glm-5.1` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
