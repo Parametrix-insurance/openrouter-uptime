@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T22:25:37+00:00 UTC)
+## Current status (2026-12-09T22:40:31+00:00 UTC)
 
-475 models polled, 1395 inference endpoints:
-up 993, degraded 31, down 13, idle 358.
+475 models polled, 1399 inference endpoints:
+up 995, degraded 34, down 10, idle 360.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
 | `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 31% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 73% | 50% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 63% | 60% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | 50% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 55% | 100% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 67% | 80% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 31% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
