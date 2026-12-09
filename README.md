@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T17:24:21+00:00 UTC)
+## Current status (2026-12-09T17:40:00+00:00 UTC)
 
 475 models polled, 1384 inference endpoints:
-up 983, degraded 37, down 15, idle 349.
+up 985, degraded 26, down 13, idle 360.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 79% | 20% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 7% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 10% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 25% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 40% | 20% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 36% | 67% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 37% | 50% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 40% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 20% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 43% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 10% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 18% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 23% | 80% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 78% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 35% | 0% |
+| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 53% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
