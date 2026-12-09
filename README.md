@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T11:25:29+00:00 UTC)
+## Current status (2026-12-09T11:42:58+00:00 UTC)
 
-475 models polled, 1382 inference endpoints:
-up 966, degraded 38, down 17, idle 361.
+475 models polled, 1381 inference endpoints:
+up 962, degraded 44, down 13, idle 362.
 
-Currently down (17):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 26% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 4% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `primeintellect` | PrimeIntellect | 50% | 40% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | 100% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 73% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `makora/fp8` | Makora | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `featherless/fp8` | Featherless | 33% | 0% |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 48% | 20% |
 | `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 72% | 100% |
 | `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 13% | 60% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 23% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 0% |
-| plus 2 more | | | | |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 76% | 25% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 57% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
+| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 7% | 40% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
