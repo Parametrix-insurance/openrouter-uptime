@@ -85,24 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T08:59:07+00:00 UTC)
+## Current status (2026-12-09T09:27:45+00:00 UTC)
 
 476 models polled, 1382 inference endpoints:
-up 970, degraded 36, down 9, idle 367.
+up 959, degraded 53, down 17, idle 353.
 
-Currently down (9):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 47% | 0% |
+| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 44% | 100% |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 30% | 40% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
+| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 13% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 43% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | n/a |
+| `meta/muse-spark-open` | `fireworks` | Fireworks | 88% | 40% |
+| `moonshotai/kimi-k3.1-pro` | `makora` | Makora | 53% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 68% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `alibaba/prime` | Alibaba | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 75% | n/a |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 31% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 80% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 78% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 52% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
