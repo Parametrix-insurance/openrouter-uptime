@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T22:00:04+00:00 UTC)
+## Current status (2026-12-09T22:25:37+00:00 UTC)
 
-475 models polled, 1387 inference endpoints:
-up 996, degraded 27, down 15, idle 349.
+475 models polled, 1395 inference endpoints:
+up 993, degraded 31, down 13, idle 358.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 7% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 57% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 57% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 20% |
+| `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 31% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 73% | 50% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 63% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 75% | 50% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 55% | 100% |
 | `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
