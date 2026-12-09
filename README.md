@@ -85,12 +85,12 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-09T10:41:59+00:00 UTC)
+## Current status (2026-12-09T10:59:13+00:00 UTC)
 
 476 models polled, 1383 inference endpoints:
-up 969, degraded 34, down 16, idle 364.
+up 965, degraded 37, down 12, idle 369.
 
-Currently down (16):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
@@ -98,18 +98,14 @@ Currently down (16):
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash` | `featherless/fp8` | Featherless | 0% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `google/gemma-3-27b-it` | `nextbit/fp8` | NextBit | 0% | n/a |
-| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 62% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 43% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 77% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 7% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | 100% |
+| `liquid/lfm-3-1.7b` | `liquid` | Liquid | 55% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 23% | 40% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 40% |
 | `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 25% | n/a |
-| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
