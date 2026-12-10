@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T16:02:23+00:00 UTC)
+## Current status (2026-12-10T16:27:08+00:00 UTC)
 
 474 models polled, 1401 inference endpoints:
-up 1005, degraded 35, down 15, idle 346.
+up 1017, degraded 39, down 17, idle 328.
 
-Currently down (15):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `azure/global` | Azure | 17% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 11% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 82% | 33% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 92% | 50% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 37% | 0% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 71% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 38% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 0% |
+| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 40% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 50% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | 0% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 71% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 5% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 73% | n/a |
+| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 0% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 0% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
+| `qwen/qwen3.8-flash` | `featherless/fp8` | Featherless | 53% | 50% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 7% | 40% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
