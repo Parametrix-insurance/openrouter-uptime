@@ -85,28 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T06:36:53+00:00 UTC)
+## Current status (2026-12-10T07:07:32+00:00 UTC)
 
-474 models polled, 1398 inference endpoints:
-up 977, degraded 36, down 13, idle 372.
+474 models polled, 1397 inference endpoints:
+up 991, degraded 29, down 10, idle 367.
 
-Currently down (13):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 20% |
 | `deepseek/deepseek-v4-flash-0731` | `baidu/fp8` | Baidu | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 66% | 50% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 60% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 50% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 58% | 33% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 30% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 52% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `reka` | Reka | 83% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 23% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 20% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 37% | 67% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
