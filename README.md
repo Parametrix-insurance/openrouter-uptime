@@ -85,29 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T12:33:48+00:00 UTC)
+## Current status (2026-12-10T12:54:43+00:00 UTC)
 
 474 models polled, 1400 inference endpoints:
-up 1017, degraded 35, down 14, idle 334.
+up 1012, degraded 38, down 12, idle 338.
 
-Currently down (14):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 8% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 16% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | 50% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 68% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/us` | Wafer | 53% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 37% | 60% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | 100% |
+| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 57% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/mxfp4` | Wafer | 62% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `deepinfra/bf16` | DeepInfra | 63% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 59% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `deepinfra/bf16` | DeepInfra | 77% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 70% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
