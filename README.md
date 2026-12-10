@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T09:44:17+00:00 UTC)
+## Current status (2026-12-10T10:00:15+00:00 UTC)
 
-474 models polled, 1398 inference endpoints:
-up 1000, degraded 32, down 16, idle 350.
+474 models polled, 1397 inference endpoints:
+up 995, degraded 28, down 18, idle 356.
 
-Currently down (16):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 21% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 40% | 50% |
-| `meta/muse-ember` | `meta` | Meta | 27% | 40% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 87% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 38% | n/a |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 60% | 100% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 38% | 40% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 73% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 25% | n/a |
+| `meta/muse-ember` | `meta` | Meta | 23% | 20% |
+| `minimax/minimax-m3.1-flash` | `doubleword/nvfp4` | Doubleword | 58% | n/a |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 77% | 100% |
+| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 35% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 53% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 90% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 60% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 17% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 47% | 40% |
-| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 20% | n/a |
-| plus 1 more | | | | |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 33% | 100% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
