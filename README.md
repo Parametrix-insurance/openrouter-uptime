@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T19:25:56+00:00 UTC)
+## Current status (2026-12-10T19:41:36+00:00 UTC)
 
 474 models polled, 1400 inference endpoints:
-up 970, degraded 60, down 11, idle 359.
+up 972, degraded 45, down 23, idle 360.
 
-Currently down (11):
+Currently down (23):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 33% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 56% | 100% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 17% | n/a |
+| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 3% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `meta-llama/llama-3.2-3b-instruct` | `parasail/bf16` | Parasail | 92% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 67% | 50% |
 | `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 15% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 4% | 25% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 75% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 87% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 17% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 7% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 93% | 80% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 73% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 79% | 0% |
+| `openai/gpt-5-image` | `openai` | OpenAI | 0% | n/a |
 | `openai/gpt-6-sol` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 44% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 27% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| plus 8 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
