@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T16:44:13+00:00 UTC)
+## Current status (2026-12-10T17:01:27+00:00 UTC)
 
-474 models polled, 1401 inference endpoints:
-up 1004, degraded 45, down 13, idle 339.
+474 models polled, 1400 inference endpoints:
+up 1007, degraded 29, down 22, idle 342.
 
-Currently down (13):
+Currently down (22):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-5.5` | `amazon-bedrock` | Amazon Bedrock | 40% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 55% | 67% |
-| `google/gemini-3-flash-preview` | `google-ai-studio/flex` | Google AI Studio | 57% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 100% |
+| `google/gemini-3-flash-preview` | `google-ai-studio/flex` | Google AI Studio | 43% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 0% |
+| `google/gemma-4-31b-it` | `modal` | Modal | 81% | 80% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | n/a |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 44% | 25% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 4% | 0% |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 37% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 3% | 0% |
-| `qwen/qwen3.8-27b` | `ionstream/fp8` | Ionstream | 80% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 77% | 20% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 40% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 70% | 20% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 50% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 37% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
+| `openai/gpt-6-sol` | `openai` | OpenAI | 10% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| plus 7 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
