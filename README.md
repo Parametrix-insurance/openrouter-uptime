@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T10:41:56+00:00 UTC)
+## Current status (2026-12-10T11:00:48+00:00 UTC)
 
 474 models polled, 1397 inference endpoints:
-up 986, degraded 34, down 21, idle 356.
+up 985, degraded 41, down 16, idle 355.
 
-Currently down (21):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 20% | 0% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 48% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 53% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 74% | 50% |
-| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 87% | 80% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `kt/midm-k-3.0-pro` | `kt` | KT | 0% | n/a |
-| `meta/muse-ember` | `meta` | Meta | 63% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `wafer/us` | Wafer | 63% | 80% |
+| `anthropic/claude-sonnet-5.5` | `azure/global` | Azure | 46% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `particle-ai/us/flex` | Particle AI | 100% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 56% | 67% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 87% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 67% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `wafer/us` | Wafer | 40% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `deepinfra/bf16` | DeepInfra | 0% | 0% |
-| plus 6 more | | | | |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 40% | 20% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 70% | 67% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
