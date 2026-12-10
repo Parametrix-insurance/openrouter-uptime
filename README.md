@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-10T21:01:35+00:00 UTC)
+## Current status (2026-12-10T21:26:26+00:00 UTC)
 
 474 models polled, 1399 inference endpoints:
-up 996, degraded 23, down 23, idle 357.
+up 996, degraded 34, down 20, idle 349.
 
-Currently down (23):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 0% | 0% |
-| `bytedance/ui-tars-1.5-7b` | `parasail/bf16` | Parasail | 100% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 35% | 40% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 67% | 100% |
-| `gryphe/mythomax-l2-13b` | `parasail/fp16` | Parasail | 0% | 0% |
-| `meta-llama/llama-3.2-3b-instruct` | `parasail/bf16` | Parasail | 70% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `akashml/fp4` | AkashML | 42% | 100% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 0% | 0% |
-| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `thedrummer/cydonia-24b-v4.1` | `parasail/bf16` | Parasail | 70% | 0% |
-| plus 8 more | | | | |
+| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 0% | n/a |
+| `bytedance/ui-tars-1.5-7b` | `parasail/bf16` | Parasail | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | 50% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 67% | n/a |
+| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 47% | 100% |
+| `gryphe/mythomax-l2-13b` | `parasail/fp16` | Parasail | 0% | n/a |
+| `meta-llama/llama-3.2-3b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4/us` | Sail Research | 90% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 90% | 60% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 70% | 100% |
+| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 41% | 0% |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 30% | 100% |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
