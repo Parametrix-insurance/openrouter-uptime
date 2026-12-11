@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T23:25:15+00:00 UTC)
+## Current status (2026-12-11T23:38:56+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 977, degraded 28, down 6, idle 393.
+up 961, degraded 29, down 7, idle 407.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 0% | 0% |
-| `openai/gpt-5` | `azure` | Azure | 33% | 100% |
-| `openai/gpt-5-nano` | `azure` | Azure | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
-| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 77% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 13% | 33% |
+| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
