@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T23:38:56+00:00 UTC)
+## Current status (2026-12-11T23:57:55+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 961, degraded 29, down 7, idle 407.
+up 962, degraded 27, down 7, idle 408.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 54% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 13% | 33% |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 19% | 0% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
 | `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 7% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
