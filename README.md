@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T16:59:48+00:00 UTC)
+## Current status (2026-12-11T17:24:19+00:00 UTC)
 
 464 models polled, 1396 inference endpoints:
-up 1003, degraded 33, down 11, idle 349.
+up 1002, degraded 32, down 14, idle 348.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `moonshotai/kimi-k3` | `moonshotai` | Moonshot AI | 54% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 73% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 20% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `venice/fp8` | Venice | 87% | 20% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 58% | 100% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 20% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 46% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 11% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/bf16` | DeepInfra | 83% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 87% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 20% |
+| `openai/gpt-5-nano` | `azure` | Azure | 73% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 55% | 0% |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 50% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 54% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
