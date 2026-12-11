@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T14:27:42+00:00 UTC)
+## Current status (2026-12-11T14:43:33+00:00 UTC)
 
 464 models polled, 1397 inference endpoints:
-up 1016, degraded 26, down 13, idle 342.
+up 1009, degraded 31, down 17, idle 340.
 
-Currently down (13):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 48% | 0% |
 | `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 37% | 33% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 15% | 0% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 77% | 100% |
 | `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 61% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 17% | 40% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5-nano` | `azure` | Azure | 10% | 0% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 53% | 100% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 63% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
-| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 60% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 80% | 100% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | 0% | 0% |
+| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 22% | n/a |
+| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 75% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 48% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 13% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
