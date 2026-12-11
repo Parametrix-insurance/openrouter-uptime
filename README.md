@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T10:26:15+00:00 UTC)
+## Current status (2026-12-11T10:41:25+00:00 UTC)
 
 473 models polled, 1409 inference endpoints:
-up 983, degraded 29, down 10, idle 387.
+up 994, degraded 29, down 7, idle 379.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 43% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 15% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 37% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 52% | 20% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 80% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 7% | 40% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `alibaba` | Alibaba | 80% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 50% | 40% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.4` | `z-ai/fp8` | Z.AI | 13% | 80% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
