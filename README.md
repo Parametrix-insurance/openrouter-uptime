@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T17:39:52+00:00 UTC)
+## Current status (2026-12-11T17:59:53+00:00 UTC)
 
 464 models polled, 1397 inference endpoints:
-up 988, degraded 31, down 15, idle 363.
+up 978, degraded 33, down 13, idle 373.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 50% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 14% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 40% | 40% |
-| `deepseek/deepseek-v4.1-flash` | `venice/fp8` | Venice | 80% | 100% |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 10% | 40% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `particle-ai` | Particle AI | 86% | n/a |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 20% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `deepinfra/bf16` | DeepInfra | 90% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 28% | n/a |
-| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 35% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
+| `qwen/qwen3.8-27b` | `alibaba` | Alibaba | 42% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 87% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 9% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 60% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
