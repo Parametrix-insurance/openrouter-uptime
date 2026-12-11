@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T14:00:45+00:00 UTC)
+## Current status (2026-12-11T14:27:42+00:00 UTC)
 
-464 models polled, 1396 inference endpoints:
-up 1024, degraded 23, down 11, idle 338.
+464 models polled, 1397 inference endpoints:
+up 1016, degraded 26, down 13, idle 342.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 48% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 37% | 33% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.2-astra` | `azure` | Azure | 72% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 43% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 73% | 0% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
+| `openai/gpt-5-nano` | `azure` | Azure | 10% | 0% |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 53% | 100% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 63% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | 100% |
+| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 60% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 80% | 100% |
+| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
