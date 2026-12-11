@@ -85,21 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T00:00:17+00:00 UTC)
+## Current status (2026-12-11T00:50:48+00:00 UTC)
 
-474 models polled, 1405 inference endpoints:
-up 995, degraded 22, down 6, idle 382.
+474 models polled, 1402 inference endpoints:
+up 987, degraded 33, down 12, idle 370.
 
-Currently down (6):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `openai/gpt-6.2-astra` | `google-vertex/global` | Google | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 67% | 67% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `liquid/lfm-3-1.7b:free` | `liquid` | Liquid | 43% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 13% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `sail-research/fp4` | Sail Research | 32% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 12% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `doubleword/mxfp4` | Doubleword | 43% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 32% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `together` | Together | 27% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 12% | n/a |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 70% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
