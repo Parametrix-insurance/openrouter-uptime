@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T11:24:32+00:00 UTC)
+## Current status (2026-12-11T11:39:50+00:00 UTC)
 
 473 models polled, 1410 inference endpoints:
-up 1005, degraded 37, down 17, idle 351.
+up 997, degraded 31, down 17, idle 365.
 
 Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 63% | 0% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 42% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 13% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 57% | 0% |
-| `openai/gpt-6-sol` | `azure` | Azure | 40% | 100% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 50% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 48% | 0% |
-| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 55% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 40% | 0% |
-| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/bf16` | DeepInfra | 70% | 100% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 33% | n/a |
+| `openai/gpt-6-sol` | `azure` | Azure | 60% | 100% |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
+| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 0% | 0% |
+| `prism-ml/ternary-bonsai-2-9b` | `darkbloom/int4` | Darkbloom | 0% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 14% | 0% |
+| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 21% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
+| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 50% | n/a |
 | plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
