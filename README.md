@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-11T11:59:33+00:00 UTC)
+## Current status (2026-12-11T12:32:07+00:00 UTC)
 
-473 models polled, 1410 inference endpoints:
-up 982, degraded 26, down 22, idle 380.
+471 models polled, 1397 inference endpoints:
+up 988, degraded 25, down 14, idle 370.
 
-Currently down (22):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `morph/fp8` | Morph | 57% | 80% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 18% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 0% |
-| `openai/gpt-6-sol` | `azure` | Azure | 60% | 60% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 27% | 0% |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 29% | 0% |
+| `openai/gpt-6-sol` | `azure` | Azure | 13% | 0% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
-| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 0% | n/a |
-| `prism-ml/ternary-bonsai-2-9b` | `darkbloom/int4` | Darkbloom | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
-| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
-| `qwen/qwen3.8-27b` | `darkbloom/fp4` | Darkbloom | 0% | 0% |
-| plus 7 more | | | | |
+| `perceptron/perceptron-mk1.5` | `perceptron` | Perceptron | 33% | 33% |
+| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 25% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 72% | 0% |
+| `z-ai/glm-5` | `amazon-bedrock` | Amazon Bedrock | 47% | 100% |
+| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
