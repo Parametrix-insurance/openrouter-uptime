@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T03:59:53+00:00 UTC)
+## Current status (2026-12-12T04:26:35+00:00 UTC)
 
-466 models polled, 1405 inference endpoints:
-up 993, degraded 31, down 5, idle 376.
+466 models polled, 1404 inference endpoints:
+up 989, degraded 24, down 7, idle 384.
 
-Currently down (5):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 64% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 56% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | 50% |
+| `meta/muse-spark-1.2` | `meta` | Meta | 33% | n/a |
+| `meta/muse-spark-1.3` | `meta` | Meta | 30% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
