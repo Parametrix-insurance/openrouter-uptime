@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T20:39:43+00:00 UTC)
+## Current status (2026-12-12T20:58:36+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 978, degraded 25, down 5, idle 395.
+up 986, degraded 22, down 6, idle 389.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 71% | 0% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 87% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 60% | 75% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 60% | n/a |
+| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 71% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 77% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
