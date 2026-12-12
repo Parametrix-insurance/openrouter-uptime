@@ -85,12 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T22:58:32+00:00 UTC)
+## Current status (2026-12-12T23:21:55+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 970, degraded 26, down 0, idle 407.
+up 969, degraded 21, down 3, idle 410.
 
-No endpoints are fully down.
+Currently down (3):
+
+| model | endpoint | provider | 30m uptime | 5m uptime |
+|---|---|---|---|---|
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `x-ai/grok-4.6` | `xai` | xAI | 31% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
