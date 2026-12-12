@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T00:49:18+00:00 UTC)
+## Current status (2026-12-12T01:10:38+00:00 UTC)
 
 466 models polled, 1405 inference endpoints:
-up 986, degraded 17, down 11, idle 391.
+up 974, degraded 28, down 8, idle 395.
 
-Currently down (11):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6-astra` | `azure` | Azure | 57% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 65% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | 0% |
-| `tencent/hy4` | `deepinfra/fp8` | DeepInfra | 32% | 75% |
+| `openai/gpt-6-astra` | `azure` | Azure | 52% | 100% |
+| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 50% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 0% | n/a |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 60% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
