@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T07:40:04+00:00 UTC)
+## Current status (2026-12-12T07:59:01+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 966, degraded 31, down 10, idle 397.
+up 978, degraded 28, down 11, idle 387.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 29% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 20% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 25% |
 | `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 80% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 62% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us/spot` | Fireworks | 35% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 70% | 100% |
 | `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 87% | 100% |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 85% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 21% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 57% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 71% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 18% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
