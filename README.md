@@ -85,20 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T17:58:36+00:00 UTC)
+## Current status (2026-12-12T18:27:21+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 984, degraded 21, down 5, idle 393.
+up 998, degraded 21, down 5, idle 379.
 
 Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 11% | n/a |
-| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 80% | 100% |
-| `openai/gpt-5-nano` | `azure` | Azure | 23% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 59% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 50% |
+| `google/gemma-4-26b-a4b-it` | `chutes/fp4` | Chutes | 87% | 20% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
