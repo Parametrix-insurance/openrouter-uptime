@@ -85,20 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T12:46:32+00:00 UTC)
+## Current status (2026-12-12T13:00:23+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 985, degraded 34, down 6, idle 379.
+up 969, degraded 34, down 11, idle 390.
 
-Currently down (6):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 55% | n/a |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 83% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 17% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `primalabs/mxfp4` | PrimaLabs | 60% | n/a |
+| `openai/gpt-5.4` | `azure` | Azure | 56% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | n/a |
 | `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 48% | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 58% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 0% | n/a |
 | `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
