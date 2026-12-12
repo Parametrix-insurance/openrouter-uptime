@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-12T09:39:39+00:00 UTC)
+## Current status (2026-12-12T09:59:21+00:00 UTC)
 
 466 models polled, 1404 inference endpoints:
-up 994, degraded 28, down 12, idle 370.
+up 982, degraded 23, down 13, idle 386.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-5-nano` | `azure` | Azure | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 31% | 33% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 50% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 27% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 34% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 47% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 33% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 54% | 60% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `moonshotai/kimi-k3` | `nebius/fp4` | Nebius | 50% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `inference-net/mxfp4` | InferenceNet | 62% | 0% |
+| `openai/gpt-5-nano` | `azure` | Azure | 17% | 100% |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 50% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 37% | 60% |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 33% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 24% | n/a |
+| `z-ai/glm-5.4` | `primeintellect` | PrimeIntellect | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
