@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T04:15:13+00:00 UTC)
+## Current status (2026-12-13T04:30:36+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 973, degraded 28, down 6, idle 396.
+up 964, degraded 24, down 6, idle 409.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 34% | 100% |
-| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 74% | 60% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 74% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 71% | 50% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | n/a |
+| `z-ai/glm-5.3` | `wafer/us` | Wafer | 70% | 100% |
+| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 65% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
