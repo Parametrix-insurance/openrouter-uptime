@@ -85,21 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T03:14:23+00:00 UTC)
+## Current status (2026-12-13T03:28:16+00:00 UTC)
 
 466 models polled, 1403 inference endpoints:
-up 951, degraded 27, down 7, idle 418.
+up 972, degraded 24, down 9, idle 398.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 68% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 90% | n/a |
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 80% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 50% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 71% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 7% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `meta/muse-spark-1.2` | `meta` | Meta | 50% | n/a |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 71% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 33% | 0% |
 | `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
