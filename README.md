@@ -85,19 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T13:38:50+00:00 UTC)
+## Current status (2026-12-13T13:58:33+00:00 UTC)
 
-466 models polled, 1404 inference endpoints:
-up 997, degraded 21, down 4, idle 382.
+466 models polled, 1405 inference endpoints:
+up 1011, degraded 17, down 7, idle 370.
 
-Currently down (4):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 100% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 29% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 90% | 40% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
+| `z-ai/glm-5.3-flash` | `mistral/fp8` | Mistral | 47% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
