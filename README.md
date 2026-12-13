@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-13T19:38:52+00:00 UTC)
+## Current status (2026-12-13T19:59:36+00:00 UTC)
 
 466 models polled, 1408 inference endpoints:
-up 992, degraded 17, down 6, idle 393.
+up 988, degraded 28, down 6, idle 386.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 33% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 55% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 40% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 33% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 44% | 80% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 50% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 60% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
