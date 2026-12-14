@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T21:25:01+00:00 UTC)
+## Current status (2026-12-14T21:39:30+00:00 UTC)
 
-469 models polled, 1415 inference endpoints:
-up 1004, degraded 34, down 14, idle 363.
+469 models polled, 1416 inference endpoints:
+up 1011, degraded 26, down 14, idle 365.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 80% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 80% | 100% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 50% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 76% | n/a |
-| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 71% | 100% |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
-| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 75% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 69% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 57% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 52% | 50% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 59% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 17% | 50% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 17% | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 69% | 100% |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 85% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
 | `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 13% | 0% |
 | `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
 
