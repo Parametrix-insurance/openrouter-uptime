@@ -85,23 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T19:23:24+00:00 UTC)
+## Current status (2026-12-14T19:40:07+00:00 UTC)
 
-469 models polled, 1418 inference endpoints:
-up 1022, degraded 29, down 8, idle 359.
+469 models polled, 1419 inference endpoints:
+up 1022, degraded 41, down 12, idle 344.
 
-Currently down (8):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 60% | n/a |
-| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 17% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 17% | 20% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 50% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 80% |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 27% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 25% | 25% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 20% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
