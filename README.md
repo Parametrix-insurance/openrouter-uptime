@@ -85,22 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T17:40:11+00:00 UTC)
+## Current status (2026-12-14T17:59:09+00:00 UTC)
 
 469 models polled, 1414 inference endpoints:
-up 1016, degraded 36, down 7, idle 355.
+up 1010, degraded 30, down 12, idle 362.
 
-Currently down (7):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 57% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 38% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 20% | n/a |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 38% | 100% |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 37% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 57% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 33% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 50% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
