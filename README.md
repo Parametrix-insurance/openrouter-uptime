@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T04:48:57+00:00 UTC)
+## Current status (2026-12-14T05:02:48+00:00 UTC)
 
 466 models polled, 1406 inference endpoints:
-up 972, degraded 29, down 16, idle 389.
+up 966, degraded 34, down 17, idle 389.
 
-Currently down (16):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 100% | n/a |
 | `meta/muse-ember` | `meta` | Meta | 0% | 0% |
 | `meta/muse-ember-1.1:free` | `meta` | Meta | 0% | 0% |
-| `meta/muse-spark-1.1` | `meta` | Meta | 0% | n/a |
+| `meta/muse-spark-1.1` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.2` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
-| `meta/muse-spark-1.3` | `meta` | Meta | 0% | 0% |
+| `meta/muse-spark-1.3` | `meta` | Meta | 0% | n/a |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-wonder` | `meta` | Meta | 0% | n/a |
-| `moonshotai/kimi-k3` | `makora/fp4` | Makora | 83% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 100% |
-| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 33% | 100% |
-| plus 1 more | | | | |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.8-27b` | `river` | River | 96% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
