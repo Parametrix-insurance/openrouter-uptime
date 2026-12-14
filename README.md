@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T08:50:37+00:00 UTC)
+## Current status (2026-12-14T09:31:46+00:00 UTC)
 
 466 models polled, 1407 inference endpoints:
-up 1003, degraded 25, down 18, idle 361.
+up 995, degraded 30, down 20, idle 362.
 
-Currently down (18):
+Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 30% | 60% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 18% | 50% |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 27% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `meta/muse-spark-1.3` | `google-vertex/global` | Google | 40% | 20% |
-| `meta/muse-wonder` | `meta` | Meta | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 75% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 57% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 83% | 40% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 60% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 83% | n/a |
-| plus 3 more | | | | |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 39% | 33% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 38% | 33% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 88% | n/a |
+| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 20% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | 0% |
+| `qwen/qwen3-14b` | `nextbit/int4` | NextBit | 0% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 70% | 100% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen4-max` | `alibaba` | Alibaba | 8% | n/a |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 63% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 84% | n/a |
+| plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
