@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T16:41:46+00:00 UTC)
+## Current status (2026-12-14T17:01:03+00:00 UTC)
 
-469 models polled, 1412 inference endpoints:
-up 1008, degraded 43, down 11, idle 350.
+469 models polled, 1414 inference endpoints:
+up 1004, degraded 41, down 13, idle 356.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 38% | 0% |
+| `anthropic/claude-fable-5.1` | `azure` | Azure | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 25% | 80% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 31% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 80% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemini-omni-1.2-flash` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 60% | 100% |
-| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 36% | 33% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 37% | 25% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 89% | 100% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 50% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 7% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 20% | 100% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 57% | 20% |
+| `z-ai/glm-5.2` | `digitalocean` | DigitalOcean | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 50% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
