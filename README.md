@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T20:59:39+00:00 UTC)
+## Current status (2026-12-14T21:25:01+00:00 UTC)
 
-469 models polled, 1414 inference endpoints:
-up 1008, degraded 36, down 10, idle 360.
+469 models polled, 1415 inference endpoints:
+up 1004, degraded 34, down 14, idle 363.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 80% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 87% | 40% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 21% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 50% | 75% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 80% | 100% |
+| `google/gemma-3-27b-it` | `nebius/fp8` | Nebius | 50% | n/a |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 76% | n/a |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 71% | 100% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
+| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 75% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 12% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 23% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 13% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
