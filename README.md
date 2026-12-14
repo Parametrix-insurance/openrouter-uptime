@@ -85,27 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-14T05:27:33+00:00 UTC)
+## Current status (2026-12-14T05:44:46+00:00 UTC)
 
 466 models polled, 1406 inference endpoints:
-up 969, degraded 30, down 13, idle 394.
+up 979, degraded 16, down 14, idle 397.
 
-Currently down (13):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `azure/us` | Azure | 34% | 100% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 10% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 42% | 25% |
+| `google/lyria-3-pro-preview` | `google-ai-studio` | Google AI Studio | 89% | 100% |
 | `meta/muse-ember` | `meta` | Meta | 0% | 0% |
 | `meta/muse-ember-1.1:free` | `meta` | Meta | 0% | 0% |
-| `meta/muse-spark-1.1` | `meta` | Meta | 0% | n/a |
+| `meta/muse-spark-1.1` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.2` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
-| `meta/muse-spark-1.3` | `meta` | Meta | 0% | 0% |
+| `meta/muse-spark-1.3` | `meta` | Meta | 0% | n/a |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `meta/muse-wonder` | `meta` | Meta | 0% | n/a |
+| `meta/muse-wonder` | `meta` | Meta | 0% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 60% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
