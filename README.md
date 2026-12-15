@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T13:59:00+00:00 UTC)
+## Current status (2026-12-15T14:31:17+00:00 UTC)
 
 469 models polled, 1441 inference endpoints:
-up 1059, degraded 27, down 10, idle 345.
+up 1072, degraded 30, down 12, idle 327.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 43% | 20% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 82% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 34% | 50% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 68% | 100% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 47% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 12% | 0% |
+| `mistralai/mistral-medium-3-5` | `mistral/zdr` | Mistral | 13% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 3% | 0% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
 | `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
