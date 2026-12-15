@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T10:26:20+00:00 UTC)
+## Current status (2026-12-15T10:43:13+00:00 UTC)
 
 470 models polled, 1445 inference endpoints:
-up 1040, degraded 35, down 11, idle 359.
+up 1057, degraded 29, down 13, idle 346.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 50% |
-| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 37% | 20% |
+| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 48% | 25% |
+| `google/gemini-4-hydrogen` | `google-ai-studio` | Google AI Studio | 10% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 41% | 20% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 70% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 60% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 21% | 100% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 19% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 33% | 80% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 67% | 40% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 36% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | 50% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 65% | 50% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 37% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
