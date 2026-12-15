@@ -85,23 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T12:34:54+00:00 UTC)
+## Current status (2026-12-15T12:53:25+00:00 UTC)
 
 470 models polled, 1445 inference endpoints:
-up 1044, degraded 37, down 8, idle 356.
+up 1042, degraded 29, down 13, idle 361.
 
-Currently down (8):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 30% | 80% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | 50% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 67% |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/priority` | DeepInfra | 86% | 20% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 60% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | 50% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 47% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 17% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 87% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 86% | n/a |
+| `z-ai/glm-5.2` | `deepinfra/fp4/priority` | DeepInfra | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
