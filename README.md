@@ -85,27 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T05:59:17+00:00 UTC)
+## Current status (2026-12-15T06:36:45+00:00 UTC)
 
-469 models polled, 1439 inference endpoints:
-up 1014, degraded 27, down 12, idle 386.
+470 models polled, 1442 inference endpoints:
+up 1025, degraded 25, down 12, idle 380.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-flash-lite-image` | `google-ai-studio` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | 50% |
+| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | n/a |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | n/a | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 33% | 0% |
 | `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 70% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 8% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 10% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 38% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 11% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
