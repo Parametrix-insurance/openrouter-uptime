@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T23:24:03+00:00 UTC)
+## Current status (2026-12-15T23:39:34+00:00 UTC)
 
 472 models polled, 1451 inference endpoints:
-up 1064, degraded 33, down 7, idle 347.
+up 1041, degraded 36, down 7, idle 367.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 32% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 68% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `together` | Together | 38% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 22% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 71% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `together` | Together | 14% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | 100% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 80% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 77% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
