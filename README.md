@@ -85,22 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T02:02:26+00:00 UTC)
+## Current status (2026-12-15T02:33:47+00:00 UTC)
 
-469 models polled, 1429 inference endpoints:
-up 1025, degraded 29, down 7, idle 368.
+469 models polled, 1431 inference endpoints:
+up 1018, degraded 35, down 12, idle 366.
 
-Currently down (7):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 80% |
 | `deepseek/deepseek-v4-pro-0813` | `wafer/us` | Wafer | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 90% | 40% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 71% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 33% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `tenstorrent/fp8` | Tenstorrent | 10% | 20% |
+| `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 37% | 0% |
+| `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 21% | 0% |
+| `qwen/qwen3-32b` | `tenstorrent/fp8` | Tenstorrent | 7% | 0% |
+| `qwen/qwen3.8-27b` | `tenstorrent/fp8` | Tenstorrent | 50% | 0% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 7% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 47% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 7% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 23% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
