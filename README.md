@@ -85,29 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T20:41:18+00:00 UTC)
+## Current status (2026-12-15T20:58:45+00:00 UTC)
 
-470 models polled, 1446 inference endpoints:
-up 1066, degraded 24, down 14, idle 342.
+471 models polled, 1447 inference endpoints:
+up 1063, degraded 30, down 8, idle 346.
 
-Currently down (14):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 91% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 9% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 11% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 40% |
-| `openai/gpt-5.4` | `azure` | Azure | 70% | 40% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 77% | 100% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/priority` | DeepInfra | 80% | 100% |
+| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 71% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 33% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 28% | 50% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 80% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 40% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
