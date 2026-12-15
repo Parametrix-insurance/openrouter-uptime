@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T04:00:37+00:00 UTC)
+## Current status (2026-12-15T04:28:32+00:00 UTC)
 
 469 models polled, 1438 inference endpoints:
-up 1027, degraded 27, down 13, idle 371.
+up 1041, degraded 18, down 12, idle 367.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 60% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 63% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 58% | 50% |
+| `google/gemma-4-31b-it` | `akashml/fp4` | AkashML | 0% | 0% |
 | `inclusionai/ling-3.0-flash` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
 | `inclusionai/ling-3.0-flash-vl` | `deepinfra/fp4` | DeepInfra | 0% | 0% |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 63% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 80% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 43% | 60% |
+| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | n/a |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 14% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 37% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
