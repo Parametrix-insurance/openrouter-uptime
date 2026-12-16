@@ -85,21 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T23:18:44+00:00 UTC)
+## Current status (2026-12-16T23:38:28+00:00 UTC)
 
-473 models polled, 1470 inference endpoints:
-up 1066, degraded 33, down 6, idle 365.
+473 models polled, 1479 inference endpoints:
+up 1055, degraded 27, down 13, idle 384.
 
-Currently down (6):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-pro` | `inworld` | Inworld | 50% | 50% |
+| `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 25% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 40% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 22% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 33% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 50% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 68% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
