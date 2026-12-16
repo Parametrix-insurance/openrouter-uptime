@@ -85,26 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T03:38:57+00:00 UTC)
+## Current status (2026-12-16T03:58:04+00:00 UTC)
 
 473 models polled, 1455 inference endpoints:
-up 1055, degraded 29, down 11, idle 360.
+up 1056, degraded 24, down 15, idle 360.
 
-Currently down (11):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 15% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 20% |
 | `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 67% | 60% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 40% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 71% | 100% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 62% | 40% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 12% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 31% | 75% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 | `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
 | `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 25% | n/a |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 60% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
