@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T02:58:06+00:00 UTC)
+## Current status (2026-12-16T03:22:56+00:00 UTC)
 
-473 models polled, 1454 inference endpoints:
-up 1026, degraded 36, down 14, idle 378.
+473 models polled, 1453 inference endpoints:
+up 1042, degraded 38, down 11, idle 362.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 20% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 73% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 50% | n/a |
 | `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 60% | 67% |
 | `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-6.1-sol-pro` | `azure` | Azure | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 19% | 100% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 17% | 20% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 48% | 0% |
-| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 47% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-mini` | `inferact-vllm/nvfp4` | Inferact vLLM | 0% | n/a |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 33% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
