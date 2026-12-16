@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T01:22:54+00:00 UTC)
+## Current status (2026-12-16T01:38:50+00:00 UTC)
 
 473 models polled, 1453 inference endpoints:
-up 1007, degraded 60, down 15, idle 371.
+up 1036, degraded 41, down 23, idle 353.
 
-Currently down (15):
+Currently down (23):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
 | `deepseek/deepseek-v4-flash-0731` | `wafer/fast` | Wafer | 83% | 100% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `wafer/us` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `wafer/mxfp4` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `wafer/mxfp4` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `wafer/mxfp4` | Wafer | 77% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 57% | 20% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `moonshotai/kimi-k3` | `wafer` | Wafer | 76% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 50% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 67% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 40% | 100% |
-| `qwen/qwen3.8-27b` | `river` | River | 96% | 100% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
-| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 83% | 100% |
-| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 83% | 100% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 41% | 40% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | 100% |
+| plus 8 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
