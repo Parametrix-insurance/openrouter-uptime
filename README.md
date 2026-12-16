@@ -85,26 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T04:58:11+00:00 UTC)
+## Current status (2026-12-16T05:21:14+00:00 UTC)
 
 473 models polled, 1455 inference endpoints:
-up 1027, degraded 26, down 11, idle 391.
+up 1043, degraded 18, down 15, idle 379.
 
-Currently down (11):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 20% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 29% | 100% |
-| `openai/gpt-6.1-sol` | `azure` | Azure | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 57% | 67% |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 20% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 25% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 68% | 80% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 46% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/us` | Fireworks | 53% | 0% |
+| `openai/gpt-6.1-sol` | `azure` | Azure | 10% | 60% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 54% | 33% |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 50% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 82% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
