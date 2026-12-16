@@ -85,29 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T01:03:34+00:00 UTC)
+## Current status (2026-12-16T01:22:54+00:00 UTC)
 
 473 models polled, 1453 inference endpoints:
-up 1056, degraded 28, down 14, idle 355.
+up 1007, degraded 60, down 15, idle 371.
 
-Currently down (14):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 80% |
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 30% | 50% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | n/a |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 17% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `wafer/fast` | Wafer | 83% | 100% |
+| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
 | `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 38% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 67% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `primeintellect/fast` | PrimeIntellect | 40% | 100% |
+| `qwen/qwen3.8-27b` | `river` | River | 96% | 100% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
+| `z-ai/glm-5.3` | `wafer/fp4` | Wafer | 83% | 100% |
+| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 83% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
