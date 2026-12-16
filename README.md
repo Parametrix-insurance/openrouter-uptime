@@ -85,24 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-15T23:58:59+00:00 UTC)
+## Current status (2026-12-16T00:44:05+00:00 UTC)
 
-472 models polled, 1451 inference endpoints:
-up 1043, degraded 33, down 9, idle 366.
+473 models polled, 1453 inference endpoints:
+up 1057, degraded 25, down 11, idle 360.
 
-Currently down (9):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 38% | 50% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 83% | 60% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 72% | 100% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks/spot` | Fireworks | 50% | n/a |
+| `amazon/ergo-1.0` | `io-net/fp4` | Io Net | 86% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 18% | 100% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `nvidia/nemotron-3.5-super-vl` | `crusoe/bf16` | Crusoe | 30% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 47% | 20% |
-| `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 25% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.8-flash` | `alibaba/us-east-1` | Alibaba | 57% | 100% |
+| `thinkingmachines/inkling` | `together/us` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
