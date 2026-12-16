@@ -85,28 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T08:43:42+00:00 UTC)
+## Current status (2026-12-16T08:58:19+00:00 UTC)
 
 473 models polled, 1457 inference endpoints:
-up 1047, degraded 27, down 13, idle 370.
+up 1063, degraded 21, down 11, idle 362.
 
-Currently down (13):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 12% | 25% |
-| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 40% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 60% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 37% | 20% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 37% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 60% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 3% | 0% |
 | `openai/gpt-5.4` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 77% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 17% | n/a |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 30% | 20% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 89% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 23% | 60% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 33% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
