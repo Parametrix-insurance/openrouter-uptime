@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T09:23:11+00:00 UTC)
+## Current status (2026-12-16T09:42:13+00:00 UTC)
 
-473 models polled, 1457 inference endpoints:
-up 1059, degraded 28, down 15, idle 355.
+473 models polled, 1458 inference endpoints:
+up 1060, degraded 33, down 16, idle 349.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 60% | 50% |
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 50% | 60% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 10% | 20% |
+| `anthropic/claude-opus-4.1` | `amazon-bedrock` | Amazon Bedrock | 60% | 0% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 47% | 20% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 57% | 100% |
 | `moonshotai/kimi-k3` | `river` | River | 17% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 12% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 80% | 50% |
-| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 3% | 0% |
-| `tencent/hy4-flash` | `fireworks` | Fireworks | 44% | 50% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 3% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 69% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 38% | 50% |
+| `qwen/qwen4-35b-a3b` | `featherless/bf16` | Featherless | 25% | 100% |
+| `tencent/hy4-flash` | `fireworks/spot` | Fireworks | 77% | 0% |
 | `thinkingmachines/inkling` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 38% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
