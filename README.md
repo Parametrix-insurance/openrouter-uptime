@@ -85,27 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T04:38:19+00:00 UTC)
+## Current status (2026-12-17T04:58:24+00:00 UTC)
 
 473 models polled, 1474 inference endpoints:
-up 1058, degraded 23, down 12, idle 381.
+up 1059, degraded 27, down 15, idle 373.
 
-Currently down (12):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 30% | 40% |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 57% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 73% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 73% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 20% |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 73% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 87% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 75% | n/a |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 23% | 60% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 40% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `primalabs/nvfp4` | PrimaLabs | 77% | n/a |
+| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 17% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 71% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 37% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
