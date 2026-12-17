@@ -85,31 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T15:40:05+00:00 UTC)
+## Current status (2026-12-17T16:02:05+00:00 UTC)
 
-472 models polled, 1471 inference endpoints:
-up 1085, degraded 39, down 20, idle 327.
+474 models polled, 1476 inference endpoints:
+up 1089, degraded 33, down 10, idle 344.
 
-Currently down (20):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 10% | 20% |
-| `deepseek/deepseek-v4-flash` | `streamlake/fp8` | StreamLake | 30% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 50% |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/us` | InferenceNet | 27% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 27% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 7% | 40% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 27% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 50% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 34% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 44% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 3% | 20% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 50% | n/a |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| plus 5 more | | | | |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 30% | 80% |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -118,7 +112,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-03 00:56** — **3 models added to the catalog in one poll**: `~deepseek/deepseek-flash-latest:tee`, `~recursive/flint-latest:free`, `~z-ai/glm-flash-latest:tee`.
 - **2026-12-03 23:02** — provider `celeris` changed its status page.
 - **2026-12-04 20:00** — **3 models added to the catalog in one poll**: `anthropic/claude-mythos-5`, `anthropic/claude-mythos-5.1`, `anthropic/claude-mythos-5.2`.
 - **2026-12-04 20:00** — provider `cohere` changed its terms of service url.
@@ -130,6 +123,7 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-10 02:07** — provider `hyperbolic` changed its privacy policy url.
 - **2026-12-10 02:07** — provider `hyperbolic` changed its status page.
 - **2026-12-11 13:27** — **9 models removed from the catalog in one poll**: `openai/gpt-5-image`, `openai/gpt-5-mini:batch`, `openai/gpt-5-nano:batch`, `openai/gpt-5-pro`, `openai/gpt-5-pro:batch`, `openai/gpt-5:batch`, `openai/o3`, `openai/o3-pro`, +1 more.
+- **2026-12-17 16:02** — **3 models added to the catalog in one poll**: `mistralai/mistral-5-flash`, `mistralai/mistral-5-nano`, `z-ai/glm-5.2:batch`.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
