@@ -85,31 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T08:58:18+00:00 UTC)
+## Current status (2026-12-17T09:25:06+00:00 UTC)
 
 472 models polled, 1471 inference endpoints:
-up 1058, degraded 33, down 18, idle 362.
+up 1066, degraded 31, down 11, idle 363.
 
-Currently down (18):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4/us` | Doubleword | 50% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `doubleword/fp4` | Doubleword | 42% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 33% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 16% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `krea/fp8` | Krea | 73% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 23% | 40% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | 0% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 47% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 67% | 100% |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
-| `openai/gpt-5.6-sol` | `openai/flex` | OpenAI | 8% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| plus 3 more | | | | |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 100% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 80% | 75% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
