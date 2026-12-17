@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T11:41:35+00:00 UTC)
+## Current status (2026-12-17T11:58:34+00:00 UTC)
 
 472 models polled, 1471 inference endpoints:
-up 1064, degraded 22, down 10, idle 375.
+up 1077, degraded 21, down 11, idle 362.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 6% | n/a |
+| `amazon/ergo-1.0` | `akashml/fp4` | AkashML | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 13% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 40% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 17% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 20% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 57% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
