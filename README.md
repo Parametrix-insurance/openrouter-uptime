@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T20:38:26+00:00 UTC)
+## Current status (2026-12-17T20:58:57+00:00 UTC)
 
-473 models polled, 1471 inference endpoints:
-up 1061, degraded 38, down 13, idle 359.
+473 models polled, 1472 inference endpoints:
+up 1065, degraded 30, down 13, idle 364.
 
 Currently down (13):
 
@@ -98,15 +98,15 @@ Currently down (13):
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
 | `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 36% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 100% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 40% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
+| `openai/gpt-5` | `azure` | Azure | 87% | 40% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
-| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 0% | 0% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 60% | n/a |
+| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
