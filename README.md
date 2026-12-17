@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T18:22:28+00:00 UTC)
+## Current status (2026-12-17T18:38:31+00:00 UTC)
 
 473 models polled, 1470 inference endpoints:
-up 1067, degraded 28, down 10, idle 365.
+up 1058, degraded 34, down 14, idle 364.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `cohere/fp8` | Cohere | 3% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 67% | 100% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 41% | 33% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 62% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 65% | 25% |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `cohere/fp8` | Cohere | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 48% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 27% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 50% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 43% | 80% |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 83% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 50% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 29% | 25% |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 25% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 33% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
