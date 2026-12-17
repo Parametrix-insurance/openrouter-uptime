@@ -85,26 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T02:59:42+00:00 UTC)
+## Current status (2026-12-17T03:22:13+00:00 UTC)
 
-473 models polled, 1472 inference endpoints:
-up 1051, degraded 24, down 11, idle 386.
+473 models polled, 1473 inference endpoints:
+up 1061, degraded 26, down 15, idle 371.
 
-Currently down (11):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `morph/fast` | Morph | 83% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 74% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `morph/fast` | Morph | 62% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 15% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 42% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | 100% |
+| `qwen/qwen4-35b-a3b` | `makora/fp4` | Makora | 87% | 100% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
