@@ -85,25 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T19:59:05+00:00 UTC)
+## Current status (2026-12-17T20:25:54+00:00 UTC)
 
-473 models polled, 1469 inference endpoints:
-up 1066, degraded 37, down 10, idle 356.
+473 models polled, 1470 inference endpoints:
+up 1062, degraded 37, down 14, idle 357.
 
-Currently down (10):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 60% | 80% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 5% | 25% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 100% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 86% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 20% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 40% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 61% | 100% |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 73% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 40% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | n/a |
+| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 17% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
