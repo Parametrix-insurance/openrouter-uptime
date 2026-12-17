@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T20:58:57+00:00 UTC)
+## Current status (2026-12-17T21:22:29+00:00 UTC)
 
-473 models polled, 1472 inference endpoints:
-up 1065, degraded 30, down 13, idle 364.
+473 models polled, 1475 inference endpoints:
+up 1054, degraded 42, down 17, idle 362.
 
-Currently down (13):
+Currently down (17):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 47% | 100% |
 | `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 0% | 0% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 40% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 56% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 67% | 100% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `openai/gpt-5` | `azure` | Azure | 87% | 40% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 56% | n/a |
+| `openai/gpt-5` | `azure` | Azure | 77% | 100% |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 60% | n/a |
-| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 0% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 100% | n/a |
+| plus 2 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
