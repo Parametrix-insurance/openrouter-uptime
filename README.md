@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T15:21:39+00:00 UTC)
+## Current status (2026-12-17T15:40:05+00:00 UTC)
 
-472 models polled, 1473 inference endpoints:
-up 1065, degraded 37, down 20, idle 351.
+472 models polled, 1471 inference endpoints:
+up 1085, degraded 39, down 20, idle 327.
 
 Currently down (20):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 10% | 0% |
-| `deepseek/deepseek-v4-flash` | `streamlake/fp8` | StreamLake | 67% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 33% |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/us` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `krea/fp8` | Krea | 59% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 34% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 71% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 92% | 60% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 10% | 20% |
+| `deepseek/deepseek-v4-flash` | `streamlake/fp8` | StreamLake | 30% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 50% |
+| `deepseek/deepseek-v4.1-flash` | `inference-net/us` | InferenceNet | 27% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `inference-net/fp8` | InferenceNet | 27% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 7% | 40% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 27% | 0% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `meta/muse-spark-open` | `nebius/fp4` | Nebius | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 50% | 0% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 50% | n/a |
+| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | plus 5 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
