@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T09:25:06+00:00 UTC)
+## Current status (2026-12-17T09:39:00+00:00 UTC)
 
 472 models polled, 1471 inference endpoints:
-up 1066, degraded 31, down 11, idle 363.
+up 1064, degraded 31, down 10, idle 366.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 60% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 57% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 47% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 17% | 80% |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
 | `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 97% | 100% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 80% | 75% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
