@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-17T21:39:21+00:00 UTC)
+## Current status (2026-12-17T21:59:51+00:00 UTC)
 
-473 models polled, 1475 inference endpoints:
-up 1046, degraded 40, down 16, idle 373.
+473 models polled, 1474 inference endpoints:
+up 1087, degraded 27, down 15, idle 345.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `morph/fp4` | Morph | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 43% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 21% | 20% |
+| `amazon/ergo-1.0` | `morph/fp4` | Morph | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `coreweave/fp8` | CoreWeave | 43% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 24% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 72% | 0% |
+| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 73% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | n/a |
 | `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 67% | 60% |
-| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 63% | 20% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 0% | 0% |
-| plus 1 more | | | | |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 80% | 100% |
+| `z-ai/glm-5.3-flash` | `relace/fp4` | Relace | 30% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
