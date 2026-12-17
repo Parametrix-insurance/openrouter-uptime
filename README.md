@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-16T23:58:46+00:00 UTC)
+## Current status (2026-12-17T00:38:27+00:00 UTC)
 
-473 models polled, 1479 inference endpoints:
-up 1049, degraded 22, down 18, idle 390.
+473 models polled, 1470 inference endpoints:
+up 1066, degraded 21, down 18, idle 365.
 
 Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro` | `inworld` | Inworld | 0% | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `inworld` | Inworld | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `cohere/fp8` | Cohere | 80% | 0% |
 | `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | n/a |
 | `meta/muse-spark-1.2-contributor` | `meta` | Meta | 0% | 0% |
 | `meta/muse-spark-1.3-contributor` | `meta` | Meta | 0% | 0% |
-| `mistralai/mistral-nemo` | `parasail/fp8` | Parasail | 25% | n/a |
+| `moonshotai/kimi-k3` | `relace/fp4` | Relace | 0% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | n/a | n/a |
-| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `pareto-inference/mxfp4` | Pareto Inference | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `relace/fp4` | Relace | n/a | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 38% | 50% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 33% | 100% |
+| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 30% | 0% |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
+| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
