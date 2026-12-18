@@ -85,22 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T10:21:44+00:00 UTC)
+## Current status (2026-12-18T10:38:52+00:00 UTC)
 
 472 models polled, 1485 inference endpoints:
-up 1064, degraded 36, down 7, idle 378.
+up 1068, degraded 39, down 13, idle 365.
 
-Currently down (7):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 44% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 10% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 55% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 60% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 46% | 80% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 10% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 29% | 40% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 91% | 60% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 43% | 50% |
 | `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 57% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
