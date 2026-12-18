@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T22:43:35+00:00 UTC)
+## Current status (2026-12-18T22:58:04+00:00 UTC)
 
 477 models polled, 1498 inference endpoints:
-up 1075, degraded 24, down 6, idle 393.
+up 1078, degraded 27, down 6, idle 387.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | 33% |
-| `google/gemma-4-31b-it` | `inworld` | Inworld | 90% | 40% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 0% | 0% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 45% | n/a |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 70% | 100% |
+| `google/gemma-4-31b-it` | `inworld` | Inworld | 89% | 100% |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 4% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 55% | 0% |
+| `qwen/qwen4-max` | `alibaba` | Alibaba | 50% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
