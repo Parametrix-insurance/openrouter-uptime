@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T18:41:20+00:00 UTC)
+## Current status (2026-12-18T18:58:37+00:00 UTC)
 
-476 models polled, 1492 inference endpoints:
-up 1109, degraded 27, down 9, idle 347.
+475 models polled, 1491 inference endpoints:
+up 1094, degraded 31, down 8, idle 358.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 40% |
+| `deepseek/deepseek-v4.1-flash-1214:tee` | `tinfoil` | Tinfoil | 38% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 70% | 100% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 62% | 20% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 75% |
-| `qwen/qwen3.5-9b` | `together` | Together | 47% | 25% |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 14% | n/a |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 88% | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 57% | 67% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
