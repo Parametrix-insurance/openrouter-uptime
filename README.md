@@ -85,22 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T23:19:32+00:00 UTC)
+## Current status (2026-12-18T23:40:57+00:00 UTC)
 
-477 models polled, 1498 inference endpoints:
-up 1069, degraded 31, down 7, idle 391.
+477 models polled, 1497 inference endpoints:
+up 1064, degraded 27, down 9, idle 397.
 
-Currently down (7):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 41% | 0% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 73% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 38% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 14% | 0% |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/spot` | Fireworks | 97% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks` | Fireworks | 89% | n/a |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 70% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 100% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 100% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 71% | 25% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
