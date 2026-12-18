@@ -85,26 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T13:00:05+00:00 UTC)
+## Current status (2026-12-18T13:25:09+00:00 UTC)
 
-472 models polled, 1484 inference endpoints:
-up 1083, degraded 23, down 11, idle 367.
+472 models polled, 1485 inference endpoints:
+up 1083, degraded 32, down 7, idle 363.
 
-Currently down (11):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 37% | 100% |
-| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 3% | 0% |
-| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 76% | 80% |
-| `minimax/minimax-m4` | `fireworks` | Fireworks | 87% | 100% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 33% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | n/a |
-| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 77% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 25% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 43% | n/a |
+| `google/gemma-4-26b-a4b-it` | `coreweave/bf16` | CoreWeave | 47% | 80% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 50% |
+| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 73% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
