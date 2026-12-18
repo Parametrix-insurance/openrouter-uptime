@@ -85,20 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T14:24:20+00:00 UTC)
+## Current status (2026-12-18T14:39:31+00:00 UTC)
 
 472 models polled, 1484 inference endpoints:
-up 1093, degraded 34, down 5, idle 352.
+up 1091, degraded 27, down 10, idle 356.
 
-Currently down (5):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 60% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 77% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 50% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 62% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 18% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 60% | 100% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
+| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 50% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 57% | 60% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
