@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T22:58:04+00:00 UTC)
+## Current status (2026-12-18T23:19:32+00:00 UTC)
 
 477 models polled, 1498 inference endpoints:
-up 1078, degraded 27, down 6, idle 387.
+up 1069, degraded 31, down 7, idle 391.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 70% | 100% |
-| `google/gemma-4-31b-it` | `inworld` | Inworld | 89% | 100% |
-| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 4% | 100% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 41% | 0% |
+| `minimax/minimax-m3` | `coreweave/fp4` | CoreWeave | 73% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 38% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 14% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 55% | 0% |
-| `qwen/qwen4-max` | `alibaba` | Alibaba | 50% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
