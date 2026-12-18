@@ -85,27 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T11:38:57+00:00 UTC)
+## Current status (2026-12-18T11:58:35+00:00 UTC)
 
 472 models polled, 1485 inference endpoints:
-up 1080, degraded 26, down 12, idle 367.
+up 1077, degraded 25, down 10, idle 373.
 
-Currently down (12):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | 50% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
 | `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 0% |
-| `minimax/minimax-m4` | `fireworks` | Fireworks | 53% | 100% |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 75% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 50% | 100% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 52% | 100% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 3% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `nex-agi/mxfp4` | Nex AGI | 58% | n/a |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 40% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 53% | 67% |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 33% | 50% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
