@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T18:58:37+00:00 UTC)
+## Current status (2026-12-18T19:20:05+00:00 UTC)
 
-475 models polled, 1491 inference endpoints:
-up 1094, degraded 31, down 8, idle 358.
+475 models polled, 1489 inference endpoints:
+up 1087, degraded 31, down 8, idle 363.
 
 Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `tinfoil` | Tinfoil | 38% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 100% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 70% | 100% |
-| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 62% | 20% |
+| `moonshotai/kimi-k2.6` | `crusoe/bf16` | Crusoe | 11% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 68% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | n/a | n/a |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
+| `openai/gpt-oss-120b` | `together` | Together | n/a | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 31% | 100% |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 70% | 60% |
+| `z-ai/glm-5.4` | `amazon-bedrock/us` | Amazon Bedrock | 70% | 60% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
