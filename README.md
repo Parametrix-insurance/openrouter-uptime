@@ -85,22 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T20:38:55+00:00 UTC)
+## Current status (2026-12-18T20:58:04+00:00 UTC)
 
-475 models polled, 1492 inference endpoints:
-up 1076, degraded 36, down 7, idle 373.
+475 models polled, 1493 inference endpoints:
+up 1084, degraded 32, down 11, idle 366.
 
-Currently down (7):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 67% | 80% |
-| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 56% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `openai/gpt-oss-20b` | `amazon-bedrock/eu-west-1` | Amazon Bedrock | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 100% | n/a |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `digitalocean` | DigitalOcean | 77% | n/a |
+| `z-ai/glm-5.3` | `parasail/fast` | Parasail | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `dekallm` | DekaLLM | 92% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 89% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
