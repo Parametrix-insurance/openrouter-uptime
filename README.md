@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T08:00:09+00:00 UTC)
+## Current status (2026-12-18T08:26:31+00:00 UTC)
 
-472 models polled, 1480 inference endpoints:
-up 1060, degraded 22, down 6, idle 392.
+472 models polled, 1483 inference endpoints:
+up 1058, degraded 37, down 5, idle 383.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 27% | n/a |
-| `openai/gpt-6-astra-pro` | `openai` | OpenAI | 0% | n/a |
-| `openai/gpt-oss-120b` | `together` | Together | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 33% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `deepinfra/fp8/flex` | DeepInfra | 20% | 80% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 47% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
