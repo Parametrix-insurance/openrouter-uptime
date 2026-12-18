@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-18T20:21:12+00:00 UTC)
+## Current status (2026-12-18T20:38:55+00:00 UTC)
 
 475 models polled, 1492 inference endpoints:
-up 1066, degraded 28, down 7, idle 391.
+up 1076, degraded 36, down 7, idle 373.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `cohere/command-r-08-2024` | `cohere` | Cohere | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 47% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
 | `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 79% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 80% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 67% | 80% |
+| `thinkingmachines/inkling-2-mini` | `chutes/fp4` | Chutes | 56% | 0% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
