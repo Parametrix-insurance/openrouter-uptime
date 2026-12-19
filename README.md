@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T06:26:24+00:00 UTC)
+## Current status (2026-12-19T06:41:45+00:00 UTC)
 
-477 models polled, 1495 inference endpoints:
-up 1048, degraded 21, down 10, idle 416.
+477 models polled, 1496 inference endpoints:
+up 1042, degraded 28, down 11, idle 415.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/priority` | DeepInfra | 90% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 20% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 50% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 20% | 0% |
 | `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 50% | n/a |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 57% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 0% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 48% | 100% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 62% | n/a |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 57% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 56% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
