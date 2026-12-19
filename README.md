@@ -85,21 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T17:58:39+00:00 UTC)
+## Current status (2026-12-19T18:22:48+00:00 UTC)
 
-479 models polled, 1502 inference endpoints:
-up 1053, degraded 29, down 8, idle 412.
+479 models polled, 1501 inference endpoints:
+up 1070, degraded 19, down 12, idle 400.
 
-Currently down (8):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-3-4b-it` | `parasail/bf16` | Parasail | 84% | n/a |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 40% | 50% |
+| `deepseek/deepseek-chat-v3-0324` | `siliconflow/fp8` | SiliconFlow | 53% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `tenstorrent/fp8` | Tenstorrent | 27% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `openai/gpt-5.6-luna` | `azure` | Azure | 7% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl` | `darkbloom/nvfp4` | Darkbloom | 0% | n/a |
+| `openai/gpt-5.6-luna` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-5.6-luna-pro` | `azure` | Azure | 0% | n/a |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 20% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 40% | 67% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
 
