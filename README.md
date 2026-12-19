@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T03:58:37+00:00 UTC)
+## Current status (2026-12-19T04:21:33+00:00 UTC)
 
-475 models polled, 1492 inference endpoints:
-up 1023, degraded 21, down 17, idle 431.
+477 models polled, 1494 inference endpoints:
+up 1035, degraded 24, down 13, idle 422.
 
-Currently down (17):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-pro-0813` | `deepseek` | DeepSeek | 77% | 100% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 44% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `relace/prime` | Relace | 25% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 56% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemma-4-26b-a4b-it` | `inworld` | Inworld | 82% | 33% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 0% |
 | `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 45% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `primeintellect/fp8` | PrimeIntellect | 57% | 67% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 75% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 50% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 0% |
-| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `wafer/nvfp4` | Wafer | 0% | n/a |
-| plus 2 more | | | | |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 11% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
