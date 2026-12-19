@@ -85,21 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T00:38:41+00:00 UTC)
+## Current status (2026-12-19T00:58:33+00:00 UTC)
 
 478 models polled, 1498 inference endpoints:
-up 1070, degraded 30, down 6, idle 392.
+up 1058, degraded 38, down 5, idle 397.
 
-Currently down (6):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 60% | 100% |
-| `meta-llama/llama-3.3-70b-instruct` | `deepinfra/turbo` | DeepInfra | 23% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 0% |
+| `meta-llama/llama-3.3-70b-instruct` | `deepinfra/turbo` | DeepInfra | 40% | 100% |
+| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `wafer/us` | Wafer | 57% | 100% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 67% | 75% |
+| `qwen/qwen3.5-9b` | `together` | Together | 25% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
