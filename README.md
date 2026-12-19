@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T01:22:40+00:00 UTC)
+## Current status (2026-12-19T01:40:55+00:00 UTC)
 
-475 models polled, 1488 inference endpoints:
-up 1035, degraded 31, down 8, idle 414.
+475 models polled, 1489 inference endpoints:
+up 1044, degraded 24, down 7, idle 414.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-vision-exp` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 50% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 77% | 100% |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 60% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 80% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 86% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 47% | 0% |
+| `qwen/qwen3.5-9b` | `together` | Together | 56% | 0% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 25% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
