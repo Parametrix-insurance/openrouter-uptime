@@ -85,29 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T09:21:41+00:00 UTC)
+## Current status (2026-12-19T09:38:21+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1052, degraded 22, down 14, idle 413.
+up 1045, degraded 23, down 13, idle 420.
 
-Currently down (14):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us/spot` | Fireworks | 90% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `fireworks/us` | Fireworks | 71% | 100% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 64% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 100% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 9% | n/a |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 67% | 100% |
+| `minimax/minimax-m4` | `fireworks` | Fireworks | 50% | 100% |
+| `minimax/minimax-m4` | `minimax` | Minimax | 23% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 43% | 50% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 12% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `ricursiveai/ripple-65b-preview` | `together` | Together | 20% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 93% | 60% |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 59% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 33% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 91% | 100% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 61% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
