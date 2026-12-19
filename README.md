@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T08:23:10+00:00 UTC)
+## Current status (2026-12-19T08:39:07+00:00 UTC)
 
 479 models polled, 1499 inference endpoints:
-up 1036, degraded 28, down 10, idle 425.
+up 1038, degraded 30, down 11, idle 420.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 37% | 20% |
-| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 33% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 23% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `siliconflow/fp8` | SiliconFlow | 34% | 0% |
+| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 43% | 100% |
+| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 3% | 20% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 80% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 80% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 72% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 69% | 100% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 0% |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 80% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 54% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 64% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
