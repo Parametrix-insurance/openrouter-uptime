@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T19:38:20+00:00 UTC)
+## Current status (2026-12-19T19:57:55+00:00 UTC)
 
 479 models polled, 1502 inference endpoints:
-up 1054, degraded 22, down 9, idle 417.
+up 1043, degraded 20, down 12, idle 427.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
-| `moonshotai/kimi-k3` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `parasail/fast` | Parasail | 67% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `openai/gpt-5.6-luna` | `azure` | Azure | 30% | 100% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 57% | 67% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 40% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 62% | 0% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 50% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
