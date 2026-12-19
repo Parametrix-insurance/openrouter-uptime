@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T11:40:11+00:00 UTC)
+## Current status (2026-12-19T11:59:12+00:00 UTC)
 
 479 models polled, 1499 inference endpoints:
-up 1058, degraded 20, down 10, idle 411.
+up 1054, degraded 22, down 10, idle 413.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-ai-studio` | Google AI Studio | 83% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 0% | 0% |
-| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 48% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 73% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-ai-studio` | Google AI Studio | 80% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 47% | 100% |
+| `minimax/minimax-m4` | `minimax` | Minimax | 20% | 20% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 13% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 14% | 0% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | 100% |
-| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 40% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 100% | n/a |
+| `qwen/qwen3.6-27b` | `chutes/fp8` | Chutes | 33% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
