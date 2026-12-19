@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T08:39:07+00:00 UTC)
+## Current status (2026-12-19T08:58:38+00:00 UTC)
 
 479 models polled, 1499 inference endpoints:
-up 1038, degraded 30, down 11, idle 420.
+up 1045, degraded 28, down 12, idle 414.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 23% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `siliconflow/fp8` | SiliconFlow | 34% | 0% |
-| `google/gemini-3.5-flash-lite` | `google-vertex/global/flex` | Google | 43% | 100% |
-| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/spot` | Fireworks | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/us/spot` | Fireworks | 83% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `siliconflow/fp8` | SiliconFlow | 12% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 60% | n/a |
+| `deepseek/deepseek-v4.1-flash` | `fireworks/us` | Fireworks | 20% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `siliconflow/fp8` | SiliconFlow | 48% | 100% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 63% | 100% |
+| `mistralai/mistral-small-3.2-24b-instruct` | `parasail/bf16` | Parasail | 40% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 0% |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 80% | 100% |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot/flex` | Fireworks | 54% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 64% | 100% |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 100% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 52% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
