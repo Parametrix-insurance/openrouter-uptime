@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T21:38:39+00:00 UTC)
+## Current status (2026-12-19T21:58:27+00:00 UTC)
 
-479 models polled, 1501 inference endpoints:
-up 1069, degraded 21, down 4, idle 407.
+479 models polled, 1500 inference endpoints:
+up 1064, degraded 25, down 4, idle 407.
 
 Currently down (4):
 
@@ -96,7 +96,7 @@ Currently down (4):
 |---|---|---|---|---|
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `openai/gpt-5.6-luna` | `azure` | Azure | 57% | 80% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
