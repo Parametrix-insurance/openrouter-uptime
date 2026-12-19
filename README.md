@@ -85,19 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T12:58:16+00:00 UTC)
+## Current status (2026-12-19T13:18:57+00:00 UTC)
 
 479 models polled, 1499 inference endpoints:
-up 1060, degraded 21, down 4, idle 414.
+up 1072, degraded 20, down 7, idle 400.
 
-Currently down (4):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 22% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 60% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `ricursiveai/ripple-65b-preview` | `together` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 86% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
