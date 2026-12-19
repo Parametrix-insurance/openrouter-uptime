@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-19T20:19:54+00:00 UTC)
+## Current status (2026-12-19T20:38:43+00:00 UTC)
 
 479 models polled, 1502 inference endpoints:
-up 1041, degraded 24, down 7, idle 430.
+up 1046, degraded 22, down 7, idle 427.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 33% | 60% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 62% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 67% |
+| `openai/gpt-5.6-luna` | `azure` | Azure | 87% | 20% |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 50% |
-| `xiaomi/mimo-v2.6-flash` | `streamlake` | StreamLake | 68% | 33% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `streamlake` | StreamLake | 7% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
