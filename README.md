@@ -85,28 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T03:23:51+00:00 UTC)
+## Current status (2026-12-20T03:38:30+00:00 UTC)
 
 479 models polled, 1500 inference endpoints:
-up 1035, degraded 27, down 14, idle 424.
+up 1055, degraded 32, down 9, idle 404.
 
-Currently down (14):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/ultrafast` | Fireworks | 30% | 60% |
-| `google/gemini-3.6-flash` | `google-ai-studio/flex` | Google AI Studio | 41% | n/a |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 73% | 0% |
-| `meta/muse-spark-open` | `fireworks` | Fireworks | 78% | 50% |
+| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 9% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/ultrafast` | Fireworks | 43% | 0% |
+| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 70% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | n/a | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 20% | n/a |
-| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 90% | 100% |
-| `thinkingmachines/inkling-2-small` | `nebius/fp4` | Nebius | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 57% | 100% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
 | `z-ai/glm-5.3:free` | `decart/fp4` | Decart | 54% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
