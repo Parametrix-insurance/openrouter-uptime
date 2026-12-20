@@ -85,24 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T22:59:24+00:00 UTC)
+## Current status (2026-12-20T23:22:28+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1069, degraded 28, down 9, idle 395.
+up 1046, degraded 27, down 10, idle 418.
 
-Currently down (9):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 17% | 0% |
-| `meta/muse-glimmer-1.5` | `inworld` | Inworld | 6% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 33% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 75% |
 | `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 50% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 71% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
