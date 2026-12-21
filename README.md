@@ -85,10 +85,10 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T21:39:16+00:00 UTC)
+## Current status (2026-12-21T21:58:22+00:00 UTC)
 
-487 models polled, 1513 inference endpoints:
-up 1103, degraded 17, down 11, idle 380.
+488 models polled, 1515 inference endpoints:
+up 1100, degraded 19, down 11, idle 383.
 
 Currently down (11):
 
@@ -97,14 +97,14 @@ Currently down (11):
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 100% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 100% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 23% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | n/a | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 21% | 50% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 65% | 33% |
+| `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 87% | 80% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 77% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
