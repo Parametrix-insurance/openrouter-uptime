@@ -85,27 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T09:26:31+00:00 UTC)
+## Current status (2026-12-21T09:39:07+00:00 UTC)
 
 480 models polled, 1500 inference endpoints:
-up 1094, degraded 34, down 12, idle 360.
+up 1107, degraded 29, down 14, idle 350.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 6% | 0% |
-| `google/gemini-4-carbon` | `google-vertex/global` | Google | 53% | 40% |
-| `meta/muse-spark-open` | `modal` | Modal | 68% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 67% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 9% | 50% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 53% | 80% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `meta/muse-spark-open` | `modal` | Modal | 75% | 100% |
+| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 67% | 25% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 41% | 80% |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 87% | 100% |
+| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 75% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | 25% |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 37% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 43% | 60% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 43% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
