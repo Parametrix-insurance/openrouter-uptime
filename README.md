@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T14:59:01+00:00 UTC)
+## Current status (2026-12-21T15:24:31+00:00 UTC)
 
-482 models polled, 1503 inference endpoints:
-up 1112, degraded 23, down 11, idle 357.
+484 models polled, 1505 inference endpoints:
+up 1108, degraded 32, down 9, idle 354.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 33% | n/a |
-| `google/gemini-4-argon` | `google-vertex/global/priority` | Google | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `minimax/minimax-m4` | `minimax` | Minimax | 93% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 73% | 80% |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 100% | 100% |
-| `z-ai/glm-5.2` | `featherless` | Featherless | 100% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
-| `z-ai/glm-5.3-flash` | `kt` | KT | 47% | 0% |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 96% | n/a |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 84% | n/a |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 43% | 0% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 23% | 100% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
