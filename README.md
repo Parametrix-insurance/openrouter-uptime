@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T13:23:01+00:00 UTC)
+## Current status (2026-12-21T13:38:44+00:00 UTC)
 
 482 models polled, 1504 inference endpoints:
-up 1082, degraded 38, down 11, idle 373.
+up 1081, degraded 34, down 11, idle 378.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 75% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 100% |
-| `moonshotai/kimi-k3` | `makora/fp4` | Makora | 80% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 0% |
+| `google/gemini-4-carbon` | `google-vertex/global` | Google | 17% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | 0% |
-| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 86% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `crusoe/fp4` | Crusoe | 62% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
+| `openai/gpt-6.2-sol` | `amazon-bedrock/global` | Amazon Bedrock | 67% | n/a |
+| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 85% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
