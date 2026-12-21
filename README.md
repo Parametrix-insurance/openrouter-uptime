@@ -85,25 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-20T23:38:47+00:00 UTC)
+## Current status (2026-12-21T00:02:50+00:00 UTC)
 
 479 models polled, 1501 inference endpoints:
-up 1045, degraded 22, down 10, idle 424.
+up 1054, degraded 25, down 16, idle 406.
 
-Currently down (10):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 100% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 25% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 56% | 25% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | 67% |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 28% | 25% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 87% | 80% |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 79% | 0% |
+| `z-ai/glm-5.3-flash` | `river` | River | 44% | n/a |
+| `z-ai/glm-5.3-flash` | `inworld` | Inworld | 77% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 97% | 100% |
+| `z-ai/glm-5.3-flash` | `ionstream/nvfp4` | Ionstream | 83% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
