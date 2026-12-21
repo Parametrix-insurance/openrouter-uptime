@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T09:59:47+00:00 UTC)
+## Current status (2026-12-21T10:22:02+00:00 UTC)
 
-480 models polled, 1500 inference endpoints:
-up 1108, degraded 27, down 11, idle 354.
+480 models polled, 1501 inference endpoints:
+up 1086, degraded 26, down 10, idle 379.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 16% | 20% |
-| `minimax/minimax-m3` | `minimax` | Minimax | 41% | 0% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4` | InferenceNet | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 33% |
+| `minimax/minimax-m3` | `minimax` | Minimax | 20% | 100% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 90% | 100% |
+| `qwen/qwen3.8-27b` | `wafer/fp8` | Wafer | 92% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 43% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
