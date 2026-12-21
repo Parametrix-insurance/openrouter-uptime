@@ -85,31 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T17:20:56+00:00 UTC)
+## Current status (2026-12-21T17:39:19+00:00 UTC)
 
 484 models polled, 1510 inference endpoints:
-up 1094, degraded 29, down 16, idle 369.
+up 1093, degraded 27, down 10, idle 378.
 
-Currently down (16):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 50% | 60% |
-| `minimax/minimax-m3.1-flash` | `inference-net/fp4/us` | InferenceNet | 67% | 75% |
-| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 67% | n/a |
-| `moonshotai/kimi-k3` | `fireworks` | Fireworks | 75% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `mistral/fp8` | Mistral | 40% | 40% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `coreweave/bf16` | CoreWeave | 0% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | n/a | n/a |
-| `openai/gpt-6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 30% | 20% |
-| `qwen/qwen3.5-27b` | `chutes/fp8` | Chutes | 43% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `z-ai/glm-5.1` | `baidu/fp8` | Baidu | n/a | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
-| plus 1 more | | | | |
+| `z-ai/glm-5.2` | `featherless` | Featherless | 45% | 50% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `kt` | KT | 47% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
