@@ -85,26 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-21T02:02:21+00:00 UTC)
+## Current status (2026-12-21T02:26:34+00:00 UTC)
 
-479 models polled, 1501 inference endpoints:
-up 1047, degraded 23, down 12, idle 419.
+480 models polled, 1503 inference endpoints:
+up 1062, degraded 31, down 9, idle 401.
 
-Currently down (12):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `moonshotai/kimi-k3` | `wafer` | Wafer | 72% | n/a |
-| `moonshotai/kimi-k3` | `wafer/us` | Wafer | 74% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `primalabs/mxfp4` | PrimaLabs | n/a | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | n/a | n/a |
 | `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 20% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 50% | 100% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
