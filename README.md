@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T21:40:51+00:00 UTC)
+## Current status (2026-12-22T22:01:09+00:00 UTC)
 
-488 models polled, 1525 inference endpoints:
-up 1118, degraded 19, down 8, idle 378.
+488 models polled, 1524 inference endpoints:
+up 1109, degraded 35, down 7, idle 371.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 20% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 81% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 13% | 80% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 67% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 21% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 43% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 73% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 27% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
