@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T15:23:03+00:00 UTC)
+## Current status (2026-12-22T15:39:03+00:00 UTC)
 
 489 models polled, 1522 inference endpoints:
-up 1114, degraded 41, down 11, idle 354.
+up 1127, degraded 34, down 10, idle 349.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | n/a |
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | 0% |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `minimax/minimax-m4` | `minimax` | Minimax | 40% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 29% | 67% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 40% | 20% |
-| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 60% | 80% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 40% |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 80% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 33% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
