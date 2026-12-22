@@ -85,25 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T04:26:58+00:00 UTC)
+## Current status (2026-12-22T04:39:40+00:00 UTC)
 
-488 models polled, 1519 inference endpoints:
-up 1096, degraded 25, down 10, idle 386.
+488 models polled, 1520 inference endpoints:
+up 1091, degraded 19, down 10, idle 398.
 
 Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 43% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 40% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 25% | 40% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 42% | 100% |
 | `thinkingmachines/inkling-2-small` | `deepinfra/fp4` | DeepInfra | 83% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 48% | 100% |
 | `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 46% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 16% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
