@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T13:23:25+00:00 UTC)
+## Current status (2026-12-22T13:38:57+00:00 UTC)
 
 489 models polled, 1523 inference endpoints:
-up 1109, degraded 25, down 11, idle 376.
+up 1123, degraded 35, down 13, idle 350.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 47% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 25% | 100% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 14% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `minimax/minimax-m4` | `minimax` | Minimax | 3% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.1-terra` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6.1-terra` | `azure` | Azure | 23% | 100% |
 | `openai/gpt-6.1-terra-pro` | `azure` | Azure | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 10% | 20% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 48% | 20% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 3% | 0% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 85% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 60% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
