@@ -85,26 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T10:42:08+00:00 UTC)
+## Current status (2026-12-22T10:59:42+00:00 UTC)
 
 488 models polled, 1521 inference endpoints:
-up 1091, degraded 34, down 11, idle 383.
+up 1094, degraded 31, down 9, idle 385.
 
-Currently down (11):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 80% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 37% | 0% |
 | `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `siliconflow/fp8` | SiliconFlow | 79% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/priority` | DeepInfra | 33% | n/a |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us/spot` | Fireworks | 57% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `fireworks/us` | Fireworks | 29% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 59% | 50% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
+| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 79% | 100% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 25% | 25% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 30% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
