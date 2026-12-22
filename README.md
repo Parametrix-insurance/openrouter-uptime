@@ -85,24 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T10:59:42+00:00 UTC)
+## Current status (2026-12-22T11:20:48+00:00 UTC)
 
 488 models polled, 1521 inference endpoints:
-up 1094, degraded 31, down 9, idle 385.
+up 1084, degraded 37, down 16, idle 382.
 
-Currently down (9):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 0% |
+| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 33% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 37% | 0% |
-| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro-0813` | `coreweave/fp8` | CoreWeave | 79% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 25% | 25% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 30% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 37% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `relace/fp4` | Relace | 97% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `streamlake` | StreamLake | 80% | 100% |
+| `deepseek/deepseek-v4-pro-0813` | `pearl-research/fp8` | Pearl Research | 88% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot/flex` | Fireworks | 92% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 57% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-6.1-terra` | `azure` | Azure | 7% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 25% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 68% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
