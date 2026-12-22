@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-22T13:38:57+00:00 UTC)
+## Current status (2026-12-22T14:02:20+00:00 UTC)
 
 489 models polled, 1523 inference endpoints:
-up 1123, degraded 35, down 13, idle 350.
+up 1151, degraded 27, down 12, idle 331.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 47% | 0% |
+| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 67% | 80% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `siliconflow/fp8` | SiliconFlow | 50% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `minimax/minimax-m4` | `minimax` | Minimax | 3% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `minimax/minimax-m4` | `minimax` | Minimax | 7% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.1-terra` | `azure` | Azure | 23% | 100% |
-| `openai/gpt-6.1-terra-pro` | `azure` | Azure | 0% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 48% | 20% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 3% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 60% | n/a |
+| `openai/gpt-5.6-sol` | `amazon-bedrock/global` | Amazon Bedrock | 0% | 0% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 83% | 40% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 20% | 40% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 17% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | 0% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
