@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T01:39:15+00:00 UTC)
+## Current status (2026-12-23T01:58:28+00:00 UTC)
 
-487 models polled, 1525 inference endpoints:
-up 1100, degraded 20, down 9, idle 394.
+488 models polled, 1526 inference endpoints:
+up 1112, degraded 20, down 9, idle 383.
 
 Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 33% | 40% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 63% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 20% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 58% | 0% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 15% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 36% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 78% | 0% |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | 80% |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 7% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
