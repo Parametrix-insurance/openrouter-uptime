@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T21:21:31+00:00 UTC)
+## Current status (2026-12-23T21:40:46+00:00 UTC)
 
-489 models polled, 1532 inference endpoints:
-up 1120, degraded 24, down 9, idle 377.
+489 models polled, 1533 inference endpoints:
+up 1123, degraded 22, down 7, idle 379.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 64% | 67% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 50% |
 | `google/gemma-4-26b-a4b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `fireworks` | Fireworks | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 77% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | 100% |
 | `qwen/qwen3.6-35b-a3b` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
