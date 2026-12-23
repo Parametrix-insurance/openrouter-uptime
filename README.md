@@ -85,23 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T09:23:38+00:00 UTC)
+## Current status (2026-12-23T09:42:22+00:00 UTC)
 
 488 models polled, 1531 inference endpoints:
-up 1139, degraded 33, down 12, idle 345.
+up 1132, degraded 35, down 13, idle 349.
 
-Currently down (12):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 7% | 40% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 43% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 13% | n/a |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 40% |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 56% | n/a |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 41% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 38% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 7% | 0% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 20% |
+| `openai/gpt-5.6-terra` | `azure` | Azure | 67% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 14% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 67% | 100% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | 0% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
