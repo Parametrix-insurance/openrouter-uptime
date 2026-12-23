@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T01:58:28+00:00 UTC)
+## Current status (2026-12-23T02:27:30+00:00 UTC)
 
 488 models polled, 1526 inference endpoints:
-up 1112, degraded 20, down 9, idle 383.
+up 1100, degraded 32, down 12, idle 380.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/priority` | DeepInfra | 78% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 87% | 80% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/us` | Fireworks | 7% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 70% | 100% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 80% | 100% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 60% | 100% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 11% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 100% | 100% |
+| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 65% | 100% |
+| `z-ai/glm-5.3-flash` | `sail-research/us` | Sail Research | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
