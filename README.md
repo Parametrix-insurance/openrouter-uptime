@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T11:59:00+00:00 UTC)
+## Current status (2026-12-23T12:27:39+00:00 UTC)
 
 488 models polled, 1533 inference endpoints:
-up 1142, degraded 23, down 9, idle 357.
+up 1133, degraded 27, down 7, idle 364.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 63% | 100% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 63% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `makora/fp8` | Makora | 67% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 0% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 50% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `streamlake` | StreamLake | 33% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 10% | 0% |
+| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 44% | n/a |
 | `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
