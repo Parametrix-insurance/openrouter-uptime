@@ -85,28 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T05:58:19+00:00 UTC)
+## Current status (2026-12-23T06:31:16+00:00 UTC)
 
-488 models polled, 1529 inference endpoints:
-up 1116, degraded 37, down 13, idle 361.
+488 models polled, 1528 inference endpoints:
+up 1116, degraded 22, down 13, idle 375.
 
 Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `deepseek/deepseek-v4.1-flash` | `river` | River | 70% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `together/fast` | Together | 93% | 60% |
-| `deepseek/deepseek-v4.1-flash-1214` | `ornn/fp8` | Ornn | 81% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 57% | 80% |
+| `deepseek/deepseek-v4-pro-0813` | `deepinfra/fp8/flex` | DeepInfra | 56% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `river` | River | 90% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `river` | River | 90% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 35% | 0% |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
-| `qwen/qwen3.8-27b` | `river` | River | 77% | 40% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 57% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `inworld` | Inworld | 73% | 100% |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
