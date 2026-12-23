@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T16:01:59+00:00 UTC)
+## Current status (2026-12-23T16:26:02+00:00 UTC)
 
-488 models polled, 1530 inference endpoints:
-up 1136, degraded 24, down 15, idle 353.
+489 models polled, 1530 inference endpoints:
+up 1147, degraded 30, down 13, idle 338.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 45% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 56% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 100% | 100% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 45% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 33% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 53% | 80% |
-| `nvidia/nemotron-3.5-lightning` | `darkbloom/int4` | Darkbloom | 0% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 78% | 100% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 75% | 100% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 83% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 29% | n/a |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 57% | 60% |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 50% | 20% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 79% | 100% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 80% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 82% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
