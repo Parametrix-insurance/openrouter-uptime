@@ -85,26 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T17:24:41+00:00 UTC)
+## Current status (2026-12-23T17:41:43+00:00 UTC)
 
 489 models polled, 1530 inference endpoints:
-up 1151, degraded 30, down 11, idle 336.
+up 1149, degraded 25, down 10, idle 344.
 
-Currently down (11):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | n/a | n/a |
 | `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 80% | n/a |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
 | `meta/muse-glimmer-30b` | `together/us` | Together | 0% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 21% | 20% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 48% | 60% |
+| `moonshotai/kimi-k3.1-pro` | `river` | River | 50% | n/a |
 | `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 60% |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 37% | 40% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 89% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 9% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
@@ -113,11 +112,6 @@ Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/
 ### Systemic events
 _Fleet-level changes extracted from the change logs every run; per-model churn is omitted._
 
-- **2026-12-10 02:07** — provider `hyperbolic` changed its privacy policy url.
-- **2026-12-10 02:07** — provider `hyperbolic` changed its status page.
-- **2026-12-11 13:27** — **9 models removed from the catalog in one poll**: `openai/gpt-5-image`, `openai/gpt-5-mini:batch`, `openai/gpt-5-nano:batch`, `openai/gpt-5-pro`, `openai/gpt-5-pro:batch`, `openai/gpt-5:batch`, `openai/o3`, `openai/o3-pro`, +1 more.
-- **2026-12-17 16:02** — **3 models added to the catalog in one poll**: `mistralai/mistral-5-flash`, `mistralai/mistral-5-nano`, `z-ai/glm-5.2:batch`.
-- **2026-12-19 01:22** — **3 models removed from the catalog in one poll**: `z-ai/glm-4.5`, `z-ai/glm-4.5v`, `z-ai/glm-5-turbo`.
 - **2026-12-21 22:39** — provider `juice` changed its terms of service url.
 - **2026-12-21 22:39** — provider `juice` changed its privacy policy url.
 - **2026-12-21 22:39** — provider `anyscale` changed its terms of service url.
@@ -125,6 +119,11 @@ _Fleet-level changes extracted from the change logs every run; per-model churn i
 - **2026-12-22 18:58** — **3 models added to the catalog in one poll**: `anthropic/claude-opus-5.6:batch`, `anthropic/claude-sonnet-5.6:batch`, `scaledown/toolcall-fast`.
 - **2026-12-22 21:02** — provider `thinkingmachines` changed its terms of service url.
 - **2026-12-22 21:02** — provider `thinkingmachines` changed its privacy policy url.
+- **2026-12-23 17:41** — provider `z-ai` changed its terms of service url.
+- **2026-12-23 17:41** — provider `z-ai` changed its privacy policy url.
+- **2026-12-23 17:41** — provider `nebius` changed its privacy policy url.
+- **2026-12-23 17:41** — provider `aion-labs` changed its privacy policy url.
+- **2026-12-23 17:41** — provider `dekallm` changed its privacy policy url.
 
 Full logs: [`status/model_changes.jsonl`](status/model_changes.jsonl), [`status/provider_changes.jsonl`](status/provider_changes.jsonl).
 
