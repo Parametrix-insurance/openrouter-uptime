@@ -85,22 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T12:27:39+00:00 UTC)
+## Current status (2026-12-23T12:44:52+00:00 UTC)
 
-488 models polled, 1533 inference endpoints:
-up 1133, degraded 27, down 7, idle 364.
+488 models polled, 1532 inference endpoints:
+up 1143, degraded 19, down 3, idle 365.
 
-Currently down (7):
+Currently down (3):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 25% | 50% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 44% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | 50% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
