@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T03:39:18+00:00 UTC)
+## Current status (2026-12-23T03:59:53+00:00 UTC)
 
-488 models polled, 1527 inference endpoints:
-up 1122, degraded 24, down 11, idle 368.
+488 models polled, 1526 inference endpoints:
+up 1132, degraded 19, down 13, idle 360.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 33% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | 0% |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 70% | 40% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 21% | 67% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 55% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | n/a | n/a |
-| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 80% |
+| `google/gemini-3.8-flash` | `google-ai-studio/priority` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 20% |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 0% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 81% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 56% | 100% |
+| `radixark/daisyrose-27b` | `deepinfra/fp8` | DeepInfra | 11% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 12% | 0% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 29% | 0% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 38% | 0% |
+| `thinkingmachines/inkling` | `modal/nvfp4` | Modal | 33% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
