@@ -85,23 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T18:25:56+00:00 UTC)
+## Current status (2026-12-23T18:39:55+00:00 UTC)
 
 489 models polled, 1532 inference endpoints:
-up 1159, degraded 24, down 9, idle 338.
+up 1155, degraded 29, down 7, idle 339.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v3.2` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 12% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 31% | 0% |
-| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 50% | n/a |
-| `openai/gpt-5.1-codex-mini` | `azure` | Azure | 50% | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `baidu/fp8` | Baidu | n/a | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 45% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `makora/fp8` | Makora | 7% | 40% |
+| `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | 0% | n/a |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
