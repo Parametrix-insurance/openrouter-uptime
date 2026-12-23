@@ -85,28 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-23T11:01:41+00:00 UTC)
+## Current status (2026-12-23T11:24:50+00:00 UTC)
 
 488 models polled, 1532 inference endpoints:
-up 1130, degraded 26, down 13, idle 361.
+up 1133, degraded 25, down 12, idle 360.
 
-Currently down (13):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 23% | 40% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 27% | 40% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 41% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 31% | 60% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 40% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 17% | 0% |
 | `google/gemma-4-31b-it` | `inference-net/fp8/us` | InferenceNet | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 25% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 57% | 100% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 40% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 7% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 30% | 0% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 46% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 47% | 100% |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 47% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
