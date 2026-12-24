@@ -85,21 +85,17 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T10:58:51+00:00 UTC)
+## Current status (2026-12-24T11:22:51+00:00 UTC)
 
-490 models polled, 1535 inference endpoints:
-up 1113, degraded 24, down 6, idle 390.
+490 models polled, 1536 inference endpoints:
+up 1114, degraded 17, down 2, idle 401.
 
-Currently down (6):
+Currently down (2):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 21% | 60% |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 29% | 100% |
-| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 0% | 0% |
-| `z-ai/glm-5.4` | `alibaba` | Alibaba | 0% | n/a |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 68% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
