@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T13:25:34+00:00 UTC)
+## Current status (2026-12-24T13:39:32+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1139, degraded 25, down 6, idle 363.
+up 1137, degraded 24, down 7, idle 365.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `inworld/us` | Inworld | 95% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 35% | n/a |
 | `reflection/beam-1.0-501b-a23b` | `together/us` | Together | n/a | n/a |
-| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 33% | 60% |
+| `tencent/hy4-flash` | `deepinfra/fp8` | DeepInfra | 50% | 40% |
+| `z-ai/glm-5.2` | `streamlake/fp8` | StreamLake | 40% | 60% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
