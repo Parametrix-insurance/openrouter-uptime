@@ -85,24 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T08:25:59+00:00 UTC)
+## Current status (2026-12-24T08:39:28+00:00 UTC)
 
 490 models polled, 1534 inference endpoints:
-up 1118, degraded 27, down 10, idle 377.
+up 1126, degraded 27, down 6, idle 373.
 
-Currently down (10):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `inworld/us` | Inworld | 96% | 100% |
-| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 47% | 0% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 28% | 0% |
 | `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 52% | 75% |
 | `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 70% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 25% | n/a |
-| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 50% | 60% |
+| `z-ai/glm-5.2` | `deepinfra/fp4/flex` | DeepInfra | 43% | 40% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
