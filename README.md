@@ -85,20 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T11:58:47+00:00 UTC)
+## Current status (2026-12-24T12:26:52+00:00 UTC)
 
 490 models polled, 1536 inference endpoints:
-up 1115, degraded 23, down 5, idle 391.
+up 1121, degraded 25, down 5, idle 383.
 
 Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 71% | 60% |
+| `google/gemma-4-26b-a4b-it` | `google-vertex/global` | Google | 57% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 41% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 0% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 25% | n/a |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 22% | 50% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | 33% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
