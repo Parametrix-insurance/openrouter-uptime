@@ -85,25 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T07:22:48+00:00 UTC)
+## Current status (2026-12-24T07:42:36+00:00 UTC)
 
-490 models polled, 1531 inference endpoints:
-up 1095, degraded 31, down 10, idle 393.
+490 models polled, 1533 inference endpoints:
+up 1099, degraded 31, down 11, idle 390.
 
-Currently down (10):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 35% | 0% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 75% | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 28% | 50% |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 87% | 100% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 42% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 45% | 100% |
+| `prime-intellect/intellect-4:free` | `primeintellect/mxfp8` | PrimeIntellect | 85% | 50% |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `venice/fp8` | Venice | 83% | 100% |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 87% | 100% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `particle-ai/nvfp4/us` | Particle AI | 67% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
