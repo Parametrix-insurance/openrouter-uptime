@@ -85,24 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-24T01:59:53+00:00 UTC)
+## Current status (2026-12-24T02:28:04+00:00 UTC)
 
 489 models polled, 1536 inference endpoints:
-up 1113, degraded 26, down 9, idle 386.
+up 1116, degraded 22, down 4, idle 392.
 
-Currently down (9):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `confidential-ai/fp8` | Confidential AI | 50% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `confidential-ai/fp8` | Confidential AI | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 44% | n/a |
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 78% | n/a |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 54% | 0% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 20% | 20% |
-| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 0% | n/a |
+| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 33% | n/a |
+| `z-ai/glm-5.3-flash` | `baidu/fp8` | Baidu | 12% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
