@@ -85,19 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T22:39:14+00:00 UTC)
+## Current status (2026-12-25T23:01:34+00:00 UTC)
 
 490 models polled, 1520 inference endpoints:
-up 1092, degraded 23, down 4, idle 399.
+up 1076, degraded 27, down 4, idle 411.
 
 Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | 33% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 43% | n/a |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 90% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 33% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 30% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
