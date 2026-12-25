@@ -85,21 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T00:41:41+00:00 UTC)
+## Current status (2026-12-25T01:01:24+00:00 UTC)
 
 489 models polled, 1523 inference endpoints:
-up 1104, degraded 18, down 6, idle 393.
+up 1079, degraded 15, down 6, idle 421.
 
 Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm/fast` | Inferact vLLM | 0% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 22% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `inferact-vllm/fast` | Inferact vLLM | 60% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 25% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
-| `z-ai/glm-5.3-flash` | `doubleword/fp4` | Doubleword | 100% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 78% | 0% |
+| `reflection/beam-1.0-501b-a23b` | `together/us` | Together | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
