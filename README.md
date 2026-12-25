@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T03:01:16+00:00 UTC)
+## Current status (2026-12-25T03:24:16+00:00 UTC)
 
-489 models polled, 1524 inference endpoints:
-up 1060, degraded 20, down 10, idle 432.
+489 models polled, 1525 inference endpoints:
+up 1092, degraded 20, down 7, idle 404.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 67% | 100% |
-| `google/gemma-4-31b-it` | `open-inference/bf16` | OpenInference | 87% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 7% | 20% |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 3% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 33% | 60% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 69% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 100% | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 40% | n/a |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 64% | 0% |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 76% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
