@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-25T09:22:53+00:00 UTC)
+## Current status (2026-12-25T09:38:46+00:00 UTC)
 
-489 models polled, 1526 inference endpoints:
-up 1064, degraded 38, down 7, idle 415.
+489 models polled, 1525 inference endpoints:
+up 1078, degraded 32, down 8, idle 405.
 
-Currently down (7):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 3% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 58% | 67% |
-| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 53% | 0% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 30% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 20% | 20% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `fireworks` | Fireworks | 50% | n/a |
+| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 62% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | n/a | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 54% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
