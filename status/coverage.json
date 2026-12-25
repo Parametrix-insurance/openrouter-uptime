@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T06:39:38+00:00",
- "staleness_hours": 0.16,
+ "generated": "2026-12-25T06:41:39+00:00",
+ "staleness_hours": 0.18,
  "span": {
   "first_poll": "2026-07-04T14:04:07+00:00",
-  "last_poll": "2026-12-24T06:30:02+00:00",
-  "hours": 4144.4
+  "last_poll": "2026-12-25T06:30:35+00:00",
+  "hours": 4168.4
  },
  "polls": {
-  "count": 11942,
+  "count": 12012,
   "per_day": 69.2
  },
  "interval_minutes": {
@@ -15,37 +15,37 @@
   "mean": 20.8,
   "p90": 25.1,
   "max": 3037.7,
-  "over_30_min": 667
+  "over_30_min": 670
  },
  "duty_cycle_pct": {
-  "up30m": 83.3,
+  "up30m": 83.4,
   "up1d": 99.4
  },
  "polls_by_utc_hour": {
-  "00": 397,
-  "01": 522,
-  "02": 495,
-  "03": 491,
-  "04": 492,
-  "05": 509,
-  "06": 452,
-  "07": 497,
-  "08": 478,
-  "09": 483,
-  "10": 503,
-  "11": 512,
-  "12": 469,
-  "13": 500,
-  "14": 506,
-  "15": 501,
-  "16": 508,
-  "17": 515,
-  "18": 504,
-  "19": 507,
-  "20": 527,
-  "21": 524,
-  "22": 523,
-  "23": 527
+  "00": 398,
+  "01": 526,
+  "02": 496,
+  "03": 495,
+  "04": 495,
+  "05": 512,
+  "06": 455,
+  "07": 499,
+  "08": 482,
+  "09": 486,
+  "10": 506,
+  "11": 515,
+  "12": 471,
+  "13": 504,
+  "14": 509,
+  "15": 503,
+  "16": 512,
+  "17": 517,
+  "18": 507,
+  "19": 510,
+  "20": 531,
+  "21": 527,
+  "22": 525,
+  "23": 531
  },
  "unsampled_utc_hours": [],
  "gaps": [
@@ -350,7 +350,7 @@
    "uncovered_minutes": 170.1
   }
  ],
- "gap_count": 667,
+ "gap_count": 670,
  "notes": [
   "A poll at time t observes the window [t-30m, t] for up30m and [t-24h, t] for up1d. Duty cycle is the union of those windows over the span.",
   "Intervals longer than 30 minutes leave wall-clock unobserved. Do not interpolate the up30m-derived state column across the listed gaps.",
