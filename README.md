@@ -85,20 +85,18 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T12:24:39+00:00 UTC)
+## Current status (2026-12-26T12:41:57+00:00 UTC)
 
 491 models polled, 1523 inference endpoints:
-up 1065, degraded 21, down 9, idle 426.
+up 1076, degraded 17, down 7, idle 421.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 76% | 100% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 61% | 40% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 100% |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 63% | 100% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 3% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `nex-agi/mxfp4` | Nex AGI | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
 | `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
