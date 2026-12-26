@@ -85,31 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T08:58:13+00:00 UTC)
+## Current status (2026-12-26T09:20:43+00:00 UTC)
 
-491 models polled, 1521 inference endpoints:
-up 1061, degraded 16, down 24, idle 418.
+491 models polled, 1520 inference endpoints:
+up 1066, degraded 24, down 6, idle 422.
 
-Currently down (24):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 57% | 100% |
-| `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 44% | 100% |
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | n/a |
-| `google/gemma-4-26b-a4b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 0% | n/a |
-| `google/gemma-4-31b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | 100% |
-| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 53% | 100% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 25% | n/a |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | n/a |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `confidential-ai/fp8` | Confidential AI | 73% | 40% |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 20% | 20% |
-| `openai/gpt-5.6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 60% | 100% |
-| plus 9 more | | | | |
+| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
