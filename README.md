@@ -85,20 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T09:20:43+00:00 UTC)
+## Current status (2026-12-26T09:39:05+00:00 UTC)
 
 491 models polled, 1520 inference endpoints:
-up 1066, degraded 24, down 6, idle 422.
+up 1094, degraded 26, down 8, idle 390.
 
-Currently down (6):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1214` | `confidential-ai/fp8` | Confidential AI | 73% | 40% |
-| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | n/a | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 50% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `confidential-ai/fp8` | Confidential AI | 73% | n/a |
+| `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
+| `qwen/qwen3-32b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
+| `qwen/qwen3.7-plus` | `alibaba/us-east-1` | Alibaba | 93% | 100% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `z-ai/glm-5.3-flash` | `fireworks/us/spot` | Fireworks | 57% | 100% |
 | `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
