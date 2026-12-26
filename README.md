@@ -85,22 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T11:18:59+00:00 UTC)
+## Current status (2026-12-26T11:39:12+00:00 UTC)
 
 491 models polled, 1524 inference endpoints:
-up 1064, degraded 22, down 8, idle 428.
+up 1060, degraded 23, down 9, idle 430.
 
-Currently down (8):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `siliconflow/fp8` | SiliconFlow | 72% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 13% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 68% | 20% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 59% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
 | `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 40% | 0% |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 3% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 33% | 50% |
 | `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
