@@ -85,20 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T08:24:44+00:00 UTC)
+## Current status (2026-12-26T08:41:04+00:00 UTC)
 
-491 models polled, 1526 inference endpoints:
-up 1073, degraded 25, down 5, idle 421.
+491 models polled, 1522 inference endpoints:
+up 1066, degraded 20, down 23, idle 411.
 
-Currently down (5):
+Currently down (23):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 65% | 0% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 45% | 100% |
+| `google/gemma-4-26b-a4b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 67% | 0% |
+| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 60% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 62% | 0% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 50% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 67% | 0% |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `x-ai/grok-4.20-multi-agent` | `xai` | xAI | 0% | n/a |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `openai/gpt-5.6-luna` | `amazon-bedrock/global` | Amazon Bedrock | 63% | 0% |
+| `openai/gpt-6.1-sol` | `amazon-bedrock/global` | Amazon Bedrock | 88% | 0% |
+| plus 8 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
