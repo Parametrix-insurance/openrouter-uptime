@@ -85,22 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T14:21:20+00:00 UTC)
+## Current status (2026-12-26T14:39:04+00:00 UTC)
 
 491 models polled, 1524 inference endpoints:
-up 1074, degraded 15, down 7, idle 426.
+up 1075, degraded 20, down 7, idle 420.
 
 Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 80% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 71% | 67% |
 | `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 27% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
 | `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `recursive/flint-v1.1:free` | `recursive/bf16` | Recursive | 27% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
