@@ -85,29 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T01:58:43+00:00 UTC)
+## Current status (2026-12-26T02:26:35+00:00 UTC)
 
-490 models polled, 1524 inference endpoints:
-up 1080, degraded 15, down 14, idle 413.
+490 models polled, 1525 inference endpoints:
+up 1072, degraded 19, down 14, idle 418.
 
 Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 0% | 0% |
-| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 25% | 25% |
+| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 0% | n/a |
+| `mistralai/mistral-large-2512` | `mistral/eu` | Mistral | 0% | n/a |
 | `mistralai/mistral-small-2603` | `mistral/zdr` | Mistral | 0% | 0% |
 | `moonshotai/kimi-k3:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 71% | 33% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 10% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | n/a |
+| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 25% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `xiaomi/mimo-v2.6-flash-mopd` | `featherless/fp8` | Featherless | 100% | n/a |
+| `z-ai/glm-5.4` | `river` | River | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
