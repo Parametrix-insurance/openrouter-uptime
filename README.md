@@ -85,30 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T03:59:04+00:00 UTC)
+## Current status (2026-12-27T04:23:17+00:00 UTC)
 
 495 models polled, 1532 inference endpoints:
-up 1078, degraded 28, down 15, idle 409.
+up 1052, degraded 26, down 11, idle 441.
 
-Currently down (15):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat-v3.1` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `deepseek/deepseek-r1-0528` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
-| `deepseek/deepseek-v3.1-terminus` | `siliconflow/fp8` | SiliconFlow | 43% | 100% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 46% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 30% | 20% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 67% | n/a |
-| `motif-technologies/motif-3` | `kt/nvfp4` | KT | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 80% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 50% | 40% |
+| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 83% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 62% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 60% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `openai/gpt-6-luna-pro` | `openai/flex` | OpenAI | 47% | 20% |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 60% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 60% |
-| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
