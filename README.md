@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T05:21:05+00:00 UTC)
+## Current status (2026-12-27T05:38:44+00:00 UTC)
 
-495 models polled, 1533 inference endpoints:
-up 1061, degraded 19, down 10, idle 441.
+496 models polled, 1534 inference endpoints:
+up 1046, degraded 19, down 8, idle 459.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 25% | 50% |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 33% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-luna-pro` | `openai/flex` | OpenAI | 24% | 0% |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
+| `openai/gpt-6-luna-pro` | `openai/flex` | OpenAI | 19% | n/a |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | 0% |
