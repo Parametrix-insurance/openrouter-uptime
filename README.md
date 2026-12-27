@@ -85,30 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T15:39:40+00:00 UTC)
+## Current status (2026-12-27T15:59:04+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1091, degraded 25, down 15, idle 404.
+up 1096, degraded 17, down 16, idle 406.
 
-Currently down (15):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 20% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/us/spot` | Fireworks | 33% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/us/spot` | Fireworks | 29% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 67% | 50% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 33% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-luna` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 12% | n/a |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `reflection/beam-1.0-501b-a23b` | `reflection` | Reflection | 17% | 20% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 67% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
