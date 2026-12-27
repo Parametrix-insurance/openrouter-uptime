@@ -85,25 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T18:41:25+00:00 UTC)
+## Current status (2026-12-27T18:58:34+00:00 UTC)
 
-496 models polled, 1536 inference endpoints:
-up 1119, degraded 17, down 10, idle 388.
+496 models polled, 1537 inference endpoints:
+up 1101, degraded 18, down 8, idle 408.
 
-Currently down (10):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-luna` | `openai` | OpenAI | 17% | 20% |
-| `openai/gpt-6.2-sol` | `google-vertex/global` | Google | 62% | 100% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `openai/gpt-6-luna` | `openai` | OpenAI | 27% | 20% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
-| `xiaomi/mimo-v2.6-pro` | `primalabs/fp8` | PrimaLabs | n/a | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 20% |
+| `z-ai/glm-5.4` | `pearl-research/fp8` | Pearl Research | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
