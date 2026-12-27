@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-26T23:58:39+00:00 UTC)
+## Current status (2026-12-27T00:41:33+00:00 UTC)
 
-494 models polled, 1533 inference endpoints:
-up 1076, degraded 15, down 13, idle 427.
+495 models polled, 1534 inference endpoints:
+up 1068, degraded 18, down 24, idle 422.
 
-Currently down (13):
+Currently down (24):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global` | Google | 23% | 20% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 58% | n/a |
-| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-chat-v3-0324` | `siliconflow/fp8` | SiliconFlow | 7% | 40% |
+| `deepseek/deepseek-r1-0528` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `deepseek/deepseek-v3.2` | `siliconflow/fp8` | SiliconFlow | 9% | n/a |
+| `deepseek/deepseek-v3.2-exp` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 40% | 100% |
+| `deepseek/deepseek-v4-pro` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `dekallm` | DekaLLM | 47% | 100% |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 25% | n/a |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
+| `moonshotai/kimi-k2.5` | `siliconflow/int4` | SiliconFlow | 0% | 0% |
+| `moonshotai/kimi-k2.6` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 63% | 80% |
-| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 67% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| plus 9 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
