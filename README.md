@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T04:23:17+00:00 UTC)
+## Current status (2026-12-27T04:39:16+00:00 UTC)
 
 495 models polled, 1532 inference endpoints:
-up 1052, degraded 26, down 11, idle 441.
+up 1040, degraded 26, down 13, idle 451.
 
-Currently down (11):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-r1-0528` | `siliconflow/fp8` | SiliconFlow | n/a | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 61% | 80% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 50% | 40% |
-| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 83% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 25% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 47% | 60% |
+| `deepseek/deepseek-v4.1-flash-1214` | `nex-agi` | Nex AGI | 78% | n/a |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 45% | n/a |
 | `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6-luna-pro` | `openai/flex` | OpenAI | 47% | 20% |
-| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 60% | n/a |
+| `openai/gpt-6-luna-pro` | `openai/flex` | OpenAI | 46% | 40% |
+| `qwen/qwen3.8-27b` | `streamlake` | StreamLake | 33% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 79% | 50% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
