@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T09:21:31+00:00 UTC)
+## Current status (2026-12-27T09:39:09+00:00 UTC)
 
 496 models polled, 1536 inference endpoints:
-up 1092, degraded 18, down 11, idle 413.
+up 1077, degraded 23, down 14, idle 420.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 60% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | n/a | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it` | `friendli` | Friendli | 37% | 0% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.4-nano` | `openai/flex` | OpenAI | 0% | n/a |
-| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 60% | 0% |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
+| `qwen/qwen3.6-27b` | `siliconflow/fp8` | SiliconFlow | 45% | 100% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
-| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | 0% |
-| `z-ai/glm-5.4` | `alibaba` | Alibaba | 62% | 100% |
+| `z-ai/glm-5.2` | `friendli` | Friendli | 50% | 0% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 7% | 0% |
+| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 50% | 0% |
+| `z-ai/glm-5.4` | `nex-agi/mxfp8` | Nex AGI | 0% | n/a |
+| `z-ai/glm-5.4` | `friendli` | Friendli | 100% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
