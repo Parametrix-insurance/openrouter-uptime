@@ -85,31 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T10:38:42+00:00 UTC)
+## Current status (2026-12-27T11:01:05+00:00 UTC)
 
 496 models polled, 1535 inference endpoints:
-up 1067, degraded 29, down 18, idle 419.
+up 1068, degraded 18, down 14, idle 433.
 
-Currently down (18):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `crusoe/fp8/fast` | Crusoe | 67% | 100% |
-| `deepseek/deepseek-v4.1-flash-1214` | `friendli` | Friendli | n/a | n/a |
-| `google/gemma-4-31b-it` | `friendli` | Friendli | 0% | 0% |
-| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 12% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
+| `google/gemma-4-31b-it` | `friendli` | Friendli | 50% | 100% |
+| `nvidia/nemotron-3-super-120b-a12b` | `deepinfra/bf16/flex` | DeepInfra | 11% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 47% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 48% | 0% |
-| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `dekallm` | DekaLLM | 67% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8/flex` | DeepInfra | 14% | n/a |
+| `qwen/qwen3.5-397b-a17b` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 0% |
-| `z-ai/glm-5.2` | `friendli` | Friendli | 0% | 0% |
-| plus 3 more | | | | |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `z-ai/glm-5.2` | `friendli` | Friendli | 57% | 100% |
+| `z-ai/glm-5.3` | `friendli` | Friendli | 53% | 100% |
+| `z-ai/glm-5.3-flash` | `friendli` | Friendli | 57% | 100% |
+| `z-ai/glm-5.4` | `friendli` | Friendli | n/a | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
