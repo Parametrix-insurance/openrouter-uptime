@@ -85,25 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T15:19:30+00:00 UTC)
+## Current status (2026-12-27T15:39:40+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1085, degraded 28, down 12, idle 410.
+up 1091, degraded 25, down 15, idle 404.
 
-Currently down (12):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `amazon-bedrock/global` | Amazon Bedrock | 70% | 100% |
-| `amazon/ergo-1.0` | `amazon-bedrock/us` | Amazon Bedrock | 75% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 12% | 25% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 20% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/us/spot` | Fireworks | 33% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
 | `openai/gpt-6-luna` | `openai` | OpenAI | 0% | 0% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 8% | 25% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 12% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `z-ai/glm-5.3` | `fireworks/spot` | Fireworks | 0% | n/a |
 
