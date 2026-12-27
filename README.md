@@ -85,27 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-27T16:59:23+00:00 UTC)
+## Current status (2026-12-27T17:19:44+00:00 UTC)
 
 496 models polled, 1537 inference endpoints:
-up 1086, degraded 28, down 12, idle 409.
+up 1092, degraded 20, down 18, idle 405.
 
-Currently down (12):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 13% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 50% | 0% |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 27% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 80% |
+| `deepseek/deepseek-v4-pro` | `deepinfra/fp8/flex` | DeepInfra | 63% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 55% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `qwen/qwen3.8-2.4t-a95b` | `fireworks` | Fireworks | 41% | 100% |
+| `openai/gpt-6-luna` | `openai` | OpenAI | 3% | 0% |
+| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | 0% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
