@@ -85,21 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T20:22:20+00:00 UTC)
+## Current status (2026-12-28T20:40:21+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1119, degraded 23, down 6, idle 377.
+up 1139, degraded 16, down 7, idle 363.
 
-Currently down (6):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 38% | 40% |
-| `mistralai/mistral-large-2512` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 80% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 31% | 0% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 50% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 50% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
-| `z-ai/glm-5.3-flash` | `open-inference/fp4` | OpenInference | 52% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 43% | 100% |
+| `z-ai/glm-5.3-flash` | `open-inference/fp4` | OpenInference | 9% | n/a |
+| `z-ai/glm-5.4` | `amazon-bedrock/global` | Amazon Bedrock | 50% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
