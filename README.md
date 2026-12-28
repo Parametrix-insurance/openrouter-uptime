@@ -85,19 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T21:39:46+00:00 UTC)
+## Current status (2026-12-28T22:00:38+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1111, degraded 25, down 5, idle 385.
+up 1116, degraded 20, down 6, idle 384.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 21% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 50% | 25% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 55% | 80% |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 66% | 100% |
+| `meta/muse-wonder` | `azure` | Azure | 33% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
 | `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
