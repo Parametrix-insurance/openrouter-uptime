@@ -85,25 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T13:59:43+00:00 UTC)
+## Current status (2026-12-28T14:23:37+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1090, degraded 34, down 10, idle 391.
+up 1116, degraded 30, down 9, idle 370.
 
-Currently down (10):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 29% | n/a |
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 53% | 100% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 17% | 60% |
-| `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 36% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 20% | 60% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 23% | 0% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 67% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 56% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 30% | 20% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 13% | 60% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | 0% |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | n/a | n/a |
+| `z-ai/glm-5.4` | `friendli` | Friendli | 40% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
