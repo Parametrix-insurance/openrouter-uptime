@@ -85,31 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-28T13:23:58+00:00 UTC)
+## Current status (2026-12-28T13:42:39+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1099, degraded 31, down 20, idle 376.
+up 1093, degraded 37, down 13, idle 383.
 
-Currently down (20):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 100% | 100% |
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 62% | 100% |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 29% | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 3% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 33% | n/a |
-| `meta/muse-glimmer-1.5` | `nextbit/fp4` | NextBit | 57% | n/a |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 40% | 0% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `mistral/contributor` | Mistral | 0% | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 40% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 7% | 20% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 50% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
-| `qwen/qwen3.8-27b` | `primeintellect/flex` | PrimeIntellect | 20% | n/a |
-| `qwen/qwen3.8-27b` | `primeintellect/fp8` | PrimeIntellect | 0% | n/a |
-| `qwen/qwen3.8-27b` | `primeintellect/fast` | PrimeIntellect | 0% | n/a |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 36% | n/a |
-| plus 5 more | | | | |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 75% | 100% |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
