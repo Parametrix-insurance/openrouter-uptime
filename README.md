@@ -85,23 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T21:39:41+00:00 UTC)
+## Current status (2026-12-29T22:01:19+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1104, degraded 30, down 8, idle 392.
+up 1109, degraded 23, down 11, idle 391.
 
-Currently down (8):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 73% | 100% |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 60% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 67% | 100% |
+| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 66% | 75% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 80% |
 | `openai/gpt-oss-120b` | `sambanova` | SambaNova | 0% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 58% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 43% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 0% |
-| `z-ai/glm-5.4` | `doubleword/nvfp4` | Doubleword | 0% | n/a |
+| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 75% | 100% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 61% | 67% |
+| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 69% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 33% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 60% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
