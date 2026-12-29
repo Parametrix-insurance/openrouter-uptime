@@ -85,24 +85,17 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T22:21:43+00:00 UTC)
+## Current status (2026-12-29T22:39:35+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1113, degraded 31, down 9, idle 380.
+up 1128, degraded 36, down 2, idle 367.
 
-Currently down (9):
+Currently down (2):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 62% | 100% |
-| `google/gemma-4-31b-it` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 50% | 100% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 6% | n/a |
-| `qwen/qwen3-next-80b-a3b-instruct` | `deepinfra/fp8/priority` | DeepInfra | 17% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 60% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 82% | 100% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 20% |
-| `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 57% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 0% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 87% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
