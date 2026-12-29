@@ -85,25 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T16:59:05+00:00 UTC)
+## Current status (2026-12-29T17:22:15+00:00 UTC)
 
 491 models polled, 1530 inference endpoints:
-up 1114, degraded 25, down 10, idle 380.
+up 1125, degraded 24, down 5, idle 375.
 
-Currently down (10):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 33% | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 50% | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 56% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 67% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 80% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 50% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-5.4-nano` | `openai/flex` | OpenAI | 37% | 20% |
-| `openai/gpt-oss-20b` | `siliconflow/fp8` | SiliconFlow | 67% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 77% | 100% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 33% | 0% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
