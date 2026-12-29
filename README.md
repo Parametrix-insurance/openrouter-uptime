@@ -85,21 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T03:55:00+00:00 UTC)
+## Current status (2026-12-29T04:11:51+00:00 UTC)
 
 491 models polled, 1526 inference endpoints:
-up 1084, degraded 36, down 6, idle 399.
+up 1083, degraded 32, down 9, idle 401.
 
-Currently down (6):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `kt/nvfp4` | KT | 0% | n/a |
+| `cohere/command-r-08-2024` | `cohere` | Cohere | 67% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 59% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 10% | 0% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 45% | 0% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 33% | n/a |
+| `qwen/qwen3.5-122b-a10b` | `alibaba` | Alibaba | 9% | 0% |
+| `qwen/qwen3.5-9b` | `primeintellect/flex` | PrimeIntellect | 43% | 0% |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
