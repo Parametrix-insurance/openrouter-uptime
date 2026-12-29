@@ -85,18 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T23:21:42+00:00 UTC)
+## Current status (2026-12-29T23:40:00+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1131, degraded 26, down 3, idle 374.
+up 1121, degraded 28, down 5, idle 380.
 
-Currently down (3):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 27% | 67% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
-| `z-ai/glm-5.4` | `doubleword/nvfp4/eu` | Doubleword | 77% | 67% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 57% | 20% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 57% | 20% |
+| `qwen/qwen3.5-27b` | `siliconflow/fp8` | SiliconFlow | 76% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 0% | 0% |
+| `z-ai/glm-5.4` | `doubleword/nvfp4/eu` | Doubleword | 64% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
