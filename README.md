@@ -85,23 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T06:52:03+00:00 UTC)
+## Current status (2026-12-29T07:23:32+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1093, degraded 19, down 8, idle 406.
+up 1106, degraded 21, down 7, idle 392.
 
-Currently down (8):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 47% | 40% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 18% | 50% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 57% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 47% | 60% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
-| `xiaomi/mimo-v2.6-pro` | `primalabs/fp8` | PrimaLabs | 67% | n/a |
-| `z-ai/glm-5.4` | `friendli` | Friendli | 40% | 0% |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 25% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
