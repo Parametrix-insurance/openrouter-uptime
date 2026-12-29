@@ -85,21 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T20:23:16+00:00 UTC)
+## Current status (2026-12-29T20:39:02+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1102, degraded 25, down 6, idle 398.
+up 1105, degraded 24, down 13, idle 389.
 
-Currently down (6):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 73% | 100% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 73% | 100% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 73% | 60% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 77% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 77% | 80% |
 | `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | 40% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 66% | 20% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 64% | 60% |
+| `qwen/qwen3.5-35b-a3b` | `siliconflow/fp8` | SiliconFlow | 20% | 100% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 83% | 100% |
+| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 56% | n/a |
+| `qwen/qwen3.6-35b-a3b` | `ambient/fp8` | Ambient | 88% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 84% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
