@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T06:34:02+00:00 UTC)
+## Current status (2026-12-29T06:52:03+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1083, degraded 20, down 8, idle 415.
+up 1093, degraded 19, down 8, idle 406.
 
 Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 40% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 100% |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 30% | 50% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 50% | 0% |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 47% | 40% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 80% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 92% | 100% |
+| `xiaomi/mimo-v2.6-pro` | `primalabs/fp8` | PrimaLabs | 67% | n/a |
+| `z-ai/glm-5.4` | `friendli` | Friendli | 40% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
