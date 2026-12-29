@@ -85,20 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T14:59:40+00:00 UTC)
+## Current status (2026-12-29T15:24:48+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1128, degraded 27, down 5, idle 367.
+up 1119, degraded 26, down 9, idle 373.
 
-Currently down (5):
+Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 60% |
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 83% | n/a |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1214` | `ornn/fp8` | Ornn | 47% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | 100% |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 41% | 50% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 83% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 27% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 79% | 67% |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 48% | 40% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
