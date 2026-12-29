@@ -85,21 +85,19 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T09:28:33+00:00 UTC)
+## Current status (2026-12-29T09:42:42+00:00 UTC)
 
-491 models polled, 1527 inference endpoints:
-up 1105, degraded 36, down 6, idle 379.
+491 models polled, 1526 inference endpoints:
+up 1114, degraded 35, down 4, idle 372.
 
-Currently down (6):
+Currently down (4):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 87% | 100% |
-| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 38% | 0% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 23% | 80% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.1-sol` | `openai/flex` | OpenAI | 47% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 60% | 80% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 25% | 0% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 25% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
