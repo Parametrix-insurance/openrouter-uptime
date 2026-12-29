@@ -85,20 +85,21 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T12:58:46+00:00 UTC)
+## Current status (2026-12-29T13:24:16+00:00 UTC)
 
 491 models polled, 1527 inference endpoints:
-up 1114, degraded 24, down 5, idle 383.
+up 1130, degraded 21, down 6, idle 369.
 
-Currently down (5):
+Currently down (6):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
+| `google/gemini-3.6-flash` | `google-vertex/global/flex` | Google | 17% | 50% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 38% | 100% |
-| `tencent/hy4.1-flash` | `siliconflow/fp8` | SiliconFlow | 25% | n/a |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 60% | 0% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 93% | 100% |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
