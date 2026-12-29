@@ -85,20 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T10:24:01+00:00 UTC)
+## Current status (2026-12-29T10:39:27+00:00 UTC)
 
-491 models polled, 1527 inference endpoints:
-up 1114, degraded 33, down 5, idle 374.
+491 models polled, 1528 inference endpoints:
+up 1121, degraded 23, down 8, idle 375.
 
-Currently down (5):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 63% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 25% | 0% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 25% | 50% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 87% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 33% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 60% | 100% |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.8-27b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 72% | 100% |
+| `qwen/qwen3.8-27b` | `chutes/fp8` | Chutes | 54% | 100% |
+| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 56% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
