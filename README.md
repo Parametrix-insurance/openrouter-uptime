@@ -85,22 +85,20 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T14:42:45+00:00 UTC)
+## Current status (2026-12-29T14:59:40+00:00 UTC)
 
 491 models polled, 1528 inference endpoints:
-up 1130, degraded 27, down 7, idle 363.
+up 1128, degraded 27, down 5, idle 367.
 
-Currently down (7):
+Currently down (5):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8/us` | InferenceNet | 0% | 0% |
-| `deepseek/deepseek-v4.1-flash-1214` | `inference-net/fp8` | InferenceNet | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 10% | 60% |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `minimax/minimax-m3` | `deepinfra/fp8/flex` | DeepInfra | 83% | n/a |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | `nvidia` | Nvidia | 0% | 0% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 14% | 25% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 40% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 27% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
