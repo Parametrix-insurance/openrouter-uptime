@@ -85,26 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T23:21:45+00:00 UTC)
+## Current status (2026-12-30T23:39:51+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1109, degraded 24, down 12, idle 387.
+491 models polled, 1534 inference endpoints:
+up 1097, degraded 17, down 14, idle 405.
 
-Currently down (12):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 50% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta-llama/llama-3.3-70b-instruct` | `akashml/fp8` | AkashML | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 83% | 100% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `openai/gpt-6.3-astra` | `google-vertex/global` | Google | 25% | n/a |
-| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 43% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 87% | 20% |
+| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 50% | n/a |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 40% | 100% |
+| `openai/gpt-oss-20b` | `akashml/fp4` | AkashML | 50% | 100% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 62% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 40% | 20% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 | `qwen/qwen3.6-35b-a3b` | `akashml/fp8` | AkashML | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 80% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 0% |
 | `tencent/hy4` | `tencent/fp4` | Tencent | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
