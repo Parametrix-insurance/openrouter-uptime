@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T08:26:30+00:00 UTC)
+## Current status (2026-12-30T08:39:41+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1109, degraded 27, down 17, idle 378.
+up 1111, degraded 33, down 19, idle 368.
 
-Currently down (17):
+Currently down (19):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 36% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | 25% |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 75% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 45% | 100% |
 | `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `openai/gpt-6.3-astra` | `amazon-bedrock/global` | Amazon Bedrock | 0% | n/a |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
 | `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 40% | 100% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 30% | 100% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 36% | 67% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 73% | 40% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 57% | 40% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 60% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 70% | 60% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 20% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
 | `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 10% | 0% |
-| plus 2 more | | | | |
+| plus 4 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
