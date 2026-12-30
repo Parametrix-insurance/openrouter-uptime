@@ -85,30 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T13:40:17+00:00 UTC)
+## Current status (2026-12-30T13:58:57+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1108, degraded 37, down 15, idle 373.
+up 1112, degraded 31, down 12, idle 378.
 
-Currently down (15):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 40% |
-| `deepseek/deepseek-v4.1-flash-1214:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 33% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-spark-open` | `together/us` | Together | 57% | 100% |
-| `meta/muse-wonder` | `meta` | Meta | 0% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 53% | 80% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-spark-open` | `together/us` | Together | 40% | n/a |
+| `meta/muse-wonder` | `azure` | Azure | 17% | n/a |
+| `meta/muse-wonder` | `meta` | Meta | 37% | 80% |
 | `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 33% | 20% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 0% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 77% | 80% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 20% | n/a |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 71% | 100% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 20% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 60% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 40% | 40% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
