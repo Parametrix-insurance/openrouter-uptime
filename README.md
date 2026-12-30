@@ -85,27 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T22:23:46+00:00 UTC)
+## Current status (2026-12-30T22:41:42+00:00 UTC)
 
 491 models polled, 1532 inference endpoints:
-up 1096, degraded 28, down 12, idle 395.
+up 1114, degraded 25, down 15, idle 377.
 
-Currently down (12):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 53% | 60% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 83% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 67% | 20% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 57% | 100% |
+| `minimax/minimax-m3` | `parasail/fast` | Parasail | 0% | n/a |
 | `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 6% | 20% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 50% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 27% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 57% | 100% |
-| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 8% | n/a |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 50% | 80% |
+| `qwen/qwen3.5-9b` | `together` | Together | 30% | 40% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 0% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 40% | 0% |
+| `tencent/hy4` | `tencent/fp4` | Tencent | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
