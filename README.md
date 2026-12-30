@@ -85,27 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T02:27:41+00:00 UTC)
+## Current status (2026-12-30T02:39:54+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1100, degraded 32, down 12, idle 389.
+up 1096, degraded 33, down 7, idle 397.
 
-Currently down (12):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 58% | 100% |
-| `google/gemma-4-26b-a4b-it` | `inworld/us` | Inworld | 79% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 60% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 47% | 60% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 90% | 100% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 50% | 50% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 79% | 40% |
-| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 38% | 0% |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 7% | 40% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 43% | n/a |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 50% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 20% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 87% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 40% | 0% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 53% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
