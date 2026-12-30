@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T04:59:15+00:00 UTC)
+## Current status (2026-12-30T05:23:07+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1092, degraded 24, down 11, idle 405.
+up 1082, degraded 25, down 21, idle 404.
 
-Currently down (11):
+Currently down (21):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 27% | 20% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 91% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 0% |
-| `meta/muse-wonder` | `azure` | Azure | 25% | 33% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 64% | 100% |
-| `openai/gpt-6-sol` | `openai` | OpenAI | 57% | 100% |
-| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 37% | 25% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 60% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 40% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
-| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 50% | n/a |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 50% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 83% | 20% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 67% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 11% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 70% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 33% | n/a |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `qwen/qwen3-coder-next:tee` | `chutes/fp4` | Chutes | 23% | 33% |
+| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| plus 6 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
