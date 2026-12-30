@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T03:27:44+00:00 UTC)
+## Current status (2026-12-30T03:42:15+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1105, degraded 23, down 13, idle 391.
+up 1097, degraded 21, down 16, idle 398.
 
-Currently down (13):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 60% | 0% |
-| `deepseek/deepseek-v4.1-flash` | `fireworks/spot` | Fireworks | 50% | n/a |
-| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 67% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 45% | 25% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 57% | 80% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 41% | 100% |
+| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 0% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 48% | 80% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 50% | 0% |
 | `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 67% | 25% |
-| `qwen/qwen3.6-35b-a3b` | `deepinfra/fp8` | DeepInfra | n/a | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 40% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 40% | 20% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 13% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 9% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8` | DeepInfra | 75% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 40% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 50% | 60% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 75% |
+| `writer/palmyra-x5` | `amazon-bedrock` | Amazon Bedrock | 0% | 0% |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 18% | 0% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
