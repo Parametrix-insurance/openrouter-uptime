@@ -85,27 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T11:58:31+00:00 UTC)
+## Current status (2026-12-30T12:27:03+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1101, degraded 40, down 12, idle 380.
+up 1096, degraded 41, down 7, idle 389.
 
-Currently down (12):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 83% | 40% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 100% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | n/a | n/a |
-| `openai/gpt-oss-20b` | `deepinfra/bf16/flex` | DeepInfra | 85% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 17% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 100% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 57% | 60% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 40% | 0% |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 71% | n/a |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 38% | n/a |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 72% | 100% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 10% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 0% |
+| `tencent/hy4.1-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
