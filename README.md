@@ -85,24 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-29T23:58:59+00:00 UTC)
+## Current status (2026-12-30T00:40:02+00:00 UTC)
 
-491 models polled, 1535 inference endpoints:
-up 1116, degraded 26, down 9, idle 383.
+491 models polled, 1532 inference endpoints:
+up 1104, degraded 37, down 7, idle 383.
 
-Currently down (9):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 50% | 100% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 53% | 100% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 79% | 100% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 74% | 20% |
-| `qwen/qwen3.5-9b` | `siliconflow/fp8` | SiliconFlow | 64% | 67% |
-| `qwen/qwen3.8-max-0902` | `alibaba/us-east-1` | Alibaba | 97% | 80% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 60% | 40% |
-| `z-ai/glm-5.4` | `doubleword/nvfp4` | Doubleword | 20% | n/a |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 71% | 100% |
+| `openai/gpt-5.4-nano` | `openai/flex` | OpenAI | 0% | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 80% | 20% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 47% | 20% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 25% | 33% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 10% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
