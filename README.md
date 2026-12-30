@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T03:58:47+00:00 UTC)
+## Current status (2026-12-30T04:26:23+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1084, degraded 26, down 14, idle 408.
+up 1103, degraded 20, down 16, idle 393.
 
-Currently down (14):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 60% | 60% |
-| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | 0% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 44% | 20% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 50% | 100% |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 57% | 100% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 20% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 40% | 20% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 60% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 57% | 20% |
-| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 88% | 100% |
-| `writer/palmyra-x5` | `amazon-bedrock` | Amazon Bedrock | 0% | n/a |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4-flash` | `deepinfra/fp8/flex` | DeepInfra | 20% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 68% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017:tee` | `near-ai` | Near AI | 50% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 47% | 75% |
+| `moonshotai/kimi-k3.1-pro:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 73% | 100% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 0% | n/a |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 35% | 20% |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
