@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T10:01:50+00:00 UTC)
+## Current status (2026-12-30T10:25:57+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1099, degraded 38, down 18, idle 377.
+up 1112, degraded 31, down 15, idle 374.
 
-Currently down (18):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 67% | n/a |
-| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 86% | 100% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
-| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 20% |
-| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 52% | 0% |
-| `openai/gpt-5.6-sol` | `azure` | Azure | 20% | 0% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 33% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 43% | 40% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 17% | 40% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 0% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 37% | 0% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 50% | 100% |
-| plus 3 more | | | | |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 68% | 20% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 50% | 60% |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 33% | 20% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 100% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 80% | 100% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 17% | 20% |
+| `openai/gpt-5.6-sol` | `azure` | Azure | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 50% | 100% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 13% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 100% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 53% | 60% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 60% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
