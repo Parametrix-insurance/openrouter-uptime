@@ -85,20 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T01:25:09+00:00 UTC)
+## Current status (2026-12-30T01:39:34+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1124, degraded 29, down 5, idle 374.
+up 1122, degraded 18, down 10, idle 382.
 
-Currently down (5):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 33% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 73% | 80% |
-| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 64% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 43% | n/a |
-| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 7% | 0% |
+| `deepseek/deepseek-v3.2:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 25% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 20% | 0% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 40% |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 33% | n/a |
+| `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 43% | 0% |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
