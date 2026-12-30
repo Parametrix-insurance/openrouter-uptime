@@ -85,29 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T09:39:06+00:00 UTC)
+## Current status (2026-12-30T10:01:50+00:00 UTC)
 
-491 models polled, 1532 inference endpoints:
-up 1106, degraded 42, down 14, idle 369.
+491 models polled, 1533 inference endpoints:
+up 1099, degraded 38, down 18, idle 377.
 
-Currently down (14):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 58% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 33% | 100% |
-| `openai/gpt-6.3-astra` | `azure` | Azure | 44% | 40% |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 47% | 60% |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 23% | 40% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 100% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 30% | 40% |
-| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 57% | 40% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3` | `sail-research/fp8` | Sail Research | 33% | 0% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 8% | 33% |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 67% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot` | Fireworks | 86% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
+| `moonshotai/kimi-k2.7-code` | `coreweave/int4` | CoreWeave | 73% | 20% |
+| `moonshotai/kimi-k3` | `amazon-bedrock/us-east-1` | Amazon Bedrock | 52% | 0% |
+| `openai/gpt-5.6-sol` | `azure` | Azure | 20% | 0% |
+| `openai/gpt-6.3-astra` | `azure` | Azure | 33% | n/a |
+| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 43% | 40% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 17% | 40% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 63% | 0% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 37% | 0% |
+| `qwen/qwen4-35b-a3b` | `akashml/fp8` | AkashML | 50% | 100% |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
