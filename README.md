@@ -85,24 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T15:02:45+00:00 UTC)
+## Current status (2026-12-30T15:26:06+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1107, degraded 34, down 9, idle 383.
+491 models polled, 1533 inference endpoints:
+up 1118, degraded 36, down 8, idle 370.
 
-Currently down (9):
+Currently down (8):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `primalabs/mxfp4` | PrimaLabs | 0% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 43% | 100% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 28% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 37% | 40% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 40% | 40% |
+| `google/gemma-4-26b-a4b-it` | `amazon-bedrock/us-east-2` | Amazon Bedrock | 88% | n/a |
+| `google/gemma-4-26b-a4b-it` | `siliconflow/fp8` | SiliconFlow | 73% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 43% | 0% |
+| `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 43% | 20% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 20% | n/a |
+| `tencent/hy4.1-flash:tee` | `chutes/int4` | Chutes | 25% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
