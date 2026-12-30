@@ -85,30 +85,28 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-30T11:20:51+00:00 UTC)
+## Current status (2026-12-30T11:39:19+00:00 UTC)
 
-491 models polled, 1533 inference endpoints:
-up 1117, degraded 24, down 15, idle 376.
+491 models polled, 1534 inference endpoints:
+up 1093, degraded 45, down 13, idle 382.
 
-Currently down (15):
+Currently down (13):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 17% | 0% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 27% | 0% |
 | `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 0% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 30% | 100% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 33% | 20% |
-| `mistralai/mistral-large-2512` | `mistral/zdr` | Mistral | 75% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 20% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 37% | 40% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 56% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 27% | 40% |
 | `qwen/qwen4-35b-a3b` | `darkbloom/int4` | Darkbloom | 27% | 40% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 57% | 0% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 53% | 40% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 64% | 100% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 3% | 0% |
-| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 29% | 33% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 37% | 60% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 50% | 40% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 57% | 80% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 17% | 40% |
+| `z-ai/glm-5.3-flash` | `siliconflow/fp8` | SiliconFlow | 29% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
