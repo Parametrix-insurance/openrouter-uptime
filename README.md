@@ -85,26 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T12:27:02+00:00 UTC)
+## Current status (2026-12-31T12:42:43+00:00 UTC)
 
 491 models polled, 1535 inference endpoints:
-up 1106, degraded 17, down 11, idle 400.
+up 1115, degraded 16, down 16, idle 387.
 
-Currently down (11):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 53% | 100% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | 0% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 39% | 60% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 73% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 10% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 60% |
-| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 37% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 100% |
+| `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | 0% | n/a |
-| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 0% | 0% |
+| `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
