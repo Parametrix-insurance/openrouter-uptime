@@ -85,25 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T03:59:20+00:00 UTC)
+## Current status (2026-12-31T04:24:42+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1068, degraded 37, down 10, idle 417.
+up 1071, degraded 27, down 12, idle 422.
 
-Currently down (10):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 23% | 60% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | n/a | n/a |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 17% | n/a |
-| `google/gemma-3-27b-it` | `deepinfra/fp8/flex` | DeepInfra | 56% | n/a |
-| `meta/muse-wonder` | `azure` | Azure | 67% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 53% | 0% |
-| `qwen/qwen3-235b-a22b-2507` | `deepinfra/fp8/flex` | DeepInfra | 57% | 100% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 50% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 27% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/spot/flex` | Fireworks | 25% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `fireworks/flex` | Fireworks | 67% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 36% | 33% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 40% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-5.3` | `sambanova` | SambaNova | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 47% | 20% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 80% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 37% | 20% |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 30% | 80% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
