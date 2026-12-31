@@ -85,23 +85,23 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T16:27:02+00:00 UTC)
+## Current status (2026-12-31T16:40:02+00:00 UTC)
 
 489 models polled, 1536 inference endpoints:
-up 1116, degraded 21, down 12, idle 386.
+up 1132, degraded 24, down 12, idle 367.
 
 Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 83% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
-| `qwen/qwen3.5-27b` | `alibaba` | Alibaba | 29% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 60% | 0% |
-| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 17% | 60% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 46% | 100% |
+| `qwen/qwen3.5-9b` | `together` | Together | 14% | 25% |
+| `qwen/qwen3.8-27b` | `deepinfra/fp8` | DeepInfra | 33% | 60% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 100% |
 | `scaledown/extract` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
 | `scaledown/toolcall-fast` | `scaledown/us` | ScaleDown | n/a | n/a |
