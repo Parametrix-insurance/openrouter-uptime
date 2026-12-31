@@ -85,26 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T06:49:30+00:00 UTC)
+## Current status (2026-12-31T07:23:16+00:00 UTC)
 
-491 models polled, 1535 inference endpoints:
-up 1102, degraded 25, down 11, idle 396.
+491 models polled, 1534 inference endpoints:
+up 1104, degraded 13, down 12, idle 404.
 
-Currently down (11):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 47% | 0% |
-| `google/gemini-3.1-flash-lite` | `google-vertex/global/flex` | Google | 77% | 100% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 26% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
-| `openai/gpt-6.1-terra` | `google-vertex/global` | Google | 64% | 100% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 40% | 80% |
-| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 57% | 40% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 21% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 11% | 50% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 73% | 40% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 40% | 20% |
+| `openai/gpt-oss-120b` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 3% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 83% | 100% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 0% |
+| `z-ai/glm-5.3` | `tenstorrent/fp8` | Tenstorrent | 0% | 0% |
+| `z-ai/glm-5.4` | `river` | River | 59% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
