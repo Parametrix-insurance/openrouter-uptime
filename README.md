@@ -85,30 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T01:59:47+00:00 UTC)
+## Current status (2026-12-31T02:27:42+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1103, degraded 13, down 15, idle 401.
+up 1107, degraded 22, down 14, idle 389.
 
-Currently down (15):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
+| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | n/a |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 40% | 100% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 60% | 60% |
-| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 64% | 100% |
+| `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | n/a |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 33% | 0% |
 | `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 0% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 40% |
-| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 43% | 40% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 60% |
+| `qwen/qwen3.8-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 100% |
 | `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | 0% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 74% | 100% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 63% | 100% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 60% | 20% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
