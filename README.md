@@ -85,28 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T01:39:35+00:00 UTC)
+## Current status (2026-12-31T01:59:47+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1118, degraded 21, down 13, idle 381.
+491 models polled, 1533 inference endpoints:
+up 1103, degraded 13, down 15, idle 401.
 
-Currently down (13):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 3% | 20% |
 | `google/gemma-4-26b-a4b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
 | `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
 | `google/gemma-4-31b-it:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 14% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 47% | 20% |
-| `openai/gpt-5.4-nano` | `openai/flex` | OpenAI | 0% | n/a |
-| `qwen/qwen3.5-9b` | `together` | Together | 48% | 100% |
+| `minimax/minimax-m3.1-flash` | `sambanova` | SambaNova | 40% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 60% | 60% |
+| `qwen/qwen3.5-9b` | `deepinfra/bf16/flex` | DeepInfra | 64% | 100% |
 | `qwen/qwen3.8-27b:tee` | `cohere/bf16` | Cohere | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 37% | 40% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 13% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 30% | 40% |
+| `qwen/qwen4-35b-a3b` | `coreweave/bf16` | CoreWeave | 43% | 40% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 60% |
 | `qwen/qwen4-35b-a3b:tee` | `cohere/fp8` | Cohere | 0% | 0% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 17% | 60% |
-| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 37% | 20% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4/eu` | Doubleword | 74% | 100% |
+| `z-ai/glm-5.3` | `doubleword/nvfp4` | Doubleword | 63% | 100% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
