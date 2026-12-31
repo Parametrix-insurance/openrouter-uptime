@@ -85,21 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2026-12-31T05:59:14+00:00 UTC)
+## Current status (2026-12-31T06:30:39+00:00 UTC)
 
-491 models polled, 1534 inference endpoints:
-up 1117, degraded 23, down 6, idle 387.
+491 models polled, 1535 inference endpoints:
+up 1107, degraded 22, down 11, idle 394.
 
-Currently down (6):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `cohere/command-r-08-2024` | `cohere` | Cohere | 33% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 34% | 0% |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 20% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 83% | 100% |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 37% | 80% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | n/a | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 33% | 40% |
+| `meta/muse-spark-1.3` | `azure` | Azure | 60% | n/a |
+| `moonshotai/kimi-k3.1-pro` | `fireworks/flex` | Fireworks | 65% | 75% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 63% | 0% |
+| `openai/gpt-6.1-terra` | `google-vertex/global` | Google | 81% | 40% |
+| `qwen/qwen4-35b-a3b` | `venice/fp8` | Venice | 7% | 20% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 77% | 0% |
+| `qwen/qwen4-35b-a3b` | `modal/fp8` | Modal | 80% | 60% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 67% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
