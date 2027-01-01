@@ -85,26 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T14:39:30+00:00 UTC)
+## Current status (2027-01-01T15:01:42+00:00 UTC)
 
 489 models polled, 1535 inference endpoints:
-up 1063, degraded 20, down 11, idle 440.
+up 1046, degraded 21, down 14, idle 453.
 
-Currently down (11):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 56% | n/a |
-| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 30% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 67% | 100% |
+| `google/gemini-3.1-pro-preview` | `google-vertex/global/flex` | Google | 0% | 0% |
+| `google/gemma-4-31b-it` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `meta/muse-glimmer-1.5:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-wonder` | `azure` | Azure | 50% | n/a |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 47% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 40% |
+| `qwen/qwen3.5-9b` | `together` | Together | 27% | 0% |
 | `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 80% |
-| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 18% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 13% | 0% |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 19% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
