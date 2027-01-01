@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T02:26:59+00:00 UTC)
+## Current status (2027-01-01T02:42:04+00:00 UTC)
 
 489 models polled, 1538 inference endpoints:
-up 1068, degraded 25, down 16, idle 428.
+up 1066, degraded 18, down 15, idle 438.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 37% | 0% |
-| `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 100% | n/a |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `amazon/ergo-1.0:tee` | `chutes/mxfp4` | Chutes | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1017` | `deepinfra/fp8/flex` | DeepInfra | 7% | 0% |
 | `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `mistralai/mistral-nemo:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `mistralai/mistral-small-3.2-24b-instruct` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 31% | 100% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 50% | 0% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 72% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 40% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 0% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | 0% |
+| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 27% | 80% |
+| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 76% | 100% |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 96% | 80% |
 | `z-ai/glm-5.1:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| plus 1 more | | | | |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 71% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 54% | n/a |
+| `z-ai/glm-5.3-flash:tee` | `near-ai/fp8` | Near AI | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
