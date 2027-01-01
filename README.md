@@ -85,22 +85,29 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T08:26:34+00:00 UTC)
+## Current status (2027-01-01T08:40:11+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1087, degraded 25, down 7, idle 417.
+up 1080, degraded 26, down 14, idle 416.
 
-Currently down (7):
+Currently down (14):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 0% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 33% | 0% |
-| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 47% | 0% |
-| `xiaomi/mimo-v2.6-pro` | `primalabs/fp8` | PrimaLabs | 50% | n/a |
-| `z-ai/glm-4.5-air` | `siliconflow/fp8` | SiliconFlow | 44% | n/a |
+| `openai/gpt-6.1-terra` | `google-vertex/global` | Google | 89% | 60% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 17% | n/a |
+| `qwen/qwen3-14b` | `deepinfra/fp8/flex` | DeepInfra | 25% | n/a |
+| `qwen/qwen3-32b` | `siliconflow/fp8` | SiliconFlow | 15% | 100% |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `qwen/qwen4-35b-a3b` | `chutes/fp4` | Chutes | 25% | n/a |
+| `thinkingmachines/inkling-2-small` | `fireworks` | Fireworks | 79% | 0% |
+| `z-ai/glm-4.5-air` | `siliconflow/fp8` | SiliconFlow | 38% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
