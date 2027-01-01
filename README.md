@@ -85,29 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T20:40:03+00:00 UTC)
+## Current status (2027-01-01T20:58:39+00:00 UTC)
 
 490 models polled, 1529 inference endpoints:
-up 1072, degraded 30, down 14, idle 412.
+up 1076, degraded 29, down 10, idle 413.
 
-Currently down (14):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `anthropic/claude-sonnet-5.6` | `claude-on-aws` | Claude Platform on AWS | 47% | 100% |
-| `anthropic/claude-sonnet-5.6` | `azure/global` | Azure | 60% | n/a |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 56% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 83% | 100% |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
 | `deepseek/deepseek-v4.1-flash-1017` | `sail-research/fp4` | Sail Research | 0% | n/a |
-| `google/gemini-3-flash-preview` | `google-vertex/global/flex` | Google | 11% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
-| `meta-llama/llama-guard-4-12b` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 27% | 0% |
-| `meta/muse-spark-1.3` | `azure` | Azure | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | 0% | n/a |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4` | Sail Research | 0% | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 60% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 80% |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 7% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 43% | 100% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 40% |
+| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 82% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
