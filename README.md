@@ -85,26 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T09:24:48+00:00 UTC)
+## Current status (2027-01-01T09:39:42+00:00 UTC)
 
 489 models polled, 1537 inference endpoints:
-up 1090, degraded 33, down 11, idle 402.
+up 1092, degraded 27, down 11, idle 406.
 
 Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `amazon/ergo-1.0` | `doubleword/mxfp4` | Doubleword | 67% | 0% |
+| `amazon/ergo-1.0` | `doubleword/mxfp4` | Doubleword | 0% | n/a |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
 | `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | 0% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 37% | 60% |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `perplexity/sonar-deep-research` | `perplexity` | Perplexity | 0% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 43% | n/a |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 53% | 60% |
-| `thinkingmachines/inkling-2-mini` | `deepinfra/fp4` | DeepInfra | 69% | 100% |
+| `moonshotai/kimi-k3.1-pro` | `fireworks` | Fireworks | 50% | 60% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 20% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 37% | 20% |
+| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | 0% |
+| `qwen/qwen3-vl-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
