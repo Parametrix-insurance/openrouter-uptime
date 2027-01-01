@@ -85,30 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T18:39:43+00:00 UTC)
+## Current status (2027-01-01T18:59:24+00:00 UTC)
 
 490 models polled, 1528 inference endpoints:
-up 1054, degraded 31, down 16, idle 426.
+up 1059, degraded 25, down 16, idle 427.
 
 Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 73% | 100% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
+| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 86% | 100% |
+| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 75% | n/a |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
+| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 75% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3` | `kt/nvfp4` | KT | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 40% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 40% | 80% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 29% | 100% |
-| `qwen/qwen4-35b-a3b` | `deepinfra/fp4` | DeepInfra | 70% | 100% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 59% | 100% |
-| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 40% | 20% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 27% | 40% |
+| `thinkingmachines/inkling-2-mini:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 90% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 79% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/flex` | Fireworks | 80% | n/a |
 | plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
