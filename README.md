@@ -85,29 +85,26 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T09:59:13+00:00 UTC)
+## Current status (2027-01-01T10:22:51+00:00 UTC)
 
 489 models polled, 1536 inference endpoints:
-up 1098, degraded 28, down 14, idle 395.
+up 1104, degraded 25, down 11, idle 395.
 
-Currently down (14):
+Currently down (11):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | 0% |
-| `google/gemma-4-26b-a4b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 33% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/flex` | DeepInfra | 0% | n/a |
+| `google/gemma-3-4b-it` | `deepinfra/bf16/priority` | DeepInfra | 0% | n/a |
+| `meta/muse-ember-1.1` | `azure` | Azure | 53% | 40% |
+| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 56% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 33% | 60% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 40% | 40% |
-| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 33% | 40% |
-| `qwen/qwen3-30b-a3b-instruct-2507:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3-coder-30b-a3b-instruct` | `siliconflow/fp8` | SiliconFlow | 33% | n/a |
-| `qwen/qwen3-vl-30b-a3b-instruct:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `z-ai/glm-4.5-air` | `siliconflow/fp8` | SiliconFlow | 45% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 23% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 23% | 0% |
+| `openai/gpt-oss-120b:tee` | `chutes/mxfp4` | Chutes | 46% | n/a |
+| `xiaomi/mimo-v2.6-flash` | `deepinfra/fp8` | DeepInfra | 33% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
