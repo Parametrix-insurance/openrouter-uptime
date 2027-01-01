@@ -85,25 +85,22 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-01T22:59:23+00:00 UTC)
+## Current status (2027-01-01T23:20:41+00:00 UTC)
 
 490 models polled, 1532 inference endpoints:
-up 1067, degraded 22, down 10, idle 432.
+up 1092, degraded 27, down 7, idle 405.
 
-Currently down (10):
+Currently down (7):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `deepinfra/fp8/flex` | DeepInfra | 70% | 100% |
-| `google/gemini-3-pro-image` | `google-ai-studio/global` | Google AI Studio | 0% | n/a |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 37% | 20% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 0% | 0% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 17% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 20% | 0% |
+| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 11% | n/a |
 | `nex-agi/nex-ic` | `nex-agi/fp8` | Nex AGI | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 43% | 80% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | 0% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| `x-ai/grok-4.7` | `google-vertex/global` | Google | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
