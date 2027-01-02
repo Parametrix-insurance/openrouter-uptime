@@ -85,31 +85,25 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T00:02:39+00:00 UTC)
+## Current status (2027-01-02T00:38:39+00:00 UTC)
 
-490 models polled, 1532 inference endpoints:
-up 1077, degraded 27, down 16, idle 411.
+490 models polled, 1531 inference endpoints:
+up 1070, degraded 28, down 10, idle 422.
 
-Currently down (16):
+Currently down (10):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `deepseek/deepseek-v4.1-flash-1214` | `sail-research/fp4/us` | Sail Research | n/a | n/a |
 | `meta/muse-ember-1.1` | `azure` | Azure | 0% | 0% |
-| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 38% | 0% |
+| `moonshotai/kimi-k2.6` | `deepinfra/fp4/flex` | DeepInfra | 56% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `fireworks/spot` | Fireworks | 43% | n/a |
-| `moonshotai/kimi-k3.1-pro` | `tenstorrent/fp8` | Tenstorrent | 0% | n/a |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 37% | 0% |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks/spot` | Fireworks | 50% | n/a |
-| `nvidia/nemotron-3-ultra-550b-a55b` | `fireworks` | Fireworks | 57% | n/a |
-| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 35% | 100% |
-| `qwen/qwen3.5-9b` | `together` | Together | 46% | 100% |
-| `qwen/qwen3.6-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
-| `qwen/qwen4-35b-a3b` | `doubleword/fp8` | Doubleword | 90% | 40% |
-| `qwen/qwen4-35b-a3b` | `morph/fp8` | Morph | 93% | 60% |
-| plus 1 more | | | | |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 0% |
+| `openai/gpt-oss-120b` | `sambanova` | SambaNova | 47% | 100% |
+| `z-ai/glm-5.3-flash` | `fireworks/spot` | Fireworks | 58% | n/a |
+| `z-ai/glm-5.3-flash` | `coreweave/nvfp4` | CoreWeave | 40% | 0% |
+| `z-ai/glm-5.3-flash` | `fireworks` | Fireworks | 58% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
