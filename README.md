@@ -85,24 +85,27 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T08:41:30+00:00 UTC)
+## Current status (2027-01-02T08:59:15+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1081, degraded 19, down 9, idle 423.
+up 1071, degraded 19, down 12, idle 430.
 
-Currently down (9):
+Currently down (12):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 3% | 20% |
-| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
+| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 53% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 33% | 100% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | 0% |
-| `morph/morph-v3-large` | `morph/fp8` | Morph | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
-| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
-| `z-ai/glm-5.3-flash` | `z-ai/fp8` | Z.AI | 27% | 100% |
-| `z-ai/glm-5.4` | `inworld/nvfp4` | Inworld | 85% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | n/a | n/a |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | 0% | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 17% | 60% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `scaledown/toolcall:free` | `scaledown/us` | ScaleDown | 43% | 80% |
+| `tencent/hy4.1-flash` | `siliconflow/fp8` | SiliconFlow | 0% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
