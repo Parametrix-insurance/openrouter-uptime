@@ -85,31 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T16:39:17+00:00 UTC)
+## Current status (2027-01-02T16:59:08+00:00 UTC)
 
-490 models polled, 1533 inference endpoints:
-up 1081, degraded 20, down 22, idle 409.
+491 models polled, 1534 inference endpoints:
+up 1087, degraded 22, down 18, idle 406.
 
-Currently down (22):
+Currently down (18):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 62% | 0% |
-| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 61% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/us` | Sail Research | 17% | 0% |
+| `deepseek/deepseek-v4-flash-0731` | `sail-research/fp4` | Sail Research | 23% | 0% |
 | `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-26b-a4b-it` | `darkbloom/int4` | Darkbloom | 7% | 40% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-lightning` | `darkbloom/int4` | Darkbloom | 0% | n/a |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 10% | 0% |
-| `openai/gpt-6-luna` | `azure` | Azure | 30% | 0% |
-| `openai/gpt-6-luna-pro` | `azure` | Azure | 21% | 0% |
-| `openai/gpt-oss-20b` | `darkbloom/fp4` | Darkbloom | 13% | 0% |
-| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 0% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `darkbloom/fp4` | Darkbloom | 0% | n/a |
-| plus 7 more | | | | |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
+| `openai/gpt-6-luna` | `azure` | Azure | 0% | 0% |
+| `openai/gpt-6-luna-pro` | `azure` | Azure | 0% | 0% |
+| `prism-ml/ternary-bonsai-2-27b` | `darkbloom/int4` | Darkbloom | 57% | 100% |
+| `qwen/qwen3.5-9b` | `darkbloom/fp4` | Darkbloom | 40% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 57% | 80% |
+| `qwen/qwen3.6-35b-a3b` | `darkbloom/fp4` | Darkbloom | 70% | 100% |
+| `qwen/qwen4-35b-a3b:tee` | `chutes/fp4` | Chutes | 0% | n/a |
+| plus 3 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
