@@ -85,28 +85,31 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T11:20:23+00:00 UTC)
+## Current status (2027-01-02T11:39:18+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1082, degraded 17, down 13, idle 420.
+up 1075, degraded 19, down 16, idle 422.
 
-Currently down (13):
+Currently down (16):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 21% | 0% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `meta/muse-ember-1.1` | `azure` | Azure | 47% | 60% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 14% | 0% |
+| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | 100% |
+| `google/gemma-3-27b-it` | `deepinfra/fp8/flex` | DeepInfra | 25% | n/a |
+| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 7% | 0% |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 63% | 80% |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `alibaba` | Alibaba | 0% | n/a |
-| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/priority` | DeepInfra | 0% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/flex` | DeepInfra | 100% | n/a |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 0% | 0% |
-| `qwen/qwen3.6-27b` | `deepinfra/fp8/priority` | DeepInfra | 75% | 0% |
+| `moonshotai/kimi-k2.7-code` | `moonshotai` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | 0% |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 3% | 0% |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 17% | 80% |
+| `qwen/qwen3.5-35b-a3b` | `deepinfra/fp8/flex` | DeepInfra | 48% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 47% | 40% |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8/flex` | DeepInfra | 50% | n/a |
+| `qwen/qwen3.6-27b` | `deepinfra/fp8` | DeepInfra | 0% | n/a |
+| plus 1 more | | | | |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
