@@ -85,24 +85,24 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T08:24:55+00:00 UTC)
+## Current status (2027-01-02T08:41:30+00:00 UTC)
 
 491 models polled, 1533 inference endpoints:
-up 1085, degraded 15, down 9, idle 423.
+up 1081, degraded 19, down 9, idle 423.
 
 Currently down (9):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-v4.1-flash` | `fireworks` | Fireworks | n/a | n/a |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 4% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 27% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | n/a | n/a |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | 0% | n/a |
-| `mistralai/mistral-nemo` | `io-net/fp8` | Io Net | 87% | n/a |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 3% | 20% |
+| `meta/muse-ember-1.1` | `azure` | Azure | 43% | 0% |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 27% | 0% |
-| `z-ai/glm-5.3-flash` | `z-ai/fp8` | Z.AI | 47% | 0% |
+| `morph/morph-v3-fast` | `morph/fp8` | Morph | 0% | 0% |
+| `morph/morph-v3-large` | `morph/fp8` | Morph | 0% | 0% |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 13% | 0% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | 0% |
+| `z-ai/glm-5.3-flash` | `z-ai/fp8` | Z.AI | 27% | 100% |
+| `z-ai/glm-5.4` | `inworld/nvfp4` | Inworld | 85% | n/a |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
