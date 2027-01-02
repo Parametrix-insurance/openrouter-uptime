@@ -85,31 +85,30 @@ ls raw/                                                   # one folder per day
 
 <!-- AUTOGEN:STATUS -->
 
-## Current status (2027-01-02T15:21:08+00:00 UTC)
+## Current status (2027-01-02T15:39:51+00:00 UTC)
 
 491 models polled, 1534 inference endpoints:
-up 1080, degraded 17, down 16, idle 420.
+up 1099, degraded 13, down 15, idle 406.
 
-Currently down (16):
+Currently down (15):
 
 | model | endpoint | provider | 30m uptime | 5m uptime |
 |---|---|---|---|---|
-| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 33% | 20% |
-| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 33% | 20% |
-| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 50% | 0% |
-| `google/gemini-3.8-flash` | `google-vertex/global/flex` | Google | 47% | 20% |
-| `google/gemini-nano-banana-2.1` | `google-vertex/global` | Google | 100% | n/a |
-| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 40% | 0% |
-| `google/gemma-4-31b-it:tee` | `chutes/fp4` | Chutes | n/a | n/a |
+| `deepseek/deepseek-chat` | `deepinfra/fp4/flex` | DeepInfra | 17% | 20% |
+| `deepseek/deepseek-chat` | `deepinfra/fp4` | DeepInfra | 23% | 20% |
+| `google/gemini-3.7-flash` | `google-vertex/global/flex` | Google | 55% | 100% |
+| `google/gemma-4-31b-it` | `sambanova` | SambaNova | 14% | n/a |
 | `moonshotai/kimi-k2.6` | `moonshotai` | Moonshot AI | 0% | 0% |
 | `moonshotai/kimi-k2.7-code` | `moonshotai/highspeed` | Moonshot AI | 0% | n/a |
+| `moonshotai/kimi-k3` | `fireworks/spot` | Fireworks | 0% | n/a |
 | `morph/morph-v3-fast` | `morph/fp8` | Morph | n/a | n/a |
 | `morph/morph-v3-large` | `morph/fp8` | Morph | n/a | n/a |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | `nvidia` | Nvidia | 0% | 0% |
-| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 13% | 0% |
-| `qwen/qwen3.5-9b` | `together` | Together | 53% | 60% |
-| `scaledown/summarize` | `scaledown/us` | ScaleDown | 0% | 0% |
-| plus 1 more | | | | |
+| `nvidia/nemotron-3.5-super-vl:free` | `nvidia` | Nvidia | 10% | 20% |
+| `qwen/qwen3.5-27b:tee` | `chutes/fp8` | Chutes | 0% | n/a |
+| `qwen/qwen3.5-9b` | `together` | Together | 57% | 40% |
+| `qwen/qwen4-35b-a3b` | `nextbit/fp4` | NextBit | 78% | 50% |
+| `scaledown/summarize` | `scaledown/us` | ScaleDown | 3% | 0% |
 
 Full snapshot: [`status/latest.json`](status/latest.json). Outage log: [`status/incidents.jsonl`](status/incidents.jsonl).
 
